@@ -74,6 +74,21 @@ canvas{display:block;position:fixed;top:0;left:0;image-rendering:auto;}
 #aboutBox h2{color:#6a2808;font-size:1.4rem;margin-bottom:10px;}
 #aboutBox p{color:#5a3818;font-size:.82rem;line-height:1.6;margin-bottom:12px;}
 #aboutBox a{color:#0a66c2;font-weight:800;text-decoration:none;}
+/* Fast mode button + profile */
+.gbtn.fast{background:linear-gradient(180deg,#ffd0a0,#ff8a3c 55%,#e0501a);color:#3a0f00;box-shadow:0 5px 0 #8a2c06,0 8px 18px rgba(0,0,0,.35);}
+.gbtn.fast:active{box-shadow:0 1px 0 #8a2c06;}
+#profile{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.85);z-index:46;pointer-events:all;padding:14px;}
+#profileBox{background:linear-gradient(155deg,#fff4d6,#f0d6a0);border:3px solid #e0b25a;border-radius:22px;padding:22px 20px;text-align:center;max-width:330px;width:100%;box-shadow:0 12px 55px rgba(0,0,0,.65);animation:popIn .35s ease both;max-height:92vh;overflow:auto;}
+#profileBox h2{color:#6a2808;font-size:1.3rem;margin-bottom:10px;}
+#profileBox label{display:block;text-align:left;color:#5a3818;font-size:.75rem;font-weight:800;letter-spacing:1px;margin:10px 0 4px;}
+#pName{width:100%;padding:12px 12px;border-radius:12px;border:2px solid #e0b25a;background:#fffaf0;color:#3a1a02;font-size:1rem;font-weight:700;outline:none;}
+#pName:focus{border-color:#e8921a;}
+#pStats{color:#5a3818;font-size:.82rem;line-height:1.7;margin:12px 0 4px;}
+.gUser{display:flex;align-items:center;gap:10px;text-align:left;background:rgba(255,255,255,.55);border:1.5px solid #e0b25a;border-radius:14px;padding:9px 11px;margin-top:6px;}
+.gUser img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;}
+.gUser b{display:block;color:#3a1a02;font-size:.9rem;}.gUser span{color:#7a5a30;font-size:.72rem;word-break:break-all;}
+#gBtnHost{display:flex;justify-content:center;margin-top:8px;min-height:44px;}
+.pNote{color:#7a5a30;font-size:.7rem;line-height:1.5;margin-top:8px;}
 /* Control buttons */
 .ctl{position:fixed;left:12px;z-index:30;background:rgba(20,10,2,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
   border:1px solid rgba(255,255,255,.25);border-radius:50%;width:38px;height:38px;font-size:1.05rem;cursor:pointer;display:none;
@@ -186,6 +201,10 @@ canvas{display:block;position:fixed;top:0;left:0;image-rendering:auto;}
       <button class="gbtn green" onclick="shareGame()">📤 SHARE</button>
     </div>
     <div class="row">
+      <button class="gbtn fast" onclick="startGame('fast')">⚡ FAST</button>
+      <button class="gbtn purple" id="profBtn" onclick="showProfile()">👤 PLAYER</button>
+    </div>
+    <div class="row">
       <button class="gbtn purple" id="missBtn" onclick="showPanel('m')">🎯 MISSIONS</button>
       <button class="gbtn purple" onclick="showPanel('s')">🎨 SKINS</button>
     </div>
@@ -198,11 +217,25 @@ canvas{display:block;position:fixed;top:0;left:0;image-rendering:auto;}
   </div>
 </div>
 
+<div id="profile">
+  <div id="profileBox">
+    <h2>👤 Player</h2>
+    <label for="pName">PLAYER NAME</label>
+    <input id="pName" maxlength="16" autocomplete="nickname" placeholder="Enter your name" />
+    <div id="gArea"></div>
+    <div id="pStats"></div>
+    <button class="gbtn green" onclick="saveName()">SAVE</button>
+    <div class="pNote">Your name, scores and sign-in are stored only on this device.</div>
+    <button class="gbtn ghost" style="margin-top:10px" onclick="hideProfile()">CLOSE</button>
+  </div>
+</div>
+
 <div id="about">
   <div id="aboutBox">
     <h2>🥚 Egg Climb</h2>
     <p>Time each toss so the egg drops into the bowl as it slides underneath. Land PERFECT catches to build combos — every 5-combo triggers SLOW-MO and every 10-combo earns a bonus life!</p>
     <p>🟡 Golden bowls pay ×3 and 10 coins. Spend 🪙 on egg skins, finish daily missions, or continue a run for 50 coins.</p>
+    <p><b>⚡ Fast Mode</b> is non-stop: no intro, quicker slides, faster bowls and ×1.5 points — with its own high score.</p>
     <p><b>Arcade Mode</b> throws a fresh random world at you every level. Come back daily to grow your streak 🔥</p>
     <p>Developed by <b>Dr. Maninder Singh</b> for<br><a href="https://www.orthochronicles.info" target="_blank" rel="noopener">orthochronicles.info</a> — free orthopaedic &amp; anatomy learning tools.</p>
     <p><a href="egg-climb-privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a></p>
@@ -522,7 +555,17 @@ window.addEventListener('load',()=>{ if(window.Capacitor) _initAdMob(); });
 let running=false, animId, dying=false;
 let level=1, lives=3, score=0, hiScore=(+lsGet('ec_hi')||0), combo=0;
 let bestLevel=(+lsGet('ec_lvl')||0), _bestAtStart=0, _lastScore=-1;
-let checkpoint=(+lsGet('ec_ckpt')||0), runStartLevel=1, _startOver=false;   // checkpoint = last multiple of 5 the player has crossed
+let checkpoint=(+lsGet('ec_ckpt')||0), runStartLevel=1, _startOver=false;
+/* Fast mode keeps its own best score, best level and checkpoint (keys end with _f) */
+let fastMode=false;
+const MK=k=>k+(fastMode?'_f':'');
+function loadModeStats(){ hiScore=+lsGet(MK('ec_hi'))||0; bestLevel=+lsGet(MK('ec_lvl'))||0; checkpoint=+lsGet(MK('ec_ckpt'))||0; }
+function switchMode(f){ if(f!==fastMode){ saveStats(); fastMode=f; loadModeStats(); score=0; level=1; } }   // reset so the previous run never leaks into the other mode's bests
+/* Player profile (name + optional Google sign-in), stored on-device */
+const GOOGLE_CLIENT_ID='';   // paste your OAuth "Web client ID" here to enable Google sign-in (see README)
+let playerName=lsGet('ec_name')||'';
+let gUser=null; try{ gUser=JSON.parse(lsGet('ec_guser')||'null'); }catch(e){}
+function escH(t){ return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }   // checkpoint = last multiple of 5 the player has crossed
 let fx=[], trail=[], shakeT=0, shakeDur=1, shakeMag=0;
 let streak=0, streakBonus=0;
 (function(){
@@ -665,14 +708,17 @@ function continueWithCoins(){
 function saveStats(){
   if(score>hiScore) hiScore=score;
   if(level>bestLevel) bestLevel=level;
-  lsSet('ec_hi',String(hiScore)); lsSet('ec_lvl',String(bestLevel));
+  lsSet(MK('ec_hi'),String(hiScore)); lsSet(MK('ec_lvl'),String(bestLevel));
 }
 function renderChips(){
   const el=$('menuChips'); if(!el) return;
   let h='';
-  if(hiScore>0) h+='<span class="chip">🏆 Best '+hiScore.toLocaleString()+'</span>';
-  if(bestLevel>0) h+='<span class="chip">🪜 Level '+bestLevel+'</span>';
-  if(checkpoint>=5) h+='<span class="chip">🚩 Starts at Level '+checkpoint+'</span>';
+  const _nHi=fastMode?(+lsGet('ec_hi')||0):hiScore, _fHi=fastMode?hiScore:(+lsGet('ec_hi_f')||0), _nLv=fastMode?(+lsGet('ec_lvl')||0):bestLevel, _nCk=fastMode?(+lsGet('ec_ckpt')||0):checkpoint;
+  if(playerName) h+='<span class="chip">👤 '+escH(playerName)+'</span>';
+  if(_nHi>0) h+='<span class="chip">🏆 Best '+_nHi.toLocaleString()+'</span>';
+  if(_fHi>0) h+='<span class="chip">⚡ Fast best '+_fHi.toLocaleString()+'</span>';
+  if(_nLv>0) h+='<span class="chip">🪜 Level '+_nLv+'</span>';
+  if(_nCk>=5) h+='<span class="chip">🚩 Starts at Level '+_nCk+'</span>';
   h+='<span class="chip">🪙 '+coins.toLocaleString()+'</span>';
   h+='<span class="chip">🔥 '+streak+'-day streak</span>';
   if(streakBonus>0) h+='<span class="chip">🎁 +'+streakBonus+' bonus '+(streakBonus>1?'lives':'life')+'</span>';
@@ -714,7 +760,7 @@ let squishT=0;        // landing squish countdown
 const SPD_MULTS=[0.9, 1.05, 1.25, 1.5, 1.8, 2.15, 2.55, 3.0];   // no more crawling buckets
 function randSpd(base){ return Math.min(13*SPDK, base*SPDK*SPD_MULTS[Math.floor(Math.random()*SPD_MULTS.length)]); }
 // Speed grows with level (faster buckets), capping at the high end
-function baseSpd(l){ return l<=3 ? 1.35 : Math.min(1.35+(l-3)*0.02, 5.2); }
+function baseSpd(l){ return (l<=3 ? 1.35 : Math.min(1.35+(l-3)*0.02, 5.2))*(fastMode?1.45:1); }
 
 function mkBowl(y, stat){
   const spd = stat ? 0 : randSpd(baseSpd(level));
@@ -885,7 +931,7 @@ function sfxMiss(){
 }
 
 function startGame(arcade){
-  if(arcade!==undefined) arcadeMode=!!arcade;   // PLAY=false, ARCADE=true, Retry keeps current
+  if(arcade!==undefined){ const _f=(arcade==='fast'); switchMode(_f); arcadeMode=_f?false:!!arcade; }   // PLAY=false, ARCADE=true, Retry keeps current
   if(arcadeMode) pickArcadeTheme();
   initCv();
   saveStats(); _bestAtStart=hiScore;
@@ -919,6 +965,7 @@ function startGame(arcade){
   eggState='intro';   // blocked until hen anim completes
   dying=false;
   henAnim={t:0};
+  if(fastMode){ henAnim=null; eggState='sitting'; spawnGem(); }   // fast mode: straight into the action
 
   running=true;
   _prevTs=0; _acc=0;
@@ -1102,7 +1149,7 @@ function catchBowl(){
   if(off<=0.25){pts=150;label='PERFECT ✦';col='#7af08a';}
   else if(off<=0.60){pts=80;label='GOOD ✓';col='#ffe46a';}
   else{pts=30;label='NICE';col='#f8c858';}
-  let earned=pts*combo*(puX2>0?2:1);
+  let earned=Math.round(pts*combo*(puX2>0?2:1)*(fastMode?1.5:1));
   if(tb.gold){ earned*=3; label='GOLDEN ✦'; col='#ffd23a'; addCoins(10); }
   addCoins(off<=0.25?3:(off<=0.60?2:1));
   score+=earned;
@@ -1149,7 +1196,7 @@ function catchBowl(){
 
 /* ── Slide (top bowl caught → shift everything down) ─────────────────── */
 function startSlide(){
-  slideAnim={t:0, total:32};
+  slideAnim={t:0, total:fastMode?14:32};
 }
 function finishSlide(){
   const nextL=level+1;
@@ -1170,6 +1217,7 @@ function finishSlide(){
     else{                       b1moves=true;  b2moves=true;  } // egg bowl + top
   }
 
+  if(fastMode){ b2moves=true; b1moves=nextL>=3; }   // fast mode: no breathers, bowls always on the move
   const b0={...bowls[1],y:YPOS[0],speed:0,x:FL+FW/2-BOWL_W/2}; // always stationary
   const b1spd=b1moves?randSpd(baseSpd(nextL)):0;
   const b1x=b1moves?FL+Math.random()*(FW-BOWL_W):FL+FW/2-BOWL_W/2;
@@ -1182,7 +1230,7 @@ function finishSlide(){
   egg.offsetX=0; egg.angV=0;
   eggState='sitting'; slideAnim=null; spawnGem();
   level++;
-  if((level-1)%5===0 && level-1>checkpoint){ checkpoint=level-1; lsSet('ec_ckpt',String(checkpoint)); setTimeout(()=>showToast('🚩 Checkpoint saved: Level '+checkpoint),900); }
+  if((level-1)%5===0 && level-1>checkpoint){ checkpoint=level-1; lsSet(MK('ec_ckpt'),String(checkpoint)); setTimeout(()=>showToast('🚩 Checkpoint saved: Level '+checkpoint),900); }
   checkMilestones(); updateHUD(); themeCheck(false); levelUpFx();
 }
 
@@ -1204,7 +1252,7 @@ function onMiss(){
       const _nb=(score>_bestAtStart && score>0);
       $('newBest').style.display=_nb?'block':'none';
       document.querySelector('#goBox h2').textContent=_nb?'🎉 AMAZING!':'💔 GAME OVER';
-      document.getElementById('goMsg').textContent='Reached Level '+level;
+      document.getElementById('goMsg').textContent=(playerName?playerName+' · ':'')+(fastMode?'⚡ ':'')+'Reached Level '+level;
       document.getElementById('goScore').textContent=score.toLocaleString();
       $('goBestLine').textContent='Best: '+hiScore.toLocaleString()+'  ·  Top level: '+bestLevel;
       { const rb=$('retryBtn'), sb=$('startOverBtn'); if(rb) rb.textContent=checkpoint>=5?'↺ TRY AGAIN · Lvl '+checkpoint:'↺ TRY AGAIN'; if(sb) sb.style.display=checkpoint>=5?'block':'none'; }
@@ -1231,6 +1279,60 @@ function onMiss(){
 
 function startOver(){ _startOver=true; startGame(); }
 
+/* ── Player profile ─────────────────────────────────────────────────── */
+function showProfile(){ renderProfile(); document.getElementById('profile').style.display='flex'; setTimeout(()=>{ try{ initGoogleButton(); }catch(e){} },50); }
+function hideProfile(){ document.getElementById('profile').style.display='none'; }
+function saveName(){
+  const v=(document.getElementById('pName').value||'').replace(/[<>]/g,'').trim().slice(0,16);
+  playerName=v; lsSet('ec_name',v); renderChips(); showToast(v?('Saved: '+v):'Name cleared'); hideProfile();
+}
+function renderProfile(){
+  document.getElementById('pName').value=playerName||'';
+  const a=document.getElementById('gArea');
+  if(gUser){
+    a.innerHTML='<div class="gUser">'+(gUser.picture?'<img alt="" referrerpolicy="no-referrer" src="'+escH(gUser.picture)+'">':'')+'<div style="flex:1"><b>'+escH(gUser.name||'Google user')+'</b><span>'+escH(gUser.email||'')+'</span></div></div><button class="gbtn ghost" style="margin-top:8px" onclick="googleSignOut()">Sign out of Google</button>';
+  } else {
+    a.innerHTML='<div id="gBtnHost"></div><button class="gbtn alt" id="gSignBtn" style="margin-top:8px" onclick="googleSignIn()">🔐 Sign in with Google</button>';
+  }
+  const nHi=fastMode?(+lsGet('ec_hi')||0):hiScore, fHi=fastMode?hiScore:(+lsGet('ec_hi_f')||0), nLv=fastMode?(+lsGet('ec_lvl')||0):bestLevel, fLv=fastMode?bestLevel:(+lsGet('ec_lvl_f')||0);
+  document.getElementById('pStats').innerHTML='🏆 Highest score: <b>'+nHi.toLocaleString()+'</b> · Level '+nLv+'<br>⚡ Fast mode: <b>'+fHi.toLocaleString()+'</b> · Level '+fLv;
+}
+function setGUser(u){
+  gUser={sub:u.sub||'',name:u.name||'',email:u.email||'',picture:u.picture||''}; lsSet('ec_guser',JSON.stringify(gUser));
+  if(!playerName && gUser.name){ playerName=gUser.name.split(' ')[0].slice(0,16); lsSet('ec_name',playerName); }
+  renderProfile(); renderChips(); showToast('Signed in as '+(gUser.name||gUser.email));
+}
+function googleSignOut(){
+  gUser=null; lsSet('ec_guser','null');
+  try{ if(window.google&&google.accounts&&google.accounts.id) google.accounts.id.disableAutoSelect(); }catch(e){}
+  try{ const SL=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.SocialLogin; if(SL) SL.logout({provider:'google'}); }catch(e){}
+  renderProfile(); renderChips(); setTimeout(()=>{ try{ initGoogleButton(); }catch(e){} },50);
+}
+function _jwt(t){ try{ const p=t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'); return JSON.parse(decodeURIComponent(escape(atob(p)))); }catch(e){ return null; } }
+function _loadGIS(){ return new Promise((ok,no)=>{ if(window.google&&google.accounts&&google.accounts.id) return ok(); const sc=document.createElement('script'); sc.src='https://accounts.google.com/gsi/client'; sc.async=true; sc.onload=ok; sc.onerror=()=>no(new Error('gis')); document.head.appendChild(sc); }); }
+function _isNative(){ try{ return !!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()); }catch(e){ return false; } }
+async function initGoogleButton(){
+  if(gUser||!GOOGLE_CLIENT_ID||_isNative()) return;
+  const host=document.getElementById('gBtnHost'); if(!host) return;
+  await _loadGIS();
+  google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:r=>{ const u=_jwt(r.credential); if(u) setGUser(u); },auto_select:false});
+  google.accounts.id.renderButton(host,{theme:'outline',size:'large',shape:'pill',text:'signin_with',width:260});
+  const b=document.getElementById('gSignBtn'); if(b) b.style.display='none';
+}
+async function googleSignIn(){
+  try{
+    const SL=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.SocialLogin;
+    if(SL){
+      await SL.initialize({google:{webClientId:GOOGLE_CLIENT_ID}});
+      const r=await SL.login({provider:'google',options:{scopes:['email','profile']}});
+      const p=(r&&r.result&&r.result.profile)||{}; setGUser({sub:p.id,name:p.name,email:p.email,picture:p.imageUrl}); return;
+    }
+  }catch(e){ showToast('Google sign-in was cancelled or failed'); return; }
+  if(!GOOGLE_CLIENT_ID){ showToast('Google sign-in is not set up yet — add the client ID'); return; }
+  if(_isNative()){ showToast('Google sign-in needs the app update'); return; }
+  try{ await initGoogleButton(); }catch(e){ showToast('Could not reach Google — check your connection'); }
+}
+
 /* ── Milestones ──────────────────────────────────────────────────────── */
 function checkMilestones(){
   for(const m of MILESTONES){
@@ -1247,7 +1349,7 @@ function themeCheck(force){
   const t=getTheme(level);
   if(t!==curTheme||force){
     curTheme=t;
-    document.getElementById('themeLabel').textContent=(arcadeMode?'🎲 ':'')+(THEME_LABELS[t]||t);
+    document.getElementById('themeLabel').textContent=(fastMode?'⚡ ':'')+(arcadeMode?'🎲 ':'')+(THEME_LABELS[t]||t);
     spawnParticles(t);
     if(!bgCache[t]) bgCache[t]=makeBg(t);
   }
@@ -1373,8 +1475,8 @@ function levelUpFx(){
   const b=$('lvlBanner'); if(!b) return;
   b.innerHTML='LEVEL '+level+'<small>'+(THEME_LABELS[curTheme]||'')+'</small>';
   b.style.display='block'; b.style.animation='none'; void b.offsetWidth;
-  b.style.animation='lvlBanner 1.3s ease forwards';
-  clearTimeout(b._t); b._t=setTimeout(()=>{ b.style.display='none'; },1350);
+  b.style.animation='lvlBanner '+(fastMode?'.7':'1.3')+'s ease forwards';
+  clearTimeout(b._t); b._t=setTimeout(()=>{ b.style.display='none'; },fastMode?750:1350);
   burst(W/2,H*.40,24,['#ffd36a','#ffffff','#7af08a','#6ac8ff'],'star');
 }
 function pauseGame(){
@@ -1394,7 +1496,7 @@ function resumeGame(){
 /* ── Share / install / rate ──────────────────────────────────────────── */
 async function shareGame(fromGO){
   const text=fromGO
-    ? '🥚 I reached Level '+level+' (score '+score.toLocaleString()+') in Egg Climb! Can you beat me? 👇'
+    ? '🥚 '+(playerName?playerName+' reached':'I reached')+' Level '+level+' (score '+score.toLocaleString()+')'+(fastMode?' in ⚡ Fast Mode':'')+' in Egg Climb! Can you beat me? 👇'
     : '🥚 Egg Climb – a free one-tap arcade game. '+(bestLevel>0?'My best: Level '+bestLevel+'. ':'')+'Can you beat me? 👇';
   const url=isApp()?PLAY_URL:SITE_URL;
   try{
