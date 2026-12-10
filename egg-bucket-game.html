@@ -240,7 +240,8 @@ canvas{display:block;position:fixed;top:0;left:0;image-rendering:auto;}
     <button class="gbtn green" id="dblBtn" onclick="doubleCoins()" style="display:none;">📺 Double coins</button>
     <button class="gbtn alt" id="watchAdBtn" onclick="watchAdContinue()" style="display:none;">📺 Watch Ad to Continue</button>
     <button class="gbtn purple" id="coinContBtn" onclick="continueWithCoins()" style="display:none;">🪙 Continue (50 coins)</button>
-    <button class="gbtn big" onclick="startGame()">↺ TRY AGAIN</button>
+    <button class="gbtn big" id="retryBtn" onclick="startGame()">↺ TRY AGAIN</button>
+    <button class="gbtn ghost" id="startOverBtn" onclick="startOver()" style="display:none;">⟲ Start from Level 1</button>
     <div class="row">
       <button class="gbtn green" onclick="shareGame(true)">📤 SHARE</button>
       <button class="gbtn ghost" onclick="showMenu()">☰ MENU</button>
@@ -521,6 +522,7 @@ window.addEventListener('load',()=>{ if(window.Capacitor) _initAdMob(); });
 let running=false, animId, dying=false;
 let level=1, lives=3, score=0, hiScore=(+lsGet('ec_hi')||0), combo=0;
 let bestLevel=(+lsGet('ec_lvl')||0), _bestAtStart=0, _lastScore=-1;
+let checkpoint=(+lsGet('ec_ckpt')||0), runStartLevel=1, _startOver=false;   // checkpoint = last multiple of 5 the player has crossed
 let fx=[], trail=[], shakeT=0, shakeDur=1, shakeMag=0;
 let streak=0, streakBonus=0;
 (function(){
@@ -670,6 +672,7 @@ function renderChips(){
   let h='';
   if(hiScore>0) h+='<span class="chip">🏆 Best '+hiScore.toLocaleString()+'</span>';
   if(bestLevel>0) h+='<span class="chip">🪜 Level '+bestLevel+'</span>';
+  if(checkpoint>=5) h+='<span class="chip">🚩 Starts at Level '+checkpoint+'</span>';
   h+='<span class="chip">🪙 '+coins.toLocaleString()+'</span>';
   h+='<span class="chip">🔥 '+streak+'-day streak</span>';
   if(streakBonus>0) h+='<span class="chip">🎁 +'+streakBonus+' bonus '+(streakBonus>1?'lives':'life')+'</span>';
@@ -890,8 +893,9 @@ function startGame(arcade){
   tutOn=(lsGet('ec_tut')!=='1');
   if(tutOn) coachShow('TAP anywhere to toss the egg into the glowing bowl',true); else coachHide();
   mProg('plays',1,true);
-  level=1; lives=3+streakBonus; score=0; combo=0; _lastScore=-1;
-  milestonesEarned=new Set();
+  level=(checkpoint>=5 && !_startOver)?checkpoint:1; _startOver=false; runStartLevel=level;
+  lives=3+streakBonus; score=0; combo=0; _lastScore=-1;
+  milestonesEarned=new Set(MILESTONES.filter(m=>m.l<=level).map(m=>m.l));   // no bonus lives re-granted for levels skipped by the checkpoint
   bgCache={}; particles=[]; curTheme='';
   slideAnim=null; squishT=0; scoreFxQueue=[]; fx=[]; trail=[]; shakeT=0; gems=[]; tapBuf=0;
   $('pause').style.display='none'; $('lvlBanner').style.display='none';
@@ -1177,7 +1181,9 @@ function finishSlide(){
   egg.y=seatY(bowls[1]); egg.x=bowls[1].x+BOWL_W/2;
   egg.offsetX=0; egg.angV=0;
   eggState='sitting'; slideAnim=null; spawnGem();
-  level++; checkMilestones(); updateHUD(); themeCheck(false); levelUpFx();
+  level++;
+  if((level-1)%5===0 && level-1>checkpoint){ checkpoint=level-1; lsSet('ec_ckpt',String(checkpoint)); setTimeout(()=>showToast('🚩 Checkpoint saved: Level '+checkpoint),900); }
+  checkMilestones(); updateHUD(); themeCheck(false); levelUpFx();
 }
 
 /* ── Miss / death ────────────────────────────────────────────────────── */
@@ -1201,6 +1207,7 @@ function onMiss(){
       document.getElementById('goMsg').textContent='Reached Level '+level;
       document.getElementById('goScore').textContent=score.toLocaleString();
       $('goBestLine').textContent='Best: '+hiScore.toLocaleString()+'  ·  Top level: '+bestLevel;
+      { const rb=$('retryBtn'), sb=$('startOverBtn'); if(rb) rb.textContent=checkpoint>=5?'↺ TRY AGAIN · Lvl '+checkpoint:'↺ TRY AGAIN'; if(sb) sb.style.display=checkpoint>=5?'block':'none'; }
       // Show rewarded ad button only if ad ready and not used this run
       const adBtn=document.getElementById('watchAdBtn');
       if(_adReady && !_adUsedThisRun){
@@ -1221,6 +1228,8 @@ function onMiss(){
     },900);
   }
 }
+
+function startOver(){ _startOver=true; startGame(); }
 
 /* ── Milestones ──────────────────────────────────────────────────────── */
 function checkMilestones(){
@@ -1359,7 +1368,7 @@ function renderTrail(){
   }
 }
 function levelUpFx(){
-  sfxLevel(); mProg('level',level);
+  sfxLevel(); mProg('level',level-runStartLevel+1);
   if(level%10===0){ burst(W*.3,H*.35,20,['#ffd36a','#ffffff','#7af08a'],'star'); burst(W*.7,H*.35,20,['#ff9a40','#ffffff','#6ac8ff'],'star'); shake(12,4*GS); showToast('🏆 Level '+level+' reached!'); }
   const b=$('lvlBanner'); if(!b) return;
   b.innerHTML='LEVEL '+level+'<small>'+(THEME_LABELS[curTheme]||'')+'</small>';
