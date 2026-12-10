@@ -70,6 +70,7 @@ function moreSheet(){
   h+=row('shareApp','📤','#E0F2FE','Share with friends','Help others eat better');
   if(!IN_APP&&/Android/i.test(navigator.userAgent))h+=row('getApp','📲','#DCFCE7','Get the Android app','Best experience + background reminders');
   h+=row('consult','👨‍⚕️','#ECFDF5','Ask a nutrition expert','Email homenet5523@gmail.com');
+  h+=row('curCredits','📷','#F1F5F9','Photo credits','Food photos from Wikimedia Commons');
   h+=row('feedback','💬','#FFEDD5','Send feedback','');
   h+=row('site','🌐','#E0E7FF','OrthoChronicles.info','Free ortho & health tools');
   h+=row('privacy','🔒','#F1F5F9','Privacy policy','');

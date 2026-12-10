@@ -1,0 +1,2403 @@
+{
+ "fr01": {
+  "food": "Banana",
+  "file": "Cavendish banana from Maracaibo.jpg",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg"
+ },
+ "fr02": {
+  "food": "Mango (Aam)",
+  "file": "Mangos - single and halved.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+ },
+ "fr03": {
+  "food": "Apple",
+  "file": "Red Apple.jpg",
+  "author": "Abhijit Tembhekar from Mumbai, India",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+ },
+ "fr04": {
+  "food": "Papaya",
+  "file": "Papaya - longitudinal section close-up view.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section_close-up_view.jpg"
+ },
+ "fr05": {
+  "food": "Guava (Amrood)",
+  "file": "Guava 5.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Guava_5.jpg"
+ },
+ "fr06": {
+  "food": "Watermelon (Tarbooz)",
+  "file": "Watermelon yellow 2024 G1.jpg",
+  "author": "George Chernilevsky",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Watermelon_yellow_2024_G1.jpg"
+ },
+ "fr12": {
+  "food": "Chikoo (Sapota)",
+  "file": "Sapota or chikoo.jpg",
+  "author": "Manasi R. Mukherjee",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sapota_or_chikoo.jpg"
+ },
+ "vg08": {
+  "food": "Okra (Bhindi)",
+  "file": "Okra (Abelmoschus esculentus) Feb 2019. DSC 0060 01.jpg",
+  "author": "ADARSHluck",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Okra_(Abelmoschus_esculentus)_Feb_2019._DSC_0060_01.jpg"
+ },
+ "vg09": {
+  "food": "Capsicum (Shimla Mirch)",
+  "file": "Baby Bell pepper ''Capsicum annuum'' .jpg",
+  "author": "Brocken Inaglory",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baby_Bell_pepper_%27%27Capsicum_annuum%27%27_.jpg"
+ },
+ "vg10": {
+  "food": "Bitter Gourd (Karela)",
+  "file": "White bitter gourd.jpg",
+  "author": "Suyash.dwivedi",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:White_bitter_gourd.jpg"
+ },
+ "vg11": {
+  "food": "Ridge Gourd (Turai)",
+  "file": "Ridge Gourd Southern India.jpg",
+  "author": "SnapMeUp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ridge_Gourd_Southern_India.jpg"
+ },
+ "vg13": {
+  "food": "Drumstick (Sahjan)",
+  "file": "Drumsticks or Moringa.jpg",
+  "author": "Mangosapiens",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drumsticks_or_Moringa.jpg"
+ },
+ "vg14": {
+  "food": "Carrot (Gajar)",
+  "file": "Carrots of many colors.jpg",
+  "author": "Stephen Ausmus",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg"
+ },
+ "vg12": {
+  "food": "Bottle Gourd (Lauki)",
+  "file": "Bottle Gourd Curry.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bottle_Gourd_Curry.jpg"
+ },
+ "vg17": {
+  "food": "Radish (Mooli)",
+  "file": "Radish 3371103037 4ab07db0bf o.jpg",
+  "author": "Self, en:User:Jengod",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg"
+ },
+ "vg15": {
+  "food": "Beetroot (Chukandar)",
+  "file": "Beetroots in a basket.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beetroots_in_a_basket.jpg"
+ },
+ "vg16": {
+  "food": "Fenugreek leaves (Methi)",
+  "file": "Washed fenugreek leaves for cooking methi-chadachadi.jpg",
+  "author": "Subhashish Panigrahi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Washed_fenugreek_leaves_for_cooking_methi-chadachadi.jpg"
+ },
+ "vg19": {
+  "food": "Sweet Potato (Shakarkandi)",
+  "file": "Sweet Potato Snack.jpg",
+  "author": "Louiesemendez",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Snack.jpg"
+ },
+ "vg18": {
+  "food": "Cucumber (Kheera)",
+  "file": "Cucumber in jaffna.JPG",
+  "author": "Maathavan",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cucumber_in_jaffna.JPG"
+ },
+ "vg20": {
+  "food": "Colocasia (Arbi)",
+  "file": "Colocasia Sp 6064.jpg",
+  "author": "Vengolis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colocasia_Sp_6064.jpg"
+ },
+ "gr01": {
+  "food": "Chapati / Roti (plain)",
+  "file": "Chapati roti.jpg",
+  "author": "Euniceyeoh07",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chapati_roti.jpg"
+ },
+ "gr02": {
+  "food": "Paratha (plain, 1 pc ~70g)",
+  "file": "Paratha from Narathiwas, Thailand.jpg",
+  "author": "Vee Satayamas",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paratha_from_Narathiwas,_Thailand.jpg"
+ },
+ "gr03": {
+  "food": "Boiled Rice (cooked)",
+  "file": "Boiled white rice with sauce.jpg",
+  "author": "Meritkosy",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boiled_white_rice_with_sauce.jpg"
+ },
+ "gr05": {
+  "food": "Poha (flattened rice, cooked)",
+  "file": "Poha with tomato sause.jpg",
+  "author": "Mrsagar105",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poha_with_tomato_sause.jpg"
+ },
+ "gr04": {
+  "food": "Brown Rice (cooked)",
+  "file": "Brown Rice.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_Rice.jpg"
+ },
+ "gr08": {
+  "food": "Bajra Roti (pearl millet)",
+  "file": "\"Bajra ki roti\".jpg",
+  "author": "Prerita nama",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Bajra_ki_roti%22.jpg"
+ },
+ "gr07": {
+  "food": "Sooji / Rava (raw)",
+  "file": "Sooji or Rava Cheela.JPG",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sooji_or_Rava_Cheela.JPG"
+ },
+ "gr10": {
+  "food": "Whole Wheat Bread (1 slice)",
+  "file": "Vegan no-knead whole wheat bread loaf, September 2010.jpg",
+  "author": "Veganbaking.net",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegan_no-knead_whole_wheat_bread_loaf,_September_2010.jpg"
+ },
+ "gr09": {
+  "food": "Jowar Roti (sorghum)",
+  "file": "Uncultivated Greens with Jowar Roti - Zaheerabad.jpg",
+  "author": "అనిల్ ఉప్పలపాటి",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uncultivated_Greens_with_Jowar_Roti_-_Zaheerabad.jpg"
+ },
+ "dl03": {
+  "food": "Chana Dal (cooked)",
+  "file": "Chana Ko Dal.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chana_Ko_Dal.jpg"
+ },
+ "dl02": {
+  "food": "Moong Dal (cooked)",
+  "file": "Green Moong Dal.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Moong_Dal.jpg"
+ },
+ "dl04": {
+  "food": "Masoor Dal (cooked)",
+  "file": "Kali Masoor Ki Dal Ka Salan.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kali_Masoor_Ki_Dal_Ka_Salan.JPG"
+ },
+ "dl05": {
+  "food": "Rajma (cooked)",
+  "file": "Chitra Rajma.jpg",
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chitra_Rajma.jpg"
+ },
+ "dl07": {
+  "food": "Black Chana (kala chana, cooked)",
+  "file": "Black chana curry.JPG",
+  "author": "Chrystledsouza",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_chana_curry.JPG"
+ },
+ "dl06": {
+  "food": "Kabuli Chana (cooked)",
+  "file": "WHITE KABULI CHANA.jpg",
+  "author": "Ranjithkumar Murugesan",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:WHITE_KABULI_CHANA.jpg"
+ },
+ "dl08": {
+  "food": "Moong Sprouts (raw)",
+  "file": "Moong Beans sprouts.jpg",
+  "author": "অনিরুদ্ধ সরকার",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moong_Beans_sprouts.jpg"
+ },
+ "dl09": {
+  "food": "Soybean (cooked)",
+  "file": "Soybean.USDA.jpg",
+  "author": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg"
+ },
+ "da03": {
+  "food": "Paneer (cottage cheese)",
+  "file": "Panir Paneer Indian cheese fresh.jpg",
+  "author": "Sonja Pauen - Stanhopea",
+  "license": "CC BY 2.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
+ },
+ "da07": {
+  "food": "Lassi (sweet, 200ml)",
+  "file": "Lassi 1.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lassi_1.jpg"
+ },
+ "da06": {
+  "food": "Skimmed Milk",
+  "file": "Skim milk poured into cereal bowl.jpg",
+  "author": "Kim Piper Werker from Vancouver, BC, Canada",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skim_milk_poured_into_cereal_bowl.jpg"
+ },
+ "pr01": {
+  "food": "Chicken Breast (grilled)",
+  "file": "020240103 Boiled chicken breast.jpg",
+  "author": "Silar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:020240103_Boiled_chicken_breast.jpg"
+ },
+ "da09": {
+  "food": "Cheese (Amul processed, 1 cube ~20g)",
+  "file": "Asadero cheese from Licon Dairy.jpg",
+  "author": "Megalibrarygirl",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Asadero_cheese_from_Licon_Dairy.jpg"
+ },
+ "pr02": {
+  "food": "Egg (whole, 1 large ~50g)",
+  "file": "Chicken Egg without Eggshell 5859.jpg",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg"
+ },
+ "pr03": {
+  "food": "Egg White (1 large)",
+  "file": "Steamed Egg White in Coconut.jpg",
+  "author": "karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_Egg_White_in_Coconut.jpg"
+ },
+ "pr06": {
+  "food": "Chicken Tikka (100g)",
+  "file": "Chicken tikka in Araku Valley, Andhra Pradesh 01.jpg",
+  "author": "Satdeep Gill",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_in_Araku_Valley,_Andhra_Pradesh_01.jpg"
+ },
+ "pr07": {
+  "food": "Egg White (1 large)",
+  "file": "Steamed Egg White in Coconut.jpg",
+  "author": "karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_Egg_White_in_Coconut.jpg"
+ },
+ "pr09": {
+  "food": "Soya Chunks (dry, 50g)",
+  "file": "Soya Chunks Masala.jpg",
+  "author": "Aiswaryamenonp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soya_Chunks_Masala.jpg"
+ },
+ "pr04": {
+  "food": "Fish Rohu (cooked)",
+  "file": "Rohu fish fry.jpg",
+  "author": "Ubanerjee08",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rohu_fish_fry.jpg"
+ },
+ "pr05": {
+  "food": "Mutton (cooked)",
+  "file": "Mutton chop.jpg",
+  "author": "Tvabutzku1234",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_chop.jpg"
+ },
+ "pr10": {
+  "food": "Chicken Curry (1 bowl 250g)",
+  "file": "Chicken Curry 9.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_9.jpg"
+ },
+ "pr11": {
+  "food": "Chicken Tikka (6 pcs ~150g)",
+  "file": "Chicken tikka in Araku Valley, Andhra Pradesh 01.jpg",
+  "author": "Satdeep Gill",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_in_Araku_Valley,_Andhra_Pradesh_01.jpg"
+ },
+ "pr13": {
+  "food": "Tandoori Chicken (half, ~200g)",
+  "file": "Tandoori chicken Indian.jpg",
+  "author": "pelican",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tandoori_chicken_Indian.jpg"
+ },
+ "pr12": {
+  "food": "Butter Chicken (1 bowl 250g)",
+  "file": "Butter chicken rice bowl - chaiiwala 2024-02-10.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Butter_chicken_rice_bowl_-_chaiiwala_2024-02-10.jpg"
+ },
+ "pr16": {
+  "food": "Chicken Wings (4 pcs ~120g)",
+  "file": "Buffalo Burgers Buffalo Chicken Wings (36082467922).jpg",
+  "author": "Willis Lam",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Buffalo_Burgers_Buffalo_Chicken_Wings_(36082467922).jpg"
+ },
+ "pr15": {
+  "food": "Chicken Keema (100g)",
+  "file": "Chicken Keema Paratha.JPG",
+  "author": "Kamalesh Bharadwaj",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_Keema_Paratha.JPG"
+ },
+ "pr17": {
+  "food": "Chicken Leg Piece (1 pc ~120g)",
+  "file": "Roasted chicken leg piece-MB20.jpg",
+  "author": "Rajeeb Dutta",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roasted_chicken_leg_piece-MB20.jpg"
+ },
+ "pr19": {
+  "food": "Mutton Biryani (1 bowl 300g)",
+  "file": "A home made plate of mutton biryani served with chicken kassa cooked in the bengali style.jpg",
+  "author": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg"
+ },
+ "pr18": {
+  "food": "Mutton Curry (1 bowl 250g)",
+  "file": "Mutton Curry (44786).jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_Curry_(44786).jpg"
+ },
+ "pr20": {
+  "food": "Mutton Keema (100g)",
+  "file": "Mutton Keema 2.jpg",
+  "author": "Utkarshsingh.1992",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_Keema_2.jpg"
+ },
+ "pr22": {
+  "food": "Mutton Rogan Josh (250g)",
+  "file": "Mutton Rogan Josh curry.jpg",
+  "author": "Kajori.p",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_Rogan_Josh_curry.jpg"
+ },
+ "pr21": {
+  "food": "Mutton Seekh Kebab (2 pcs ~100g)",
+  "file": "Mutton Seekh Kebab getting grilled.jpg",
+  "author": "Parthanemo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_Seekh_Kebab_getting_grilled.jpg"
+ },
+ "pr23": {
+  "food": "Fish Curry (1 bowl 250g)",
+  "file": "Manglorean style white pomfret fish curry-My home Bangalore-Karn.jpg",
+  "author": "Shruthi Gaurav Alva",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manglorean_style_white_pomfret_fish_curry-My_home_Bangalore-Karn.jpg"
+ },
+ "pr25": {
+  "food": "Surmai / King Fish (cooked 100g)",
+  "file": "Vangiram Fish Seer fish King fish Fry.jpg",
+  "author": "Thamizhpparithi Maari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vangiram_Fish_Seer_fish_King_fish_Fry.jpg"
+ },
+ "pr24": {
+  "food": "Fish Fry / Tawa Fish (150g)",
+  "file": "Anjal Fish Tawa Fry 3.jpg",
+  "author": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anjal_Fish_Tawa_Fry_3.jpg"
+ },
+ "pr26": {
+  "food": "Pomfret (grilled 150g)",
+  "file": "2006 library Pomfret Vermont 241047150.jpg",
+  "author": "Jared and Corin",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2006_library_Pomfret_Vermont_241047150.jpg"
+ },
+ "pr27": {
+  "food": "Prawns / Shrimp (cooked 100g)",
+  "file": "Maxia-prawn shrimp paste.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maxia-prawn_shrimp_paste.jpg"
+ },
+ "pr28": {
+  "food": "Prawn Curry (1 bowl 250g)",
+  "file": "King prawn curry - Sunoso.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:King_prawn_curry_-_Sunoso.jpg"
+ },
+ "pr30": {
+  "food": "Salmon (grilled 100g)",
+  "file": "Pink salmon FWS.jpg",
+  "author": "Timothy Knepp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pink_salmon_FWS.jpg"
+ },
+ "pr31": {
+  "food": "Hilsa / Ilish (cooked 100g)",
+  "file": "Bhapa Ilish - Traditional Bengali Steamed Hilsa Fish.jpg",
+  "author": "AnsLibFan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhapa_Ilish_-_Traditional_Bengali_Steamed_Hilsa_Fish.jpg"
+ },
+ "pr32": {
+  "food": "Lamb Chops (2 pcs ~120g)",
+  "file": "Liat Portal for Foodie Disorder – Lamb chops with asparagus.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_%E2%80%93_Lamb_chops_with_asparagus.jpg"
+ },
+ "sn01": {
+  "food": "Peanuts (roasted)",
+  "file": "Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg"
+ },
+ "sn02": {
+  "food": "Almonds (Badam)",
+  "file": "Almonds - in shell, shell cracked open, shelled, blanched.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg"
+ },
+ "sn03": {
+  "food": "Walnuts (Akhrot)",
+  "file": "Noces Walnuts Nueces.jpg",
+  "author": "Lmbuga (Luis Miguel Bugallo Sánchez)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noces_Walnuts_Nueces.jpg"
+ },
+ "sn04": {
+  "food": "Idli (1 pc ~40g)",
+  "file": "Button idli.JPG",
+  "author": "Randhirreddy at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Button_idli.JPG"
+ },
+ "sn06": {
+  "food": "Upma (1 bowl 200g)",
+  "file": "Upma South India.JPG",
+  "author": "Intodustin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG"
+ },
+ "sn08": {
+  "food": "Khichdi (1 bowl 200g)",
+  "file": "Spicy Khichdi.JPG",
+  "author": "Seena.ge",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spicy_Khichdi.JPG"
+ },
+ "sn13": {
+  "food": "Poha (1 plate 200g)",
+  "file": "Poha with tomato sause.jpg",
+  "author": "Mrsagar105",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poha_with_tomato_sause.jpg"
+ },
+ "sn11": {
+  "food": "Pav Bhaji (2 pav + bhaji)",
+  "file": "Pav bhaji SWW.jpg",
+  "author": "Solowomanwalks",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pav_bhaji_SWW.jpg"
+ },
+ "sn12": {
+  "food": "Chole (1 bowl 200g)",
+  "file": "Chole Bhature 6.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_6.jpg"
+ },
+ "cf02": {
+  "food": "Coffee with Milk & Sugar (1 tsp sugar)",
+  "file": "Instant coffee with milk powder, 3-in-1 coffee drink, Ai Petri, Crimea.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Instant_coffee_with_milk_powder,_3-in-1_coffee_drink,_Ai_Petri,_Crimea.jpg"
+ },
+ "cf09": {
+  "food": "Dalgona Coffee (240ml)",
+  "file": "Homemade Dalgona Coffee - Odisha.jpg",
+  "author": "Sangram Keshari Senapati",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_Dalgona_Coffee_-_Odisha.jpg"
+ },
+ "cf07": {
+  "food": "Cold Coffee with Milk (300ml)",
+  "file": "Homemade Cold Coffee(Indian Style)- Kolkata.jpg",
+  "author": "TAPAS KUMAR HALDER",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_Cold_Coffee(Indian_Style)-_Kolkata.jpg"
+ },
+ "te01": {
+  "food": "Black Tea (plain, no sugar)",
+  "file": "Cup of black tea.JPG",
+  "author": "AntanO",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG"
+ },
+ "cf10": {
+  "food": "Filter Coffee South Indian (180ml)",
+  "file": "Traditional South Indian filter Coffee made with creamy milk at Kempegowda International Airport Bangalore - 2026.jpg",
+  "author": "Dev Jadiya",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_South_Indian_filter_Coffee_made_with_creamy_milk_at_Kempegowda_International_Airport_Bangalore_-_2026.jpg"
+ },
+ "cf11": {
+  "food": "Bulletproof Coffee (240ml + 1tbsp butter + 1tbsp MCT)",
+  "file": "Bulletproof Coffee.jpg",
+  "author": "thedabblist",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bulletproof_Coffee.jpg"
+ },
+ "te04": {
+  "food": "Green Tea (plain)",
+  "file": "Pu'er tea, Green tea, Chinese tea, Rostov-on-Don, Russia.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pu%27er_tea,_Green_tea,_Chinese_tea,_Rostov-on-Don,_Russia.jpg"
+ },
+ "te03": {
+  "food": "Masala Chai (with milk, no sugar)",
+  "file": "Masala Chai.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg"
+ },
+ "te02": {
+  "food": "Masala Chai (with milk & 1 tsp sugar)",
+  "file": "Masala Chai.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg"
+ },
+ "te05": {
+  "food": "Ginger Tea (adrak chai, with milk)",
+  "file": "Ginger tea-01.jpg",
+  "author": "Gleb from St.Petersburg, Russia",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginger_tea-01.jpg"
+ },
+ "te06": {
+  "food": "Lemon Tea (no sugar)",
+  "file": "Lemon tea 2.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lemon_tea_2.jpg"
+ },
+ "te08": {
+  "food": "Kashmiri Noon Chai (pink tea, 200ml)",
+  "file": "Kashmiri Chai.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kashmiri_Chai.JPG"
+ },
+ "te10": {
+  "food": "Iced Tea (lemon, sweetened, 250ml)",
+  "file": "Iced Tea from flickr.jpg",
+  "author": "Melissa Doroquez",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg"
+ },
+ "te11": {
+  "food": "Chamomile Tea",
+  "file": "Yuja chamomile tea.jpg",
+  "author": "Coffeevore",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuja_chamomile_tea.jpg"
+ },
+ "sh02": {
+  "food": "Mango Lassi (300ml)",
+  "file": "Mango Lassi .jpg",
+  "author": "Misaochan",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mango_Lassi_.jpg"
+ },
+ "sh03": {
+  "food": "Strawberry Shake (300ml)",
+  "file": "Strawberry-Mint Liquid Nitrogen Shake at HBurger in Denver.jpg",
+  "author": "vxla from Chicago, US",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Strawberry-Mint_Liquid_Nitrogen_Shake_at_HBurger_in_Denver.jpg"
+ },
+ "sh04": {
+  "food": "Chocolate Milk Shake (300ml)",
+  "file": "Chocolate milk shake - The Bystander Cafe.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_milk_shake_-_The_Bystander_Cafe.jpg"
+ },
+ "sh10": {
+  "food": "Thandai (200ml, festival milk drink)",
+  "file": "Thandai Drink.JPG",
+  "author": "Nithyascorner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thandai_Drink.JPG"
+ },
+ "sh13": {
+  "food": "Chocolate Protein Shake (30g whey + 250ml milk)",
+  "file": "Protein shake.jpg",
+  "author": "Sandstein",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Protein_shake.jpg"
+ },
+ "ju01": {
+  "food": "Orange Juice (fresh, 200ml)",
+  "file": "Orange juice 1 edit1.jpg",
+  "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"
+ },
+ "ju04": {
+  "food": "Watermelon Juice (200ml)",
+  "file": "Watermelon Juice 1.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Watermelon_Juice_1.jpg"
+ },
+ "ju05": {
+  "food": "Pomegranate Juice (200ml)",
+  "file": "Pomegranate Juice (2019).jpg",
+  "author": "Augustus Binu : flickr",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+ },
+ "ju06": {
+  "food": "Sugarcane Juice (200ml)",
+  "file": "Sugarcane juice Flavours.jpg",
+  "author": "Sayhi2kojo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sugarcane_juice_Flavours.jpg"
+ },
+ "ju07": {
+  "food": "Coconut Water (200ml)",
+  "file": "Coconut water pelepas haus.jpg",
+  "author": "Nofa septayani",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_water_pelepas_haus.jpg"
+ },
+ "ju10": {
+  "food": "Carrot Juice (200ml)",
+  "file": "Carrot juice - July 2023 - Sarah Stierch.jpg",
+  "author": "Missvain",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carrot_juice_-_July_2023_-_Sarah_Stierch.jpg"
+ },
+ "ju11": {
+  "food": "Beetroot Juice (200ml)",
+  "file": "Beetroot juice homemade.jpg",
+  "author": "Dhivya Bharathi Official",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beetroot_juice_homemade.jpg"
+ },
+ "ju12": {
+  "food": "Pineapple Juice (200ml)",
+  "file": "Pineapple Juice in Glass Jar.jpg",
+  "author": "Srini297",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pineapple_Juice_in_Glass_Jar.jpg"
+ },
+ "ju13": {
+  "food": "Grape Juice (200ml)",
+  "file": "Green grape juice.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_grape_juice.jpg"
+ },
+ "ju14": {
+  "food": "Tomato Juice (200ml)",
+  "file": "Tomato Juice.jpg",
+  "author": "Davide",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_Juice.jpg"
+ },
+ "ju18": {
+  "food": "Jaljeera (200ml)",
+  "file": "Jaljeera.jpg",
+  "author": "HchGee14",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaljeera.jpg"
+ },
+ "vs01": {
+  "food": "Green Salad (lettuce, cucumber, tomato)",
+  "file": "Green Salad - Flat Iron 2026-02-24.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Salad_-_Flat_Iron_2026-02-24.jpg"
+ },
+ "vs02": {
+  "food": "Kachumber Salad (cucumber+tomato+onion)",
+  "file": "Kachumber Salad.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kachumber_Salad.JPG"
+ },
+ "vs03": {
+  "food": "Carrot & Cucumber Salad",
+  "file": "Cumumber & carrot salad 260926.jpg",
+  "author": "Joydeep Chakraborty",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cumumber_%26_carrot_salad_260926.jpg"
+ },
+ "vs09": {
+  "food": "Greek Salad (200g)",
+  "file": "Greek Salad from Thessaloniki.jpg",
+  "author": "Armineaghayan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Greek_Salad_from_Thessaloniki.jpg"
+ },
+ "vs12": {
+  "food": "Boiled Egg & Vegetable Salad (200g)",
+  "file": "Vegetables salad garnished with boiled eggs.jpg",
+  "author": "Halima Waziri",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegetables_salad_garnished_with_boiled_eggs.jpg"
+ },
+ "vs16": {
+  "food": "Caesar Salad (200g)",
+  "file": "Caesar Salad - Purezza 2023-11-22.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caesar_Salad_-_Purezza_2023-11-22.jpg"
+ },
+ "vs20": {
+  "food": "Avocado & Tomato Salad (200g)",
+  "file": "2014 avocado salad tomato salsa toasted baguette.jpg",
+  "author": "Takeaway",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_avocado_salad_tomato_salsa_toasted_baguette.jpg"
+ },
+ "fs01": {
+  "food": "Mixed Fruit Salad (seasonal Indian fruits)",
+  "file": "Mixed Fruit Salad in Dibrugarh,Assam,India.jpg",
+  "author": "Nilotpal Hazarika123",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_Fruit_Salad_in_Dibrugarh,Assam,India.jpg"
+ },
+ "fs02": {
+  "food": "Fruit Salad with Cream (200g)",
+  "file": "Mysore Special Fruit Salad With Ice Cream.jpg",
+  "author": "Manjeshwari poet mysore",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mysore_Special_Fruit_Salad_With_Ice_Cream.jpg"
+ },
+ "fs08": {
+  "food": "Chaat Fruit Salad (with chaat masala, 200g)",
+  "file": "Fruit chaat with ice-cream.jpg",
+  "author": "Shreya13jain",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fruit_chaat_with_ice-cream.jpg"
+ },
+ "cf18": {
+  "food": "Irish Coffee (200ml, with whisky & cream)",
+  "file": "Irish Coffee layers.jpg",
+  "author": "Mannivu",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Irish_Coffee_layers.jpg"
+ },
+ "cf21": {
+  "food": "Cold Brew Coffee (200ml, no milk)",
+  "file": "Maple Cream Cold Brew - Trading Post Coffee Roasters 2026-07-16.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maple_Cream_Cold_Brew_-_Trading_Post_Coffee_Roasters_2026-07-16.jpg"
+ },
+ "fr16": {
+  "food": "Chikoo / Sapota (1 medium)",
+  "file": "Sapota or chikoo.jpg",
+  "author": "Manasi R. Mukherjee",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sapota_or_chikoo.jpg"
+ },
+ "fr18": {
+  "food": "Strawberry (100g)",
+  "file": "Strawberry-1.jpg",
+  "author": "علاء",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Strawberry-1.jpg"
+ },
+ "fr19": {
+  "food": "Kiwi (1 medium)",
+  "file": "Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg",
+  "author": "Luc Viatour",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg"
+ },
+ "vg21": {
+  "food": "Green Beans (French beans, 100g)",
+  "file": "Four Different Varieties of Green Beans (Phaseolus vulgaris).jpg",
+  "author": "Christopher Franz",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_Different_Varieties_of_Green_Beans_(Phaseolus_vulgaris).jpg"
+ },
+ "vg23": {
+  "food": "Green Chilli (100g)",
+  "file": "Bhiwapur Chilli - Green Unripened.jpg",
+  "author": "Dr. Narayan Chindhuji Lambat",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhiwapur_Chilli_-_Green_Unripened.jpg"
+ },
+ "gr13": {
+  "food": "Bajra Roti (1 pc ~50g)",
+  "file": "\"Bajra ki roti\".jpg",
+  "author": "Prerita nama",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Bajra_ki_roti%22.jpg"
+ },
+ "gr12": {
+  "food": "Brown Rice (cooked, 100g)",
+  "file": "Brown Rice.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_Rice.jpg"
+ },
+ "gr14": {
+  "food": "Ragi / Finger Millet (flour, 100g)",
+  "file": "Ragi laddu - Finger Millet Laddu.jpg",
+  "author": "Nskjnv",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragi_laddu_-_Finger_Millet_Laddu.jpg"
+ },
+ "dl11": {
+  "food": "Sprouted Moong (100g)",
+  "file": "A sprout of moong dal, mung beans.jpg",
+  "author": "rayb777",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_sprout_of_moong_dal,_mung_beans.jpg"
+ },
+ "sn14": {
+  "food": "Dhokla (2 pcs ~120g)",
+  "file": "Dhokla Home Made,Duliajan,Assam.jpg",
+  "author": "Das Mousumi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dhokla_Home_Made,Duliajan,Assam.jpg"
+ },
+ "sn16": {
+  "food": "Masala Dosa (1 large)",
+  "file": "Masala dosa 01.jpg",
+  "author": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg"
+ },
+ "sn15": {
+  "food": "Vada Pav (1 pc)",
+  "file": "Crunchy Crispy Vada pav.jpg",
+  "author": "Sharvarism",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crunchy_Crispy_Vada_pav.jpg"
+ },
+ "sn17": {
+  "food": "Aloo Paratha (1 pc with 1 tsp ghee)",
+  "file": "Aloo Paratha (96238).jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha_(96238).jpg"
+ },
+ "bev01": {
+  "food": "Coconut Water (1 glass 250ml)",
+  "file": "Coconut water pelepas haus.jpg",
+  "author": "Nofa septayani",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_water_pelepas_haus.jpg"
+ },
+ "sn18": {
+  "food": "Rajma Chawal (1 plate 350g)",
+  "file": "Rajma Chawal Thali.jpg",
+  "author": "Medhi jyoti",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rajma_Chawal_Thali.jpg"
+ },
+ "bev02": {
+  "food": "Sweet Lassi (1 glass 250ml)",
+  "file": "Sweet lassi with roohafza.JPG",
+  "author": "Shumayla Zafri",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweet_lassi_with_roohafza.JPG"
+ },
+ "xb01": {
+  "food": "Coffee with Milk (no sugar)",
+  "file": "Instant coffee with milk, Rostov-on-Don, Russia.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Instant_coffee_with_milk,_Rostov-on-Don,_Russia.jpg"
+ },
+ "xb03": {
+  "food": "Instant Coffee with Milk (no sugar)",
+  "file": "Instant coffee with milk, Rostov-on-Don, Russia.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Instant_coffee_with_milk,_Rostov-on-Don,_Russia.jpg"
+ },
+ "xb02": {
+  "food": "Filter Coffee (no sugar)",
+  "file": "Piccolo at filter coffee at Wood St Coffee, Walthamstow.jpg",
+  "author": "Bex Walton",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piccolo_at_filter_coffee_at_Wood_St_Coffee,_Walthamstow.jpg"
+ },
+ "xb07": {
+  "food": "Cold Coffee (no sugar)",
+  "file": "Cold Coffee 3.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cold_Coffee_3.jpg"
+ },
+ "xb06": {
+  "food": "Tea with Milk (no sugar)",
+  "file": "Fresh Milk Tea 1.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fresh_Milk_Tea_1.jpg"
+ },
+ "si01": {
+  "food": "Plain Dosa",
+  "file": "Plain Dosa from North India.jpg",
+  "author": "Libreravi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plain_Dosa_from_North_India.jpg"
+ },
+ "si02": {
+  "food": "Rava Dosa",
+  "file": "Rava Mysore Dosa.jpg",
+  "author": "Oleg Yunakov",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rava_Mysore_Dosa.jpg"
+ },
+ "si03": {
+  "food": "Set Dosa",
+  "file": "Set Dosa 1.jpg",
+  "author": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Set_Dosa_1.jpg"
+ },
+ "si04": {
+  "food": "Uttapam",
+  "file": "Uttapam dosa.jpg",
+  "author": "Apoorva lakshmi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uttapam_dosa.jpg"
+ },
+ "si05": {
+  "food": "Medu Vada",
+  "file": "Aesthetic Medu Vadai.jpg",
+  "author": "Thamizhpparithi Maari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aesthetic_Medu_Vadai.jpg"
+ },
+ "si06": {
+  "food": "Ven Pongal",
+  "file": "Ven Pongal & sakkarai pongal with vada & bonda.jpg",
+  "author": "Raamsanjay",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg"
+ },
+ "si07": {
+  "food": "Lemon Rice",
+  "file": "Lemon Rice in Kerala.jpg",
+  "author": "Ganesh Gore",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg"
+ },
+ "si08": {
+  "food": "Curd Rice",
+  "file": "Curd rice in ICH Bhopal.jpg",
+  "author": "Suyash Dwivedi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg"
+ },
+ "si10": {
+  "food": "Bisi Bele Bath",
+  "file": "Bisi Bele Bath (Bisibelebath).JPG",
+  "author": "Food and Remedy, LLC",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bisi_Bele_Bath_(Bisibelebath).JPG"
+ },
+ "si09": {
+  "food": "Tamarind Rice (Puliyogare)",
+  "file": "Tamarind Rice (Puliyogare).jpg",
+  "author": "Talupu",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tamarind_Rice_(Puliyogare).jpg"
+ },
+ "si11": {
+  "food": "Appam",
+  "file": "Appam 01.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Appam_01.jpg"
+ },
+ "si13": {
+  "food": "Puttu",
+  "file": "Puttu (Rice Flour steamed cake).jpg",
+  "author": "Mathew Jibin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Puttu_(Rice_Flour_steamed_cake).jpg"
+ },
+ "si12": {
+  "food": "Idiyappam (String Hoppers)",
+  "file": "Idiyappam 02.jpg",
+  "author": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Idiyappam_02.jpg"
+ },
+ "si14": {
+  "food": "Kerala Parotta",
+  "file": "Parotta from Kerala.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Parotta_from_Kerala.jpg"
+ },
+ "si15": {
+  "food": "Avial",
+  "file": "Avial kerala recipe.jpg",
+  "author": "Abhilashsnair",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Avial_kerala_recipe.jpg"
+ },
+ "si17": {
+  "food": "Rasam",
+  "file": "Rasam.JPG",
+  "author": "Miansari66",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasam.JPG"
+ },
+ "si19": {
+  "food": "Chettinad Chicken",
+  "file": "CHICKEN CHETTINAD - Mini Madras 2026-03-13.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_CHETTINAD_-_Mini_Madras_2026-03-13.jpg"
+ },
+ "si18": {
+  "food": "Kootu (Dal & Veg)",
+  "file": "Cabbage kootu.jpg",
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cabbage_kootu.jpg"
+ },
+ "si20": {
+  "food": "Mysore Pak",
+  "file": "Ghee Mysore Pak.jpg",
+  "author": "Vaidehi Pujary",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghee_Mysore_Pak.jpg"
+ },
+ "si22": {
+  "food": "Coconut Chutney",
+  "file": "Coconut Chutney (Indian Cuisine).jpg",
+  "author": "Balurbala",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_Chutney_(Indian_Cuisine).jpg"
+ },
+ "si21": {
+  "food": "Payasam (Semiya / Rice)",
+  "file": "Semiya payasam, Alappuzha.jpg",
+  "author": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Semiya_payasam,_Alappuzha.jpg"
+ },
+ "si23": {
+  "food": "Kuzhi Paniyaram",
+  "file": "Kuzhi Paniyaram.jpg",
+  "author": "Ishwar",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuzhi_Paniyaram.jpg"
+ },
+ "si25": {
+  "food": "Pesarattu (Moong Dosa)",
+  "file": "Pesarattu with ginger pickel.JPG",
+  "author": "NAVYA",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pesarattu_with_ginger_pickel.JPG"
+ },
+ "si24": {
+  "food": "Tomato Rice",
+  "file": "Tomato Rice up-close (1862224148).jpg",
+  "author": "Upendra Kanda",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_up-close_(1862224148).jpg"
+ },
+ "si26": {
+  "food": "Medu Vada Sambar",
+  "file": "Medu Vada with chutnies.jpg",
+  "author": "Ravi Talwar",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medu_Vada_with_chutnies.jpg"
+ },
+ "ni03": {
+  "food": "Tandoori Roti",
+  "file": "Tandoori Roti in clay oven.JPG",
+  "author": "Kamalsahansi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tandoori_Roti_in_clay_oven.JPG"
+ },
+ "ni01": {
+  "food": "Butter Naan",
+  "file": "Butter Naan 2.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Butter_Naan_2.jpg"
+ },
+ "ni02": {
+  "food": "Plain Naan",
+  "file": "Plain Naan - Gurkha Kitchen 2025-10-17.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plain_Naan_-_Gurkha_Kitchen_2025-10-17.jpg"
+ },
+ "ni05": {
+  "food": "Missi Roti",
+  "file": "Tandoori Missi Roti with malai.JPG",
+  "author": "Hartej.hundal",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tandoori_Missi_Roti_with_malai.JPG"
+ },
+ "ni04": {
+  "food": "Kulcha (Amritsari)",
+  "file": "Kulcha, A local Kashmiri Bakery.jpg",
+  "author": "TheAutumnal",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kulcha,_A_local_Kashmiri_Bakery.jpg"
+ },
+ "ni06": {
+  "food": "Palak Paneer",
+  "file": "Palak Paneer at WCI 2023.jpg",
+  "author": "Koshur",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_at_WCI_2023.jpg"
+ },
+ "ni07": {
+  "food": "Paneer Butter Masala",
+  "file": "Paneer butter masala 2.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg"
+ },
+ "ni08": {
+  "food": "Kadai Paneer",
+  "file": "Kadai paneer with garlic naan.jpg",
+  "author": "YKanchan07",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadai_paneer_with_garlic_naan.jpg"
+ },
+ "ni09": {
+  "food": "Shahi Paneer",
+  "file": "Shahi Paneer & Anjir Makhana Kheer - A Royal Feast.jpg",
+  "author": "Jrsvb",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shahi_Paneer_%26_Anjir_Makhana_Kheer_-_A_Royal_Feast.jpg"
+ },
+ "ni10": {
+  "food": "Matar Paneer",
+  "file": "Matar-Paneer.JPG",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG"
+ },
+ "ni11": {
+  "food": "Dal Makhani",
+  "file": "Dal Makhani along with Naan.jpg",
+  "author": "Barry Pousman from New York, NY",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Makhani_along_with_Naan.jpg"
+ },
+ "ni12": {
+  "food": "Aloo Gobi",
+  "file": "Aloo Gobi Sabzi.jpg",
+  "author": "TabassumJawed",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Sabzi.jpg"
+ },
+ "ni13": {
+  "food": "Baingan Bharta",
+  "file": "Baingan Ka Bharta.JPG",
+  "author": "Zeel Patel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG"
+ },
+ "ni14": {
+  "food": "Bhindi Masala",
+  "file": "Bhindi Masala.jpg",
+  "author": "Monali.mishra",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhindi_Masala.jpg"
+ },
+ "ni15": {
+  "food": "Aloo Jeera",
+  "file": "Jeera aloo.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeera_aloo.jpg"
+ },
+ "ni17": {
+  "food": "Rajma Masala",
+  "file": "Rajma Masala - Kolkata 2015-07-18 9810.JPG",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rajma_Masala_-_Kolkata_2015-07-18_9810.JPG"
+ },
+ "ni18": {
+  "food": "Kadhi Pakora",
+  "file": "Kadhi Pakora.jpg",
+  "author": "Ams4wiki",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadhi_Pakora.jpg"
+ },
+ "ni19": {
+  "food": "Sarson ka Saag",
+  "file": "Sarson Ka Saag - Mohali 2016-08-06 8227.JPG",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarson_Ka_Saag_-_Mohali_2016-08-06_8227.JPG"
+ },
+ "ni20": {
+  "food": "Makki di Roti",
+  "file": "Makki Di Roti.JPG",
+  "author": "Vsigamany",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Makki_Di_Roti.JPG"
+ },
+ "ni21": {
+  "food": "Pindi Chole",
+  "file": "Pindi Chole with Poori or Chole Poori 02.jpg",
+  "author": "Best Ever Cooking Show SudShi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pindi_Chole_with_Poori_or_Chole_Poori_02.jpg"
+ },
+ "ni22": {
+  "food": "Chicken Tikka Masala",
+  "file": "Chicken tikka masala.jpg",
+  "author": "Michael Hays",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala.jpg"
+ },
+ "ni23": {
+  "food": "Dahi Bhalla",
+  "file": "Dahi bhalla chat.jpg",
+  "author": "Raseswari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dahi_bhalla_chat.jpg"
+ },
+ "ni25": {
+  "food": "Aloo Tikki",
+  "file": "Aloo Tikki - Homemade - Assam - DSC 002.jpg",
+  "author": "Gitika Gayan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg"
+ },
+ "ni24": {
+  "food": "Pani Puri / Golgappa",
+  "file": "Golgappa Pani Puri India.jpg",
+  "author": "Yusuke Kawasaki",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Golgappa_Pani_Puri_India.jpg"
+ },
+ "ni27": {
+  "food": "Gulab Jamun",
+  "file": "Two Gulab Jamun in a plate 01.jpg",
+  "author": "Suyash.dwivedi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg"
+ },
+ "ni28": {
+  "food": "Kheer",
+  "file": "Kheer.jpg",
+  "author": "stu spivack",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kheer.jpg"
+ },
+ "ni26": {
+  "food": "Jalebi",
+  "file": "Jalebi 6.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jalebi_6.jpg"
+ },
+ "ni29": {
+  "food": "Gajar Halwa",
+  "file": "Delicious Gajar Ka Halwa.jpg",
+  "author": "Sharvarism",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delicious_Gajar_Ka_Halwa.jpg"
+ },
+ "ni30": {
+  "food": "Paneer Tikka",
+  "file": "Paneer tikka 1.jpg",
+  "author": "Srikoundinya66",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paneer_tikka_1.jpg"
+ },
+ "ni31": {
+  "food": "Matar Pulao",
+  "file": "Matar Pulao - Mohali 2016-08-06 8222.JPG",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matar_Pulao_-_Mohali_2016-08-06_8222.JPG"
+ },
+ "ni32": {
+  "food": "Jeera Rice",
+  "file": "Jeera-rice.JPG",
+  "author": "Sonia Goyal",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG"
+ },
+ "ni33": {
+  "food": "Veg Pulao",
+  "file": "Veg pulao with raitha.jpg",
+  "author": "Paruchuri.ramya.sree",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Veg_pulao_with_raitha.jpg"
+ },
+ "ni36": {
+  "food": "Poori",
+  "file": "Poori Masala Tamil Nadu.jpg",
+  "author": "Dr. Chinchu C.",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poori_Masala_Tamil_Nadu.jpg"
+ },
+ "ni37": {
+  "food": "Chole Bhature",
+  "file": "Chole Bhature 6.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_6.jpg"
+ },
+ "ni38": {
+  "food": "Butter Chicken Masala (gravy)",
+  "file": "Chicken butter masala.jpg",
+  "author": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_butter_masala.jpg"
+ },
+ "sf02": {
+  "food": "Fish Tikka",
+  "file": "Fish Tikka.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_Tikka.JPG"
+ },
+ "sf03": {
+  "food": "Fish Fingers (fried)",
+  "file": "Fish Fingers - RYBKA 2024-01-25.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_Fingers_-_RYBKA_2024-01-25.jpg"
+ },
+ "sf04": {
+  "food": "Fried Calamari",
+  "file": "Fried calamari with sauces - Massachusetts.jpg",
+  "author": "Daderot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fried_calamari_with_sauces_-_Massachusetts.jpg"
+ },
+ "sf05": {
+  "food": "Grilled Squid",
+  "file": "Freshippo grilled squid.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Freshippo_grilled_squid.jpg"
+ },
+ "sf08": {
+  "food": "Crab Curry",
+  "file": "Crab Masala Curry.jpg",
+  "author": "Sunshinegal10",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crab_Masala_Curry.jpg"
+ },
+ "sf09": {
+  "food": "Oysters (raw)",
+  "file": "Oysters p1040741.jpg",
+  "author": "David Monniaux",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oysters_p1040741.jpg"
+ },
+ "sf11": {
+  "food": "Scallops (seared)",
+  "file": "Scallops at Capital Grille.jpg",
+  "author": "Junjigye40",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scallops_at_Capital_Grille.jpg"
+ },
+ "sf10": {
+  "food": "Mussels (steamed)",
+  "file": "Drunken mussels - Perch on the Pier 2026-05-07.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drunken_mussels_-_Perch_on_the_Pier_2026-05-07.jpg"
+ },
+ "sf14": {
+  "food": "Pomfret Fry (masala)",
+  "file": "Pomfret fry MA01.jpg",
+  "author": "Rajeeb Dutta",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pomfret_fry_MA01.jpg"
+ },
+ "sf17": {
+  "food": "Garlic Butter Shrimp",
+  "file": "Butter Garlic Shrimp (with rice), Haleiwa, Hawaii.jpg",
+  "author": "Zheng Zhou",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg"
+ },
+ "sf18": {
+  "food": "Fish Biryani",
+  "file": "Fish Biryani.JPG",
+  "author": "Miansari66",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_Biryani.JPG"
+ },
+ "sf19": {
+  "food": "Tuna Steak (grilled)",
+  "file": "Ahi tuna steak, corn, peas - Massachusetts.jpg",
+  "author": "Daderot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ahi_tuna_steak,_corn,_peas_-_Massachusetts.jpg"
+ },
+ "sf20": {
+  "food": "Salmon Sashimi",
+  "file": "Salmon sashimi slices.jpg",
+  "author": "CNEcija12345",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salmon_sashimi_slices.jpg"
+ },
+ "sf16": {
+  "food": "Prawn Fry (masala)",
+  "file": "Steamed Rice with Prawn Mango Curry & Masala Fish Fry.jpg",
+  "author": "Sannidhishetty",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_Rice_with_Prawn_Mango_Curry_%26_Masala_Fish_Fry.jpg"
+ },
+ "sf21": {
+  "food": "Sea Bass (baked)",
+  "file": "Sea Bass, The Port Service.jpg",
+  "author": "Aw1805",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Bass,_The_Port_Service.jpg"
+ },
+ "sf23": {
+  "food": "Katla Fish Curry",
+  "file": "Katla fish mixed curry.jpg",
+  "author": "Arindam Chatteree",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Katla_fish_mixed_curry.jpg"
+ },
+ "sf24": {
+  "food": "Fish Amritsari",
+  "file": "Amritsari Fried Fish.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amritsari_Fried_Fish.JPG"
+ },
+ "sf25": {
+  "food": "Kerala Fish Fry",
+  "file": "Kerala style fish fry.jpg",
+  "author": "Ajeeshkumar4u",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kerala_style_fish_fry.jpg"
+ },
+ "sf26": {
+  "food": "Fish Moilee (coconut curry)",
+  "file": "FISH MOILEE - Mini MADRAS 2026-05-03.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:FISH_MOILEE_-_Mini_MADRAS_2026-05-03.jpg"
+ },
+ "sf27": {
+  "food": "Prawn Masala Curry",
+  "file": "Steamed Rice with Prawn Mango Curry & Masala Fish Fry.jpg",
+  "author": "Sannidhishetty",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_Rice_with_Prawn_Mango_Curry_%26_Masala_Fish_Fry.jpg"
+ },
+ "sf28": {
+  "food": "Seafood Pasta",
+  "file": "Seafood pasta 01.jpg",
+  "author": "Marife.altabano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seafood_pasta_01.jpg"
+ },
+ "sf29": {
+  "food": "Smoked Salmon",
+  "file": "Smoked salmon 20080814 120624.jpg",
+  "author": "Ka23 13",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Smoked_salmon_20080814_120624.jpg"
+ },
+ "sf30": {
+  "food": "Cod (baked)",
+  "file": "Frozen cod tail.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Frozen_cod_tail.jpg"
+ },
+ "tz25": {
+  "food": "Black Tea (no milk) with Sugar (1 tsp / cup)",
+  "file": "2019-3-Black tea - črni čaj.jpg",
+  "author": "ModriDirkac",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-3-Black_tea_-_%C4%8Drni_%C4%8Daj.jpg"
+ },
+ "tz26": {
+  "food": "Black Tea (no milk) with Sugar (2 tsp / cup)",
+  "file": "2019-3-Black tea - črni čaj.jpg",
+  "author": "ModriDirkac",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-3-Black_tea_-_%C4%8Drni_%C4%8Daj.jpg"
+ },
+ "tz34": {
+  "food": "Green Tea with Honey (1 tsp / cup)",
+  "file": "Honey Yellow Ginger Tea.jpg",
+  "author": "Elmer Centeno Guevarra",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Honey_Yellow_Ginger_Tea.jpg"
+ },
+ "zb01": {
+  "food": "Aloo Gobi (dry)",
+  "file": "Aloo Gobi Sabzi.jpg",
+  "author": "TabassumJawed",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Sabzi.jpg"
+ },
+ "zb04": {
+  "food": "Aloo Jeera",
+  "file": "Jeera aloo.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeera_aloo.jpg"
+ },
+ "zb03": {
+  "food": "Aloo Matar (dry)",
+  "file": "Aloo matar 1 - Massachusetts.jpg",
+  "author": "Daderot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_matar_1_-_Massachusetts.jpg"
+ },
+ "zb02": {
+  "food": "Aloo Matar (gravy)",
+  "file": "Aloo matar 1 - Massachusetts.jpg",
+  "author": "Daderot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_matar_1_-_Massachusetts.jpg"
+ },
+ "zb05": {
+  "food": "Aloo Baingan",
+  "file": "Aloo aur Baingan ki sabzi.jpg",
+  "author": "Celestial Pari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_aur_Baingan_ki_sabzi.jpg"
+ },
+ "zb07": {
+  "food": "Aloo Pyaz",
+  "file": "Tandoori Aloo Pyaz Parantha.jpg",
+  "author": "Siddhantsahni28",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tandoori_Aloo_Pyaz_Parantha.jpg"
+ },
+ "zb08": {
+  "food": "Aloo Palak",
+  "file": "Aloo Palak potato.jpg",
+  "author": "CNEcija12345",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Palak_potato.jpg"
+ },
+ "zb09": {
+  "food": "Aloo Methi",
+  "file": "Aloo Methi Bhaji.jpg",
+  "author": "Fatimahope",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Methi_Bhaji.jpg"
+ },
+ "zb12": {
+  "food": "Matar Paneer",
+  "file": "Matar-Paneer.JPG",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG"
+ },
+ "zb11": {
+  "food": "Dum Aloo",
+  "file": "Spicy aloo dum in West Bengal, India.jpg",
+  "author": "Billjones94",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spicy_aloo_dum_in_West_Bengal,_India.jpg"
+ },
+ "zb15": {
+  "food": "Paneer Butter Masala",
+  "file": "Paneer butter masala 2.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg"
+ },
+ "zb13": {
+  "food": "Paneer Bhurji (dry)",
+  "file": "Homemade Paneer Bhurji cooked in pan India.jpg",
+  "author": "Status 401",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg"
+ },
+ "zb14": {
+  "food": "Paneer Bhurji (onion-tomato, light oil)",
+  "file": "Homemade Paneer Bhurji cooked in pan India.jpg",
+  "author": "Status 401",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg"
+ },
+ "zb16": {
+  "food": "Palak Paneer",
+  "file": "Palak Paneer at WCI 2023.jpg",
+  "author": "Koshur",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_at_WCI_2023.jpg"
+ },
+ "zb17": {
+  "food": "Kadai Paneer",
+  "file": "Kadai paneer with garlic naan.jpg",
+  "author": "YKanchan07",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadai_paneer_with_garlic_naan.jpg"
+ },
+ "zb18": {
+  "food": "Shahi Paneer",
+  "file": "Shahi Paneer & Anjir Makhana Kheer - A Royal Feast.jpg",
+  "author": "Jrsvb",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shahi_Paneer_%26_Anjir_Makhana_Kheer_-_A_Royal_Feast.jpg"
+ },
+ "zb20": {
+  "food": "Bhindi Masala (dry)",
+  "file": "Bhindi Masala.jpg",
+  "author": "Monali.mishra",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhindi_Masala.jpg"
+ },
+ "zb19": {
+  "food": "Paneer Tikka Masala",
+  "file": "Paneer Tikka Masala (2026) 02.jpg",
+  "author": "Gpkp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paneer_Tikka_Masala_(2026)_02.jpg"
+ },
+ "zb22": {
+  "food": "Bhindi Do Pyaza",
+  "file": "Bhindi Do Pyaza.JPG",
+  "author": "Ravi Talwar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhindi_Do_Pyaza.JPG"
+ },
+ "zb21": {
+  "food": "Bhindi Fry (kurkuri)",
+  "file": "Bhindi fry.jpg",
+  "author": "Joli Rumi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhindi_fry.jpg"
+ },
+ "zb24": {
+  "food": "Sarson ka Saag",
+  "file": "Sarson Ka Saag - Mohali 2016-08-06 8227.JPG",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarson_Ka_Saag_-_Mohali_2016-08-06_8227.JPG"
+ },
+ "zb27": {
+  "food": "Kaddu Sabzi (pumpkin)",
+  "file": "Kaddu aur saunf ki sabzi.jpg",
+  "author": "Garima B26",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaddu_aur_saunf_ki_sabzi.jpg"
+ },
+ "zb29": {
+  "food": "Lauki Kofta Curry",
+  "file": "Lauki Kofta Curry.JPG",
+  "author": "Nithajay",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lauki_Kofta_Curry.JPG"
+ },
+ "zb31": {
+  "food": "Tinda Masala",
+  "file": "Tinda Masala.JPG",
+  "author": "Ravi Talwar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tinda_Masala.JPG"
+ },
+ "zb37": {
+  "food": "Baingan Bharta",
+  "file": "Baingan Ka Bharta.JPG",
+  "author": "Zeel Patel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG"
+ },
+ "zb36": {
+  "food": "Stuffed Shimla Mirch",
+  "file": "Lachha Paratha, Stuffed Shimla Mirch Fry.jpg",
+  "author": "Agamani Saha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lachha_Paratha,_Stuffed_Shimla_Mirch_Fry.jpg"
+ },
+ "zb38": {
+  "food": "Bharwan Baingan",
+  "file": "Chatpate Bharwan Baingan.jpg",
+  "author": "Jyotirmya",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chatpate_Bharwan_Baingan.jpg"
+ },
+ "zb39": {
+  "food": "Gobi Matar",
+  "file": "Aloo Gobi Matar (49653225183).jpg",
+  "author": "やましこ",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg"
+ },
+ "zb40": {
+  "food": "Gobi Masala (gravy)",
+  "file": "Aloo Gobi Masala - Mohali 2016-08-07 8551.JPG",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Masala_-_Mohali_2016-08-07_8551.JPG"
+ },
+ "zb41": {
+  "food": "Gajar Matar",
+  "file": "Roti with Gajar Matar ki sabji.jpg",
+  "author": "Charlie4404",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roti_with_Gajar_Matar_ki_sabji.jpg"
+ },
+ "zb42": {
+  "food": "Mixed Veg (dry)",
+  "file": "Mixed Veg Sabji.jpg",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_Veg_Sabji.jpg"
+ },
+ "zb46": {
+  "food": "Arbi Fry",
+  "file": "Arbi fry.jpg",
+  "author": "Radhika41",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arbi_fry.jpg"
+ },
+ "zb48": {
+  "food": "Mushroom Matar",
+  "file": "Matar mushroom.jpg",
+  "author": "Hrishikes",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matar_mushroom.jpg"
+ },
+ "zb49": {
+  "food": "Soya Chunk Curry",
+  "file": "Nutrela Soya Chunks Curry.jpg",
+  "author": "Rashmi Biswas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nutrela_Soya_Chunks_Curry.jpg"
+ },
+ "zb50": {
+  "food": "Kathal Sabzi (raw jackfruit)",
+  "file": "Kathal ki sabzi.jpg",
+  "author": "Sapanabehl",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kathal_ki_sabzi.jpg"
+ },
+ "zb54": {
+  "food": "Dal Tadka (toor)",
+  "file": "Dal Tadka-Delhi.jpg",
+  "author": "AugustineKajur",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg"
+ },
+ "zb53": {
+  "food": "Kadhi (plain, curd-besan)",
+  "file": "Kadhi 1.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadhi_1.jpg"
+ },
+ "zb55": {
+  "food": "Dal Fry",
+  "file": "Dal Fry (15295329183).jpg",
+  "author": "Yummy O Yummy",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Fry_(15295329183).jpg"
+ },
+ "zb56": {
+  "food": "Moong Dal (yellow, tadka)",
+  "file": "Green Moong Dal.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Moong_Dal.jpg"
+ },
+ "zb58": {
+  "food": "Masoor Dal (red lentil)",
+  "file": "Kali Masoor Ki Dal Ka Salan.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kali_Masoor_Ki_Dal_Ka_Salan.JPG"
+ },
+ "zb57": {
+  "food": "Moong Dal (whole green / sabut)",
+  "file": "Green Moong Dal.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Moong_Dal.jpg"
+ },
+ "zb60": {
+  "food": "Chana Dal",
+  "file": "Chana Ko Dal.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chana_Ko_Dal.jpg"
+ },
+ "zb62": {
+  "food": "Dal Makhani (home, light)",
+  "file": "Dal Makhani along with Naan.jpg",
+  "author": "Barry Pousman from New York, NY",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Makhani_along_with_Naan.jpg"
+ },
+ "zb61": {
+  "food": "Urad Dal (dhuli)",
+  "file": "Healthy - White Urad Dal Laddu.jpeg",
+  "author": "Yasin shaik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Healthy_-_White_Urad_Dal_Laddu.jpeg"
+ },
+ "zb63": {
+  "food": "Panchmel Dal",
+  "file": "Dal Panchmel.jpg",
+  "author": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Panchmel.jpg"
+ },
+ "zb65": {
+  "food": "Lobia (black-eyed peas) Curry",
+  "file": "Lobia Curry.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lobia_Curry.JPG"
+ },
+ "zb67": {
+  "food": "Chole (chana masala)",
+  "file": "Chole Bhature 6.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_6.jpg"
+ },
+ "zb64": {
+  "food": "Mixed Dal",
+  "file": "Mixed dal makhani.jpg",
+  "author": "Review Roamer",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_dal_makhani.jpg"
+ },
+ "zb66": {
+  "food": "Kala Chana Curry",
+  "file": "DRY KALA CHANA MASALA.jpg",
+  "author": "Nikitamusaddi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DRY_KALA_CHANA_MASALA.jpg"
+ },
+ "zb68": {
+  "food": "Moth Dal",
+  "file": "Dal Moth.JPG",
+  "author": "Kamalsahansi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Moth.JPG"
+ },
+ "zb70": {
+  "food": "Dal Palak",
+  "file": "Dal palak casserole.jpg",
+  "author": "P1898",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_palak_casserole.jpg"
+ },
+ "zb71": {
+  "food": "Tomato Dal",
+  "file": "Delicious tomato dal (1861335231).jpg",
+  "author": "Upendra Kanda",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delicious_tomato_dal_(1861335231).jpg"
+ },
+ "zb72": {
+  "food": "Lauki Dal",
+  "file": "Lauki dal sabji.jpg",
+  "author": "Raseswari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lauki_dal_sabji.jpg"
+ },
+ "zb73": {
+  "food": "Gujarati Dal (sweet)",
+  "file": "Gujarati Dal..JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gujarati_Dal..JPG"
+ },
+ "zr06": {
+  "food": "Ragi (Finger Millet) Roti",
+  "file": "Ragi roti.jpg",
+  "author": "Medhi jyoti",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragi_roti.jpg"
+ },
+ "zr09": {
+  "food": "Besan Roti (gram flour)",
+  "file": "Besan Roti - Indian Gram Flour Flatbread.jpg",
+  "author": "AnsLibFan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Besan_Roti_-_Indian_Gram_Flour_Flatbread.jpg"
+ },
+ "zr14": {
+  "food": "Rice Flour Roti (Chawal ki Roti)",
+  "file": "Pashtiyah or Rice roti 2.jpg",
+  "author": "Affaf Ali",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pashtiyah_or_Rice_roti_2.jpg"
+ },
+ "zr19": {
+  "food": "Jowar Bhakri",
+  "file": "Nachni Jowar Bhakri NMM Soc Thane Maharashtra 01.jpg",
+  "author": "Om Bankar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nachni_Jowar_Bhakri_NMM_Soc_Thane_Maharashtra_01.jpg"
+ },
+ "zr21": {
+  "food": "Roomali Roti",
+  "file": "Roomali Roti.JPG",
+  "author": "Pranaykuma12",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roomali_Roti.JPG"
+ },
+ "zr23": {
+  "food": "Aloo Paratha",
+  "file": "Aloo Paratha (96238).jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha_(96238).jpg"
+ },
+ "zr22": {
+  "food": "Plain Paratha (tawa, 1 tsp oil)",
+  "file": "Aaloo plain paratha.jpg",
+  "author": "Arvind2222",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aaloo_plain_paratha.jpg"
+ },
+ "zr24": {
+  "food": "Gobi Paratha",
+  "file": "Picture of tasty Gobi paratha.JPG",
+  "author": "Nithyasrm",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Picture_of_tasty_Gobi_paratha.JPG"
+ },
+ "zr25": {
+  "food": "Paneer Paratha",
+  "file": "Awadhi palak paneer paratha dahi.jpg",
+  "author": "rovingl",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Awadhi_palak_paneer_paratha_dahi.jpg"
+ },
+ "zr26": {
+  "food": "Methi Paratha",
+  "file": "Methi Paratha by Fatima.jpg",
+  "author": "Fatimahope",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Methi_Paratha_by_Fatima.jpg"
+ },
+ "zr27": {
+  "food": "Mooli Paratha",
+  "file": "Mooli Paratha.jpg",
+  "author": "Dr. Chinchu C.",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mooli_Paratha.jpg"
+ },
+ "zr29": {
+  "food": "Lachha Paratha",
+  "file": "Lachha-paratha.jpg",
+  "author": "Sonia Goyal",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lachha-paratha.jpg"
+ },
+ "zr30": {
+  "food": "Sattu Paratha",
+  "file": "Sattu Paratha.jpg",
+  "author": "Samar Fatma",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sattu_Paratha.jpg"
+ },
+ "zr32": {
+  "food": "Makki ki Roti with Butter",
+  "file": "Sarson ka Saag aur Makki ki roti.jpg",
+  "author": "Vaishak1793",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarson_ka_Saag_aur_Makki_ki_roti.jpg"
+ },
+ "vg02": {
+  "food": "Tomato",
+  "file": "Organic home-grown tomatoes - unripe to ripe.jpg",
+  "author": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Organic_home-grown_tomatoes_-_unripe_to_ripe.jpg"
+ },
+ "fr10": {
+  "food": "Pineapple (Ananas)",
+  "file": "Ananas comosus Pineapple ანანასი (2).jpg",
+  "author": "Lazaregagnidze",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ananas_comosus_Pineapple_%E1%83%90%E1%83%9C%E1%83%90%E1%83%9C%E1%83%90%E1%83%A1%E1%83%98_(2).jpg"
+ },
+ "vg03": {
+  "food": "Potato (Aloo)",
+  "file": "Russet potato cultivar with sprouts.jpg",
+  "author": "ZooFari",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Russet_potato_cultivar_with_sprouts.jpg"
+ },
+ "fr13": {
+  "food": "Jackfruit (Kathal) raw",
+  "file": "Raw Jackfruit Curry.jpg",
+  "author": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Raw_Jackfruit_Curry.jpg"
+ },
+ "dl01": {
+  "food": "Toor Dal (cooked)",
+  "file": "Toor dal tadka.JPG",
+  "author": "Nithyasrm",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toor_dal_tadka.JPG"
+ },
+ "da01": {
+  "food": "Whole Milk (cow)",
+  "file": "Whole Milk-Argaman Dairy.jpg",
+  "author": "McKaby",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Whole_Milk-Argaman_Dairy.jpg"
+ },
+ "da04": {
+  "food": "Ghee (1 tsp = 5g)",
+  "file": "Ghee 2.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghee_2.jpg"
+ },
+ "da05": {
+  "food": "Butter (1 tsp = 5g)",
+  "file": "Block of butter in butter dish.jpg",
+  "author": "Qwertyxp2000",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+ },
+ "pr14": {
+  "food": "Chicken Biryani (1 bowl 300g)",
+  "file": "Chicken Dum Biryani 03.jpg",
+  "author": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_Dum_Biryani_03.jpg"
+ },
+ "pr33": {
+  "food": "Pork (cooked 100g)",
+  "file": "Pork Shoulder picnic roast.jpg",
+  "author": "Mark Miller",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pork_Shoulder_picnic_roast.jpg"
+ },
+ "sn09": {
+  "food": "Biryani (veg, 1 bowl 300g)",
+  "file": "Biryani Home.jpg",
+  "author": "Shyamveer.singh1982",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg"
+ },
+ "sn07": {
+  "food": "Puri (1 pc ~30g)",
+  "file": "Puri Sabji 2026 01 WLF.jpg",
+  "author": "Nizil Shah",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Puri_Sabji_2026_01_WLF.jpg"
+ },
+ "sn10": {
+  "food": "Biryani (chicken, 1 bowl 300g)",
+  "file": "Biryani Home.jpg",
+  "author": "Shyamveer.singh1982",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg"
+ },
+ "cf04": {
+  "food": "Latte (240ml, whole milk)",
+  "file": "Caffè Latte at Sainsbury's Low Hall, Chingford, London 1.jpg",
+  "author": "Acabashi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_Latte_at_Sainsbury%27s_Low_Hall,_Chingford,_London_1.jpg"
+ },
+ "cf01": {
+  "food": "Black Coffee (plain, no sugar)",
+  "file": "Black Coffee (27493140536).jpg",
+  "author": "Otterbein University Theatre & Dance from USA",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Coffee_(27493140536).jpg"
+ },
+ "sh01": {
+  "food": "Banana Milk Shake (300ml)",
+  "file": "Bananas Foster Shake - Good Stuff Eatery.jpg",
+  "author": "Kim",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bananas_Foster_Shake_-_Good_Stuff_Eatery.jpg"
+ },
+ "sh06": {
+  "food": "Spinach Green Smoothie (300ml)",
+  "file": "Green Smoothie.jpg",
+  "author": "Annapowell",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Smoothie.jpg"
+ },
+ "sh11": {
+  "food": "Rose Milk (200ml)",
+  "file": "Rose Milk.jpg",
+  "author": "Thamizhpparithi Maari",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rose_Milk.jpg"
+ },
+ "ju02": {
+  "food": "Apple Juice (fresh, 200ml)",
+  "file": "Apple juice with 3apples.jpg",
+  "author": "Flunse (Patrick Geltinger)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_juice_with_3apples.jpg"
+ },
+ "ju09": {
+  "food": "Amla Juice (50ml shot)",
+  "file": "Amla (Indian Gooseberry) Juice.JPG",
+  "author": "Deviselvam",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amla_(Indian_Gooseberry)_Juice.JPG"
+ },
+ "vs04": {
+  "food": "Sprouts Salad (moong+chana, 200g)",
+  "file": "Sprouts Salad with Corn.JPG",
+  "author": "Kumawat10",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sprouts_Salad_with_Corn.JPG"
+ },
+ "vs19": {
+  "food": "Peanut & Vegetable Salad (200g)",
+  "file": "Peanut Salad Recipe by Sonia Goyal.jpg",
+  "author": "Sonia Goyal Jaipur",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Peanut_Salad_Recipe_by_Sonia_Goyal.jpg"
+ },
+ "cf13": {
+  "food": "Instant Coffee (Nescafé, no milk/sugar)",
+  "file": "Instant coffee.jpg",
+  "author": "Editor at Large",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Instant_coffee.jpg"
+ },
+ "cf19": {
+  "food": "Whipped Coffee / Dalgona (with oat milk, 300ml)",
+  "file": "Dalgona coffee .jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalgona_coffee_.jpg"
+ },
+ "cf24": {
+  "food": "Cafe Latte (oat milk, 300ml)",
+  "file": "Caffe Latte at Pulse Cafe.jpg",
+  "author": "B adger1",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caffe_Latte_at_Pulse_Cafe.jpg"
+ },
+ "cf22": {
+  "food": "Iced Latte (300ml, with whole milk)",
+  "file": "Iced latte - BROR 2025-04-26.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iced_latte_-_BROR_2025-04-26.jpg"
+ },
+ "fr17": {
+  "food": "Custard Apple (Sitaphal, 100g)",
+  "file": "Custard Apple (Annona reticulata) in Maharashtra state, India.jpg",
+  "author": "संदेश हिवाळे",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Custard_Apple_(Annona_reticulata)_in_Maharashtra_state,_India.jpg"
+ },
+ "da08": {
+  "food": "Greek Yogurt (100g)",
+  "file": "Greek Yogurt with Apricots - Zaytinya - March 2018 - Sarah Stierch 01.jpg",
+  "author": "Missvain",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Greek_Yogurt_with_Apricots_-_Zaytinya_-_March_2018_-_Sarah_Stierch_01.jpg"
+ },
+ "ni16": {
+  "food": "Mixed Veg Curry",
+  "file": "Pure Bengali dish - rice, veg curry, dal, egg curry etc.jpg",
+  "author": "Billjones94",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pure_Bengali_dish_-_rice,_veg_curry,_dal,_egg_curry_etc.jpg"
+ },
+ "tz30": {
+  "food": "Lemon Tea with Sugar (1 tsp / cup)",
+  "file": "Basic Lemon Tea (1).jpg",
+  "author": "TAPAS KUMAR HALDER",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Basic_Lemon_Tea_(1).jpg"
+ },
+ "fr08": {
+  "food": "Pomegranate (Anar)",
+  "file": "Pomegranate (opened).jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_(opened).jpg"
+ },
+ "fr07": {
+  "food": "Orange (Santra)",
+  "file": "Oranges - whole-halved-segment.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+ },
+ "fr09": {
+  "food": "Grapes (Angoor)",
+  "file": "Grapes, Dry Creek Valley-7705.jpg",
+  "author": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grapes,_Dry_Creek_Valley-7705.jpg"
+ },
+ "fr11": {
+  "food": "Litchi",
+  "file": "Litchi chinensis190714mx.jpg",
+  "author": "Carlos Valenzuela",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis190714mx.jpg"
+ },
+ "fr14": {
+  "food": "Coconut (fresh)",
+  "file": "Coconut Palm Cola Bay Goa Jan19 DSC00303.jpg",
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please menti",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_Palm_Cola_Bay_Goa_Jan19_DSC00303.jpg"
+ },
+ "vg04": {
+  "food": "Onion (Pyaz)",
+  "file": "Mixed onions.jpg",
+  "author": "Colin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg"
+ },
+ "vg01": {
+  "food": "Spinach (Palak)",
+  "file": "Liat Portal for Foodie Disorder - Fresh spinach leaves.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fresh_spinach_leaves.jpg"
+ },
+ "fr15": {
+  "food": "Dates (Khajoor)",
+  "file": "Dates ripe.JPG",
+  "author": "Noblevmy at Malayalam Wikipedia",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dates_ripe.JPG"
+ },
+ "vg06": {
+  "food": "Peas (Matar)",
+  "file": "NCI peas in pod.jpg",
+  "author": "Renee Comet (photographer) AV Number: AV-9400-4164",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:NCI_peas_in_pod.jpg"
+ },
+ "vg05": {
+  "food": "Cauliflower (Gobi)",
+  "file": "Soy garlic glazed Korean fried cauliflower 2.jpg",
+  "author": "Joy",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soy_garlic_glazed_Korean_fried_cauliflower_2.jpg"
+ },
+ "vg07": {
+  "food": "Brinjal (Baingan)",
+  "file": "Brinjal eggplant 1.jpg",
+  "author": "Microrao",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brinjal_eggplant_1.jpg"
+ },
+ "pr08": {
+  "food": "Prawns (cooked, 100g)",
+  "file": "Prawns - सुंगटा.jpg",
+  "author": "Kaviyatriatisha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prawns_-_%E0%A4%B8%E0%A5%81%E0%A4%82%E0%A4%97%E0%A4%9F%E0%A4%BE.jpg"
+ },
+ "pr29": {
+  "food": "Tuna (canned in water 100g)",
+  "file": "Tuna Melts My Heart.jpg",
+  "author": "Miyagawa",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tuna_Melts_My_Heart.jpg"
+ },
+ "gr06": {
+  "food": "Oats (cooked)",
+  "file": "Cooked steel-cut oats.jpg",
+  "author": "Acsenray",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cooked_steel-cut_oats.jpg"
+ },
+ "vg22": {
+  "food": "Pumpkin (Kaddu, 100g)",
+  "file": "Pumpkin 2108-1292.jpg",
+  "author": "Mozzihh",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_2108-1292.jpg"
+ },
+ "sf12": {
+  "food": "Sardines (canned)",
+  "file": "Sardines in olive oil & tomato sauce.JPG",
+  "author": "BrokenSphere",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sardines_in_olive_oil_%26_tomato_sauce.JPG"
+ },
+ "sf22": {
+  "food": "Tilapia (grilled)",
+  "file": "Fresh tilapia.jpg",
+  "author": "Niall Crotty",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Fresh_tilapia.jpg"
+ }
+}

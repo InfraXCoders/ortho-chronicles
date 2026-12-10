@@ -63,12 +63,11 @@ function curatedCredits(){
 }
 
 /* ───────── what's new + update available ───────── */
-const WHATS_NEW={name:'5.3',title:'What\'s new in this version',items:[
-  ['🍽️','Curated meals with photos','Hand-picked breakfast, lunch, snack and dinner ideas right on your dashboard — tap to add.'],
-  ['🥘','300+ new foods','Biscuits, namkeen & chana, sabzi and dal in katori, roti & paratha by number.'],
-  ['☕','Tea, drinks & liquor in ml','Chai with or without sugar or gurh, whisky, beer, coffee, juices — all measured in ml.'],
-  ['⚡','Zero-sugar & energy drinks','Coke Zero, Diet Coke, Pepsi Zero, Red Bull, Monster, Hell and more.'],
-  ['🔔','Update alerts','You will now be told about new versions as soon as they are ready.']]};
+const WHATS_NEW={name:'5.4',title:"What's new in this version",items:[
+  ['🥗','Your meal plan on the Home page','Pick a plan and it shows right on your dashboard — tap ✓ when you eat a meal.'],
+  ['✏️','Edit any meal','Change amounts, swap or remove foods, rename meals and choose the meal type.'],
+  ['📸','Real food photos','340+ photos in the food list and plans, with veg / non-veg marks and a food-type filter.'],
+  ['✨','Smoother, cleaner design','Faster animations and a tidier look across the app.']]};
 function updSheet(title,sub,items,btns){
   closeUpd();
   const ov=openSheet('<div class="sb upd"><div class="upd-top"><div class="upd-ic">✨</div><h2>'+esc(title)+'</h2><p>'+esc(sub)+'</p></div><div class="upd-list">'+items.map(i=>'<div class="upd-it"><i>'+i[0]+'</i><div><b>'+esc(i[1])+'</b><span>'+esc(i[2])+'</span></div></div>').join('')+'</div><div class="upd-btns">'+btns+'</div></div>');

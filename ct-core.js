@@ -200,8 +200,11 @@ function renderHome(){
      '<button data-act="addFood" data-meal=""><i style="background:#FFEDD5">🍽️</i>Add food</button>'+
      '<button data-act="water" data-ml="200"><i style="background:#E0F2FE">💧</i>+200 ml</button>'+
      '<button data-act="weight"><i style="background:#F3E8FF">⚖️</i>Weight</button></div>';
+  const _pc=(typeof homePlanHTML==='function')?homePlanHTML(d):null;
+  if(_pc!==null) h+=_pc;   // the meal plan the user chose sits right under the quick actions
   if(typeof curatedHTML==='function'){try{h+=curatedHTML();}catch(e){}}
   // next reminder
+  if(_pc===null){
   const nx=(d===today())?nextSlotInfo():null;
   if(nx){
     const s=nx.s;
@@ -209,6 +212,7 @@ function renderHome(){
        (nx.due?'<div class="acts"><button class="act ate" data-act="slot" data-s="'+s.id+'" data-a="ate">✅ I ate it</button><button class="act later" data-act="slot" data-s="'+s.id+'" data-a="later">⏳ Will eat</button><button class="act skip" data-act="slot" data-s="'+s.id+'" data-a="skip">⏭ Skip</button></div>':'')+'</div>';
   } else if(!state.plan||!(state.plan.slots||[]).length){
     h+='<div class="card next"><div class="nt"><i>🗓️</i><div><b>Plan your meals & get reminders</b><span>Create 1–10 meal slots with timings and food alerts.</span></div></div><button class="btn sm" style="margin-top:12px;background:#F97316;box-shadow:none" data-act="tab" data-tab="plan">Set up schedule</button></div>';
+  }
   }
   // water
   const wp=g.water?t.ml/g.water:0, wl=dayLog(d)||{wev:[]};

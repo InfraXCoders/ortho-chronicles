@@ -16,6 +16,7 @@ function planEnd(){return state.plan?addDays(state.plan.start,state.plan.range-1
 function slotKind(time){const m=tmin(time);return m<465?'early':m<630?'breakfast':m<750?'mid':m<900?'lunch':m<1080?'snack':m<1290?'dinner':'late';}
 const KIND_NAME={early:'Early morning',breakfast:'Breakfast',mid:'Mid-morning',lunch:'Lunch',snack:'Evening snack',dinner:'Dinner',late:'Late snack'};
 const KIND_EMO={early:'🌅',breakfast:'🍳',mid:'🍎',lunch:'🍱',snack:'🥜',dinner:'🌙',late:'🥛'};
+const KIND_MEAL={early:'breakfast',breakfast:'breakfast',mid:'snacks',lunch:'lunch',snack:'snacks',dinner:'dinner',late:'dinner'};
 function mealForTime(time){const m=tmin(time);return m<630?'breakfast':m<930?'lunch':m<1110?'snacks':'dinner';}
 function hhmm(min){min=Math.max(0,Math.min(1439,min));return String(Math.floor(min/60)).padStart(2,'0')+':'+String(min%60).padStart(2,'0');}
 function uid(){return 's'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);}
@@ -67,6 +68,7 @@ function smartFoodsFor(kind,goal,diet){
 function smartFill(diet){
   const p=ensurePlan();state.diet=diet;const goal=(state.profile&&state.profile.goal)||'maintain';
   p.slots.forEach(s=>{s.foods=smartFoodsFor(slotKind(s.time),goal,diet);});
+  p.name='✨ Smart plan · '+({veg:'Vegetarian',nonveg:'Non-veg',vegan:'Vegan'}[diet]||diet)+' · '+({lose:'Fat loss',gain:'Muscle gain',maintain:'Maintain'}[goal]||goal);
   saveState();syncReminders();renderPlan();toast('✨ Smart plan filled — tweak anything you like');
 }
 
@@ -78,9 +80,10 @@ function usePlanAsSchedule(goal,diet){
     const parts=m.time.split('·');let t=(parts[0]||'').trim(),nm=(parts[1]||'Meal').trim();
     const mt=t.match(/(\d+):(\d+)\s*(AM|PM)/i);let H=mt?parseInt(mt[1],10)%12:8,M=mt?parseInt(mt[2],10):0;if(mt&&/PM/i.test(mt[3]))H+=12;
     const n=m.foods.length||1;
-    return{id:uid(),name:nm,time:hhmm(H*60+M),on:true,foods:m.foods.map(f=>({id:null,name:f,qty:null,cal:Math.round(m.cal/n),prot:r1(pl.prot*(m.cal/pl.kcal)/n),carb:r1(pl.carb*(m.cal/pl.kcal)/n),fat:r1(pl.fat*(m.cal/pl.kcal)/n),fiber:1}))};
+    const fb=(f,k)=>({id:null,name:f,qty:null,cal:Math.round(m.cal/n/k),prot:r1(pl.prot*(m.cal/pl.kcal)/n/k),carb:r1(pl.carb*(m.cal/pl.kcal)/n/k),fat:r1(pl.fat*(m.cal/pl.kcal)/n/k),fiber:1});
+    return{id:uid(),name:nm,time:hhmm(H*60+M),on:true,foods:[].concat(...m.foods.map(f=>planFoodItems(f,fb)))};
   }).slice(0,10);
-  p.start=today();p.ov={};saveState();syncReminders();planTab='sched';renderPlan();toast('✅ "'+pl.title+'" loaded into your schedule');confetti(60);
+  p.start=today();p.ov={};p.name=pl.title;p.goal=goal;p.diet=diet;saveState();syncReminders();planTab='sched';renderPlan();confetti(60);go('home');toast('✅ "'+pl.title+'" is now on your Home page');
 }
 
 /* ── slot responses (ate / later / skip) ── */
@@ -89,7 +92,7 @@ function markSlot(date,slotId,action,ts,silent){
   a[slotId]={s:action,ts:ts||Date.now(),logged:!!prev.logged};
   const s=slotsFor(date).find(x=>x.id===slotId);
   if(action==='ate'&&!a[slotId].logged&&s){
-    const meal=mealForTime(s.time);(s.foods||[]).forEach(f=>addFoodToLog(Object.assign({},f,{slot:slotId,t:ts||Date.now()}),meal,date));
+    const meal=(s.kind&&KIND_MEAL[s.kind])||mealForTime(s.time);(s.foods||[]).forEach(f=>addFoodToLog(Object.assign({},f,{slot:slotId,t:ts||Date.now()}),meal,date));
     a[slotId].logged=true;
   } else if(action!=='ate'&&prev.logged){
     const l=dayLog(date);if(l)Object.keys(l.meals).forEach(m=>{l.meals[m]=l.meals[m].filter(i=>i.slot!==slotId);});
@@ -212,7 +215,7 @@ function planSchedHTML(){
   p.slots.slice().sort((a,b)=>tmin(a.time)-tmin(b.time)).forEach((s,ix)=>{
     const kc=slotKcal(s);
     h+='<div class="slot'+(s.on?'':' off')+'"><div class="sr"><div class="sn">'+(ix+1)+'</div><input class="si" value="'+esc(s.name)+'" data-chg="slotName" data-s="'+s.id+'" maxlength="24"><input class="st" type="time" value="'+s.time+'" data-chg="slotTime" data-s="'+s.id+'"><button class="tg'+(s.on?' on':'')+'" data-act="slotToggle" data-s="'+s.id+'" aria-label="Reminder"></button></div>'+
-       '<div class="fchips">'+(s.foods||[]).map((f,i)=>'<span class="fc">'+esc(f.name.replace(/\s*\(.*?\)/g,''))+(f.qty?' · '+Math.round(f.qty)+(f.u||'g'):'')+'<u data-act="slotFoodDel" data-s="'+s.id+'" data-i="'+i+'">✕</u></span>').join('')+'<span class="fc add" data-act="slotAdd" data-s="'+s.id+'">＋ Add food</span></div>'+
+       '<div class="fchips">'+(s.foods||[]).map((f,i)=>'<span class="fc">'+esc(f.name.replace(/\s*\(.*?\)/g,''))+(f.qty?' · '+Math.round(f.qty)+(f.u||'g'):'')+'<u data-act="slotFoodDel" data-s="'+s.id+'" data-i="'+i+'">✕</u></span>').join('')+'<span class="fc add" data-act="slotAdd" data-s="'+s.id+'">＋ Add food</span><span class="fc add ed" data-act="slotEdit" data-s="'+s.id+'">✏️ Edit meal</span></div>'+
        '<div class="sub" style="margin-top:8px">'+(kc?'🔥 ~'+kc+' kcal':'No foods yet')+' · 🔔 '+(s.on?'reminder on':'reminder off')+'</div></div>';
   });
   // calendar
@@ -230,7 +233,7 @@ function timelineHTML(date){
   return '<div class="tl">'+sl.map(s=>{
     const st=slotStatus(date,s.id),past=date<t||(date===t&&tmin(s.time)<=nm);
     const badge=st==='ate'?'<span class="badge ate">✅ Ate</span>':st==='later'?'<span class="badge later">⏳ Will eat</span>':st==='skip'?'<span class="badge skip">⏭ Skipped</span>':past?'<span class="badge later">Pending</span>':'<span class="badge up">Upcoming</span>';
-    return '<div class="ti '+st+'"><div class="tt"><span>'+(KIND_EMO[slotKind(s.time)]||'🍽️')+' '+esc(s.name)+' · '+fmtTime(s.time)+'</span>'+badge+'</div><div class="tf">'+esc((s.foods||[]).map(f=>f.name).join(', ')||'No foods added')+(slotKcal(s)?' · ~'+slotKcal(s)+' kcal':'')+'</div>'+
+    return '<div class="ti '+st+'"><div class="tt"><span>'+(KIND_EMO[s.kind||slotKind(s.time)]||'🍽️')+' '+esc(s.name)+' · '+fmtTime(s.time)+'</span>'+badge+'</div><div class="tf">'+esc((s.foods||[]).map(f=>f.name).join(', ')||'No foods added')+(slotKcal(s)?' · ~'+slotKcal(s)+' kcal':'')+'</div>'+
       (date<=t&&s.on?'<div class="acts" style="margin-top:8px"><button class="act ate" style="padding:7px" data-act="slotD" data-d="'+date+'" data-s="'+s.id+'" data-a="ate">✅</button><button class="act later" style="padding:7px" data-act="slotD" data-d="'+date+'" data-s="'+s.id+'" data-a="later">⏳</button><button class="act skip" style="padding:7px" data-act="slotD" data-d="'+date+'" data-s="'+s.id+'" data-a="skip">⏭</button></div>':'')+'</div>';
   }).join('')+'</div>';
 }
