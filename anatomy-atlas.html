@@ -114,7 +114,7 @@ function muscleMaterial(){
   return m;
 }
 function boneMaterial(){
-  const m=new THREE.MeshStandardMaterial({color:0xc4b28c,roughness:.7,side:THREE.DoubleSide});
+  const m=new THREE.MeshStandardMaterial({color:0x8c7049,roughness:.74,side:THREE.DoubleSide});
   m.onBeforeCompile=s=>{
     s.vertexShader='varying vec3 vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;');
     s.fragmentShader='varying vec3 vP;\n'+NOISE+'\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
@@ -127,7 +127,7 @@ function boneMaterial(){
 const plain=(c,r,extra)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,side:THREE.DoubleSide},extra));
 function materialFor(sys,p){
   if(sys==='muscles') return muscleMaterial();
-  if(sys==='skeleton') return /cartilage|disc|meniscus|labrum/i.test(p.n)?plain(0xaec6cf,.35):boneMaterial();
+  if(sys==='skeleton') return /cartilage|disc|meniscus|labrum/i.test(p.n)?plain(0x8a876c,.45):boneMaterial();
   if(sys==='attach') return plain(p.k==='o'?0xc81e1e:0x2563eb,.6,{polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
   if(sys==='ligaments') return plain(/cartilage|disc|meniscus|labrum/i.test(p.n)?0xaec6cf:0xd8d5c4,.42);
   if(sys==='lymph') return plain(/spleen/i.test(p.n)?0x6d2740:0x58b872,.45);
