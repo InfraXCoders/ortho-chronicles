@@ -11,14 +11,14 @@
    "bytes": 2675228
   },
   "muscles": {
-   "parts": 484,
-   "tris": 1015224,
-   "bytes": 9244172
+   "parts": 486,
+   "tris": 1017272,
+   "bytes": 9263080
   },
   "ligaments": {
-   "parts": 413,
-   "tris": 216176,
-   "bytes": 2056824
+   "parts": 425,
+   "tris": 277104,
+   "bytes": 2607796
   },
   "arteries": {
    "parts": 444,
