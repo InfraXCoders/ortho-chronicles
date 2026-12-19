@@ -199,7 +199,8 @@ img { max-width: 100%; display: block; }
 /* When header scrolled, match the white navbar style */
 #header.scrolled ~ .nav-links a { color: var(--gray-800); }
 #header.scrolled ~ .nav-links a:hover { color: var(--teal-dark); }
-#header.scrolled ~ .nav-links { height: 64px; }
+/* desktop bar only: on phones this squashed the full-screen menu to 64px once scrolled */
+@media (min-width: 769px) { #header.scrolled ~ .nav-links { height: 64px; } }
 
 /* ---- Bundled nav group (Fitness & Wellness) — expands on hover / tap ---- */
 .nav-group { position: relative; list-style: none; display: flex; align-items: center; }
@@ -3892,3 +3893,12 @@ html {
   }
 }
 @media (max-width: 380px) { .hmr-btn, .float-wa { bottom: 16px; } }
+
+/* Phone menu: always full screen, scrollable from the first item, with the news ticker out of the way */
+@media (max-width: 768px) {
+  .nav-links, #header.scrolled ~ .nav-links { height: 100vh; height: 100dvh; justify-content: flex-start; }
+  .nav-links > :first-child { margin-top: auto; }
+  .nav-links > :last-child { margin-bottom: auto; padding-bottom: 24px; }
+  .nav-links > * { flex-shrink: 0; }
+  body.nav-open .cme-ticker { visibility: hidden; }  /* the ticker drew over the open menu */
+}
