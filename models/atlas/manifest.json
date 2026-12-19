@@ -1,0 +1,45 @@
+{
+ "systems": {
+  "skeleton": {
+   "parts": 277,
+   "tris": 491202,
+   "bytes": 4475828
+  },
+  "attach": {
+   "parts": 705,
+   "tris": 279776,
+   "bytes": 2675228
+  },
+  "muscles": {
+   "parts": 484,
+   "tris": 1015224,
+   "bytes": 9244172
+  },
+  "ligaments": {
+   "parts": 413,
+   "tris": 216176,
+   "bytes": 2056824
+  },
+  "arteries": {
+   "parts": 444,
+   "tris": 424271,
+   "bytes": 3974332
+  },
+  "veins": {
+   "parts": 232,
+   "tris": 205823,
+   "bytes": 1929176
+  },
+  "nerves": {
+   "parts": 465,
+   "tris": 531154,
+   "bytes": 4913528
+  },
+  "lymph": {
+   "parts": 164,
+   "tris": 76642,
+   "bytes": 731972
+  }
+ },
+ "credit": "Z-Anatomy (CC BY-SA 4.0), based on BodyParts3D © DBCLS (CC BY-SA 2.1 JP). Meshes converted and simplified."
+}
