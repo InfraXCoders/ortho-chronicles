@@ -83,6 +83,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="theme.css?v=1" />
+<style>
+.hero-skel{position:relative;display:block;width:min(100%,520px);height:clamp(400px,calc(100vh - 230px),740px)}
+.hero-skel canvas{display:block;opacity:0;transition:opacity .6s}.hero-skel.ready canvas{opacity:1}
+.hero-skel::before{content:'';position:absolute;left:18%;right:18%;top:22%;bottom:22%;background:#6D4AFF;filter:blur(90px);opacity:.35;border-radius:50%}
+.hero-skel canvas{position:relative}
+.hero-skel-tag{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap;color:#fff;font-weight:700;font-size:.82rem;padding:8px 16px;border-radius:100px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+</style>
 </head>
 <body>
 
@@ -185,14 +192,7 @@
 
     </div>
     <div class="hero-showcase">
-      <div class="hs-stage">
-        <div class="hs-orb o1"></div><div class="hs-orb o2"></div>
-        <a class="hs-card hs-quiz" href="quiz/"><div class="hs-ring" style="--p:60%" data-v="3/5"></div><small>OrthoQuiz</small><b>Today’s 5 questions</b><span class="sub">MCQs · match · limb-wise</span><div class="hs-bars"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></a>
-        <a class="hs-card hs-cal" href="calorie-tracker.html"><div class="hs-ring" style="--p:72%" data-v="72%"></div><small>Calorie Tracker</small><b>1,420 kcal</b><span class="sub">Indian foods · macros</span></a>
-        <a class="hs-card hs-anat" href="anatomy.html"><small>HD Atlas Anatomy</small><b>Learn &amp; quiz</b><span class="sub">Muscles · nerves · vessels</span></a>
-        <a class="hs-card hs-plan" href="case-planner.html"><small>Case Planner</small><b>Plan the operation</b><span class="sub">Templating &amp; measurements</span></a>
-        <a class="hs-card hs-chip" href="quiz/"><b style="font-size:.85rem">🔥 7-day streak</b></a>
-      </div>
+      <a class="hero-skel" id="heroSkel" href="anatomy.html" aria-label="A waving 3D skeleton. Open HD Atlas Anatomy."><span class="hero-skel-tag">Explore HD Atlas Anatomy →</span></a>
     </div>
 
     <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
@@ -3365,5 +3365,6 @@
 <script>
 (function(){document.querySelectorAll(".nav-group").forEach(function(g){var b=g.querySelector(".nav-grp-label");if(!b)return;b.addEventListener("click",function(e){e.stopPropagation();var o=g.classList.toggle("open");b.setAttribute("aria-expanded",o);});});document.addEventListener("click",function(e){if(!e.target.closest(".nav-group"))document.querySelectorAll(".nav-group.open").forEach(function(g){g.classList.remove("open");});});})();
 </script>
+<script src="hero-skeleton.js" defer></script>
 </body>
 </html>

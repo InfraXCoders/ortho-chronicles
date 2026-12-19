@@ -132,7 +132,7 @@ function muscleMaterial(){
   return m;
 }
 function boneMaterial(){
-  const m=new THREE.MeshStandardMaterial({color:0x573f25,roughness:.82,side:THREE.DoubleSide});
+  const m=new THREE.MeshStandardMaterial({color:0x42301a,roughness:.84,side:THREE.DoubleSide});
   m.extensions={derivatives:true};
   m.onBeforeCompile=s=>{
     s.vertexShader='varying vec3 vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;');
@@ -144,10 +144,13 @@ function boneMaterial(){
     `+s.fragmentShader
     .replace('#include <color_fragment>',`#include <color_fragment>
       float a=n3(vP*.7),b=n3(vP*3.),g=grain(vP);
+      // coarse speckle that stays visible with the whole skeleton on screen
+      float far=clamp(1.7-length(fwidth(vP))*2.2,0.,1.), sp=n3(vP.zxy*2.6+11.), pit=smoothstep(.66,.86,n3(vP.yzx*3.4+5.));
+      diffuseColor.rgb*=1.+far*((sp-.5)*.3-pit*.26);
       diffuseColor.rgb*=.8+.24*a+.14*b;
       diffuseColor.rgb*=clamp(1.+.34*g,.55,1.2);`)
     .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
-      {float h=grain(vP)*.065; vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition); vec3 r1=cross(sy,normal),r2=cross(normal,sx);
+      {float h=grain(vP)*.075+(n3(vP*2.2)-.5)*.16*clamp(1.6-length(fwidth(vP))*3.,0.,1.); vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition); vec3 r1=cross(sy,normal),r2=cross(normal,sx);
        float det=dot(sx,r1); vec3 grad=sign(det)*(dFdx(h)*r1+dFdy(h)*r2); normal=normalize(abs(det)*normal-grad);}`);
   };
   return m;
