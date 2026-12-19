@@ -2,16 +2,15 @@
 (function () {
   'use strict';
   const box = document.getElementById('heroSkel'); if (!box) return;
-  const wide = matchMedia('(min-width:901px)'), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const small = matchMedia('(max-width:900px)').matches, still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let started = false;
   const script = src => new Promise((ok, no) => { if (window.THREE) return ok(); const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
   function begin() {
-    if (started || !wide.matches) return; started = true;            // hidden on small screens, so nothing is downloaded there
+    if (started) return; started = true;
     Promise.all([fetch('models/atlas/hero.bin').then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }),
       script('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js')]).then(([buf]) => run(buf)).catch(e => { console.warn('hero skeleton unavailable', e); box.style.display = 'none'; });
   }
   if (document.readyState === 'complete') begin(); else addEventListener('load', begin);
-  wide.addEventListener('change', begin);
 
   const NOISE = `
 float h3(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
@@ -35,7 +34,7 @@ float n3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
 
   function run(buf) {
     const jl = new DataView(buf).getUint32(0, true), meta = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, jl))), base = 4 + jl;
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1.5 : 2));
     renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .98;
     box.appendChild(renderer.domElement);
     const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(26, 1, 10, 2000);
