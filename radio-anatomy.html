@@ -311,6 +311,13 @@ table.meas td.val{color:var(--teal);font-weight:700;white-space:nowrap;}
 </style>
 <script src="slice-roller.js"></script>
 <script src="bone-window-atlas.js"></script>
+<style>
+/* section tabs show their sub-tabs on hover (mouse devices); tapping still works on touch screens */
+@media (hover:hover){
+  .sec-wrap:hover .sec-drop{display:flex}
+  .sec-drop::before{content:'';position:absolute;left:0;right:0;top:-10px;height:10px}
+}
+</style>
 </head>
 <body>
 
@@ -3954,6 +3961,8 @@ function setSection(sec){
 }
 
 /* Dropdown menus under each top-bar tab */
+// with a mouse, hovering another tab closes a menu that was opened by clicking
+document.querySelectorAll('.sec-wrap').forEach(w=>w.addEventListener('mouseenter',()=>{ if(matchMedia('(hover:hover)').matches) closeDrops(); }));
 function closeDrops(){ document.querySelectorAll('.sec-drop').forEach(d=>d.classList.remove('open')); }
 function toggleDrop(id){ const d=$(id), open=d.classList.contains('open'); closeDrops(); if(!open) d.classList.add('open'); }
 $('topAnatomy').addEventListener('click',e=>{ e.stopPropagation(); toggleDrop('dropAnatomy'); });

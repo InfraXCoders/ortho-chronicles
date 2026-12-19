@@ -3902,3 +3902,6 @@ html {
   .nav-links > * { flex-shrink: 0; }
   body.nav-open .cme-ticker { visibility: hidden; }  /* the ticker drew over the open menu */
 }
+
+/* Submenus open on hover: this invisible strip bridges the gap so they don't close on the way down */
+@media (min-width: 769px) { .nav-sub::before { content: ''; position: absolute; left: 0; right: 0; top: -14px; height: 14px; } }
