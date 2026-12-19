@@ -117,6 +117,33 @@
 .hmr-res-title,.hmr-link-name{color:#111a33!important}.hmr-res-sub,.hmr-link-desc,.hmr-empty,.hmr-links-header{color:#465170!important}
 .hmr-res-row:hover,.hmr-link-row:hover,.hmr-yt-row:hover{background:#dfe5f3!important}
 </style>
+<style>
+/* Dr. Singh's message must never be clipped or sit under the chat button */
+@media(min-width:901px){
+  .hero{height:auto!important;min-height:100vh}
+  .hero .hero-content{height:auto!important;padding-top:128px!important;padding-bottom:28px!important;padding-left:clamp(96px,6vw,120px)!important;justify-content:center}
+  .hero .hero-quote{flex-shrink:0;margin-bottom:0!important}
+}
+@media(min-width:901px) and (max-height:820px){
+  .hero .hero-content{padding-top:118px!important;padding-bottom:16px!important}
+  .hero .hero-badge{margin-bottom:8px!important;padding-top:5px!important;padding-bottom:5px!important}
+  .hero .hero-content h1{font-size:clamp(1.7rem,4.8vh,2.6rem)!important;margin-bottom:8px!important}
+  .hero .hero-tagline{font-size:.9rem!important;line-height:1.5!important;margin-bottom:10px!important}
+  .hero .hero-cta{margin-bottom:10px!important}.hero .hero-cta a{padding-top:9px!important;padding-bottom:9px!important}
+  .hero .hero-community-stats{margin-bottom:10px!important;padding-top:7px!important;padding-bottom:7px!important}
+  .hero .hero-quote{margin-top:0!important;padding-top:10px!important;padding-bottom:10px!important}
+  .hero .hq-text{font-size:.82rem!important;line-height:1.45!important;margin-bottom:4px!important}
+  .hero .hero-scroll,.hero .scroll-indicator{display:none!important}
+}
+@media(min-width:901px) and (max-height:820px){
+  .hero .hero-community-stats{flex-wrap:nowrap!important;gap:10px!important}
+  .hero .hero-community-stats span,.hero .hero-community-stats div{white-space:nowrap}
+}
+@media(min-width:901px) and (max-height:660px){
+  .hero .hero-content{padding-top:110px!important;padding-bottom:8px!important}
+  .hero .hero-community-stats{display:none!important}
+}
+</style>
 </head>
 <body>
 
