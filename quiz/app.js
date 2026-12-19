@@ -6,7 +6,8 @@ const REG = [
   { id: 'hip', n: 'Pelvis & Hip', e: '🦴', g: 'Lower limb' }, { id: 'knee', n: 'Thigh & Knee', e: '🦵', g: 'Lower limb' }, { id: 'foot', n: 'Leg, Ankle & Foot', e: '🦶', g: 'Lower limb' },
   { id: 'general', n: 'General Orthopaedics', e: '📚', g: 'General' }];
 const RN = Object.fromEntries(REG.map(r => [r.id, r.n]));
-const imgSrc = n => 'img/' + n + (n.startsWith('v-') ? '.svg' : '.jpg');
+const imgSrc = n => 'img/' + n + (/^(v|xs)-/.test(n) ? '.svg' : '.jpg');
+const creditHtml = f => f.cr ? `<div style="font-size:.72rem;color:var(--mut)">X-ray: <a href="${f.cr.url}" target="_blank" rel="noopener" style="color:inherit">${f.cr.who.replace(/[<>&"]/g, '')}, ${f.cr.lic}, Wikimedia Commons</a></div>` : '';
 const TYPES = [['mcq', 'MCQ'], ['one', 'One-liner'], ['match', 'Match'], ['occ', 'Labelling'], ['ident', 'Identify']];
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -52,13 +53,13 @@ const saveKV = () => { DB.put('kv', S.kv, 'settings'); };
 async function loadBank(onProgress) {
   const J = async f => { try { const r = await fetch('data/' + f); return r.ok ? await r.json() : []; } catch (e) { return []; } };
   S.meta = await J('meta.json'); S.books = S.meta.books || {};
-  const files = [...REG.map(r => 'facts-' + r.id + '.json'), 'curated-mcq.json', 'practice.json', 'extra-mcq.json', 'visual.json', 'curated-match.json', 'extra-match.json', 'match.json', 'ident.json', 'occ.json']; const out = {};
+  const files = [...REG.map(r => 'facts-' + r.id + '.json'), 'curated-mcq.json', 'practice.json', 'extra-mcq.json', 'visual.json', 'xray.json', 'xray-open.json', 'curated-match.json', 'extra-match.json', 'match.json', 'ident.json', 'occ.json']; const out = {};
   for (let i = 0; i < files.length; i++) { out[files[i]] = await J(files[i]); onProgress && onProgress((i + 1) / files.length); }
   const B = [];
   REG.forEach(r => (out['facts-' + r.id + '.json'] || []).forEach(f => B.push({ id: f.i, kind: 'fact', r: f.r, tier: f.t, src: [[f.b, f.p], ...(f.x || [])], f })));
   (out['curated-mcq.json'] || []).forEach(q => B.push({ id: q.i, kind: 'cmcq', r: q.r, tier: 0, src: q.src, f: q }));
   (out['practice.json'] || []).forEach(q => B.push({ id: q.i, kind: 'cmcq', r: q.r, tier: 0, src: q.src, f: q }));
-  ['extra-mcq.json', 'visual.json'].forEach(n => (out[n] || []).forEach(q => B.push({ id: q.i, kind: 'cmcq', r: q.r, tier: 0, src: q.src, f: q })));
+  ['extra-mcq.json', 'visual.json', 'xray.json', 'xray-open.json'].forEach(n => (out[n] || []).forEach(q => B.push({ id: q.i, kind: 'cmcq', r: q.r, tier: 0, src: q.src, f: q })));
   (out['extra-match.json'] || []).forEach(m => B.push({ id: m.i, kind: 'cmatch', r: m.r, tier: 0, src: m.src, f: m }));
   (out['curated-match.json'] || []).forEach(m => B.push({ id: m.i, kind: 'cmatch', r: m.r, tier: 0, src: m.src, f: m }));
   (out['match.json'] || []).forEach(m => B.push({ id: m.i, kind: 'match', r: m.r, tier: 1, src: m.src, f: m }));
@@ -75,7 +76,7 @@ function pickItems(o, rand = Math.random) {
   const types = o.types || S.kv.types; const tier = o.tier || 'high'; const regs = o.regions && o.regions.length ? o.regions : null; const books = o.books && o.books.length ? o.books : null;
   const pools = {}; types.forEach(t => (pools[t] = []));
   for (const b of S.bank) {
-    if (o.only === 'visual' && !(b.f && (b.f.img || b.kind === 'ident' || b.kind === 'occ'))) continue; if (o.only === 'diagram' && !(b.f && b.f.vis)) continue; if (o.only === 'case' && !(b.kind === 'cmcq' && b.f.q.length > 110)) continue; if (o.only === 'practice' && !(b.f && b.f.sec && (!o.sec || b.f.sec === o.sec))) continue; if (regs && !regs.includes(b.r)) continue; if (tier === 'high' && b.tier > 1) continue; if (books && !b.src.some(s => books.includes(s[0])) && b.kind !== 'cmcq' && b.kind !== 'cmatch') continue;
+    if (o.only === 'visual' && !(b.f && (b.f.img || b.kind === 'ident' || b.kind === 'occ'))) continue; if (o.only === 'xray' && !(b.f && b.f.xr)) continue; if (o.only === 'diagram' && !(b.f && b.f.vis)) continue; if (o.only === 'case' && !(b.kind === 'cmcq' && b.f.q.length > 110)) continue; if (o.only === 'practice' && !(b.f && b.f.sec && (!o.sec || b.f.sec === o.sec))) continue; if (regs && !regs.includes(b.r)) continue; if (tier === 'high' && b.tier > 1) continue; if (books && !b.src.some(s => books.includes(s[0])) && b.kind !== 'cmcq' && b.kind !== 'cmatch') continue;
     const c = S.cards.get(b.id); if (c && c.sus) continue; if (o.mode === 'due' && !(c && c.due <= Date.now())) continue; if (o.mode === 'new' && c) continue; if (o.mode === 'weak' && !(c && c.wrong > c.right)) continue; if (o.mode === 'flagged' && !(c && c.flag)) continue;
     for (const fmt of fmtsOf(b)) if (pools[fmt]) { pools[fmt].push({ b, fmt, k: Math.pow(rand(), 1 / weightOf(b)) }); break; }   // an item appears once, in its first enabled format
   }
@@ -147,7 +148,8 @@ function homeView() {
 function quizCard() {
   const nV = S.bank.filter(b => b.f && b.f.vis).length, nF = S.bank.filter(b => b.kind === 'ident' || b.kind === 'occ' || (b.f && b.f.img && !b.f.vis)).length, nC = S.bank.filter(b => b.kind === 'cmcq' && b.f.q.length > 110).length;
   const row = (t, d, k, n) => `<div class="lbl">${t} (${n})</div><div style="color:var(--mut);font-size:.88rem">${d}</div><div class="actions"><button class="btn" data-act="quiz" data-k="${k}" data-n="10">▶ 10</button><button class="btn" data-act="quiz" data-k="${k}" data-n="25">▶ 25</button><button class="btn g" data-act="quiz" data-k="${k}" data-n="${n}">All</button></div>`;
-  return `<div class="card" style="margin-top:18px"><h2>🖼️ Visual &amp; case quizzes</h2>` + row('Diagram quiz', 'Fracture patterns, classifications, implants and X-ray signs, drawn as schematics.', 'diagram', nV) + (nF ? row('All picture questions', 'Diagrams plus figures and labelling from your books.', 'visual', nV + nF) : '') + row('Clinical cases', 'Scenario questions: diagnosis and next step.', 'case', nC) + '</div>';
+  const nX = S.bank.filter(b => b.f && b.f.xr).length;
+  return `<div class="card" style="margin-top:18px"><h2>🖼️ Visual &amp; case quizzes</h2>` + (nX ? row('Real X-ray quiz', 'Questions on actual radiographs.', 'xray', nX) : '') + row('Diagram quiz', 'Fracture patterns, classifications, implants and X-ray signs, drawn as schematics.', 'diagram', nV) + (nF ? row('All picture questions', 'Diagrams plus figures and labelling from your books.', 'visual', nV + nF) : '') + row('Clinical cases', 'Scenario questions: diagnosis and next step.', 'case', nC) + '</div>';
 }
 function pracSecs() { const m = new Map(); S.bank.forEach(b => { if (b.f && b.f.sec) m.set(b.f.sec, (m.get(b.f.sec) || 0) + 1); }); return [...m]; }
 function pracCard() {
@@ -190,7 +192,7 @@ function quizView() {
   const head = `<div class="qwrap"><div class="qtop"><button class="x" data-act="quit" title="Exit">✕</button><div class="bar"><i style="width:${s.i / s.items.length * 100}%"></i></div><b>${s.i + 1}/${s.items.length}</b><button class="x" data-act="bad" title="This question is wrong or unclear — never show it again">🗑</button><button class="x" data-act="flag" title="Flag (F)">${(S.cards.get(b.id) || {}).flag ? '🚩' : '⚑'}</button></div><div class="card qcard">`;
   const foot = '</div></div>'; const lab = (t) => `<span class="qtype">${t}</span> ${star}<span class="qtype" style="background:var(--bg);color:var(--mut)">${esc(RN[b.r])}</span>`;
   if (s.flash) return head + lab('Flashcard') + flashFront(it) + foot;
-  if (it.fmt === 'mcq') { const opts = it.opts || (it.opts = f.fx && f.all ? f.all.slice() : shuffle([f.a, ...f.o])); return head + lab(b.kind === 'cmcq' ? (f.sec ? 'Book MCQ · Practice Session' : f.vis ? 'Visual question' : 'MCQ') : 'Fill in the blank (MCQ)') + `<div class="qtext">${b.kind === 'cmcq' ? esc(f.q) : stemHtml(f)}</div>${f.img ? `<div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div></div>` : ''}<div class="opts">${opts.map((o, i) => `<button class="opt" data-act="opt" data-i="${i}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div><div id="fb"></div>` + foot; }
+  if (it.fmt === 'mcq') { const opts = it.opts || (it.opts = f.fx && f.all ? f.all.slice() : shuffle([f.a, ...f.o])); return head + lab(b.kind === 'cmcq' ? (f.sec ? 'Book MCQ · Practice Session' : f.vis ? 'Visual question' : f.xr ? 'X-ray question' : 'MCQ') : 'Fill in the blank (MCQ)') + `<div class="qtext">${b.kind === 'cmcq' ? esc(f.q) : stemHtml(f)}</div>${f.img ? `<div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div>${creditHtml(f)}</div>` : ''}<div class="opts">${opts.map((o, i) => `<button class="opt" data-act="opt" data-i="${i}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div><div id="fb"></div>` + foot; }
   if (it.fmt === 'one') return head + lab('One-liner') + `<div class="qtext">${stemHtml(f)}</div><div id="fb"><div class="actions"><button class="btn" data-act="reveal">Show answer (Space)</button></div></div>` + foot;
   if (it.fmt === 'ident') { const opts = it.opts || (it.opts = shuffle([f.a, ...f.o])); return head + lab('Identify') + `<div class="qtext">What does this figure show?</div><div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div></div><div class="opts">${opts.map((o, i) => `<button class="opt" data-act="opt" data-i="${i}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div><div id="fb"></div>` + foot; }
   if (it.fmt === 'occ') { const opts = it.opts || (it.opts = shuffle([f.a, ...f.o])); return head + lab('Labelling') + `<div class="qtext">Which label is hidden under the yellow box?</div><div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""><div class="mask" id="mk" style="left:${f.m[0] * 100}%;top:${f.m[1] * 100}%;width:${(f.m[2] - f.m[0]) * 100}%;height:${(f.m[3] - f.m[1]) * 100}%">?</div></div></div><div class="opts">${opts.map((o, i) => `<button class="opt" data-act="opt" data-i="${i}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div><div id="fb"></div>` + foot; }
@@ -202,7 +204,7 @@ function flashFront(it) {
   if (k === 'ident') front = `<div class="qtext">What does this figure show?</div><div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div></div>`;
   else if (k === 'occ') front = `<div class="qtext">What is hidden under the yellow box?</div><div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""><div class="mask" id="mk" style="left:${f.m[0] * 100}%;top:${f.m[1] * 100}%;width:${(f.m[2] - f.m[0]) * 100}%;height:${(f.m[3] - f.m[1]) * 100}%">?</div></div></div>`;
   else if (k === 'cmatch' || k === 'match') front = `<div class="qtext">${esc(f.title || 'Recall these pairs')}</div><ul style="margin:12px 0 0 20px;line-height:1.9">${f.pairs.map(p => `<li>${esc(p[0])}</li>`).join('')}</ul>`;
-  else front = `<div class="qtext">${k === 'cmcq' ? esc(f.q) : stemHtml(f)}</div>` + (f.img ? `<div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div></div>` : '');
+  else front = `<div class="qtext">${k === 'cmcq' ? esc(f.q) : stemHtml(f)}</div>` + (f.img ? `<div style="text-align:center"><div class="figure"><img src="${imgSrc(f.img)}" alt=""></div>${creditHtml(f)}</div>` : '');
   return front + '<div id="fb"><div class="actions"><button class="btn" data-act="reveal">Show answer (Space)</button></div></div>';
 }
 function answerHtml(it) {
