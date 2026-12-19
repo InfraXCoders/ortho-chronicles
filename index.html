@@ -97,6 +97,26 @@
 .hero-skel-tag{font-size:.72rem;padding:5px 12px;left:auto;right:0;top:0;bottom:auto;transform:none}
 }
 </style>
+<style>
+/* Hammer: light, high-contrast reading surface */
+.hmr-panel{background:#fff!important;border:1px solid #c9d1e3;width:min(420px,calc(100vw - 20px));height:min(620px,calc(100vh - 120px))}
+.hmr-panes,.hmr-pane,.hmr-messages,.hmr-results,.hmr-quick,.hmr-search-bar{background:#eef1f8!important;color:#111a33}
+.hmr-msg-bot .hmr-bubble{max-width:88%;background:#fff!important;color:#111a33!important;border:1px solid #cfd6e6!important;font-size:.9rem;line-height:1.6;box-shadow:0 1px 4px rgba(15,29,58,.08)}
+.hmr-bubble li,.hmr-msg-bot .hmr-bubble li{color:#1c2747!important;font-size:.88rem}
+.hmr-bubble h5{font-size:.98rem;margin:0 0 6px;color:#0b1433}.hmr-bubble p{margin:0 0 8px;color:#1c2747}
+.hmr-bubble a{color:#1d3fbf;font-weight:700;text-decoration:underline}
+.hmr-msg-user .hmr-bubble{background:#2b2f9e!important;color:#fff!important;font-size:.9rem}
+.hmr-qr{background:#fff!important;color:#1f2470!important;border:1.5px solid #4a50c8!important;font-size:.78rem}
+.hmr-qr:hover{background:#2b2f9e!important;color:#fff!important}
+.hmr-red{background:#fdecec;border-left:4px solid #c81e1e;border-radius:6px;padding:8px 10px;color:#7f1414!important}.hmr-red strong{color:#7f1414}
+.hmr-src{font-size:.75rem;color:#4a5474;border-top:1px solid #e1e6f0;padding-top:6px;margin-top:4px}
+.hmr-opt,.hmr-chip{font:inherit;font-size:.82rem;cursor:pointer;background:#f4f6fc;color:#111a33;border:1.5px solid #aab4d4;border-radius:10px;padding:7px 10px}
+.hmr-opt{display:block;width:100%;text-align:left;margin-bottom:6px}.hmr-chip{margin:0 5px 6px 0;padding:4px 9px}
+.hmr-opt.ok{background:#d9f5e1;border-color:#15803d}.hmr-opt.no{background:#fde2e2;border-color:#b91c1c}
+.hmr-results,.hmr-results *{--text:#111a33}
+.hmr-res-title,.hmr-link-name{color:#111a33!important}.hmr-res-sub,.hmr-link-desc,.hmr-empty,.hmr-links-header{color:#465170!important}
+.hmr-res-row:hover,.hmr-link-row:hover,.hmr-yt-row:hover{background:#dfe5f3!important}
+</style>
 </head>
 <body>
 
@@ -2855,8 +2875,8 @@
       {
         id: 'greeting',
         keys: ['hi','hello','hey','hii','namaste','good morning','good afternoon','good evening'],
-        reply: "Hello! 👋 I'm <strong>Hammer</strong>, your OrthoChronicles assistant. I know every part of this site — the <strong>3D anatomy explorer</strong>, the <strong>X-ray, MRI & CT atlases</strong>, the <strong>case library</strong>, slides, the gym, recommended books — plus orthopedic conditions and treatments.<br><br>What are you looking for?",
-        quick: ['What can you do?','Anatomy + Radiology','Case Library','Knee Replacement','Fractures & Trauma','Gym & Exercises','Contact Dr. Singh']
+        reply: "Hello! 👋 I'm <strong>Hammer</strong>. Ask me about any bone, joint, muscle, nerve, injury or operation, for example:<ul><li>Why does my heel hurt in the morning?</li><li>Treatment of frozen shoulder</li><li>Nerve supply of deltoid</li></ul>I can also give first aid steps, quiz you, and find pages on this site. If my own notes don't cover a question, I look it up on Wikipedia. I give general information, not a diagnosis.",
+        quick: ['Topics','Quiz me','First aid','Anatomy + Radiology','Case Library','Contact Dr. Singh']
       },
       {
         id: 'knee',
@@ -3116,6 +3136,7 @@
         try { renderSlides(''); } catch(e) {} // async fetch — last
         // Show greeting in chat tab (slight delay for panel animation)
         setTimeout(greet, 200);
+        if (window.HammerPlus) window.HammerPlus.warm();
       }
       // Focus input on desktop only (mobile keyboard pop is disruptive)
       if (window.innerWidth > 768) {
@@ -3149,6 +3170,8 @@
         msgs.appendChild(wrap);
         setQuick(quickReplies || []);
         scrollBottom();
+        // long answers: start reading from the top of the reply
+        msgs.scrollTop = Math.min(msgs.scrollTop, msgs.scrollTop + wrap.getBoundingClientRect().top - msgs.getBoundingClientRect().top - 8);
       }, delay || 900);
     }
 
@@ -3214,6 +3237,7 @@
         });
         if (score > bestScore) { bestScore = score; best = k; }
       });
+      if (window.HammerPlus && window.HammerPlus.handle(text, { addBot: addBot, addTyping: addTyping, navScore: bestScore })) return;
       if (best) addBot(best.reply, best.quick);
       else addBot(FALLBACK.reply, FALLBACK.quick);
     }
@@ -3239,5 +3263,6 @@
 (function(){document.querySelectorAll(".nav-group").forEach(function(g){var b=g.querySelector(".nav-grp-label");if(!b)return;b.addEventListener("click",function(e){e.stopPropagation();var o=g.classList.toggle("open");b.setAttribute("aria-expanded",o);});});document.addEventListener("click",function(e){if(!e.target.closest(".nav-group"))document.querySelectorAll(".nav-group.open").forEach(function(g){g.classList.remove("open");});});})();
 </script>
 <script src="hero-skeleton.js" defer></script>
+<script src="hammer-plus.js" defer></script>
 </body>
 </html>
