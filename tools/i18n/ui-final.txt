@@ -1,0 +1,325 @@
+0|Good night
+1|Welcome 👋
+2|Language
+3|Goal
+4|Menu
+5|Mon
+6|Tue
+7|Wed
+8|Thu
+9|Fri
+10|Sat
+11|Sun
+12|kcal left
+13|Eaten
+14|Daily goal
+15|Fibre
+16|Protein
+17|Carbs
+18|Fat
+19|🎯 Set my daily goal
+20|Scan
+21|Add food
+22|+{n} ml
+23|Weight
+24|🍽️ Curated for you
+25|Hand-picked dinner ideas
+26|Photo credits
+27|🍳 Breakfast
+28|🍱 Lunch
+29|🥪 Snacks
+30|🌙 Dinner
+31|{n} kcal
+32|＋ Add
+33|Tandoori Chicken
+34|Chole
+35|{n} katori
+36|Khichdi
+37|Chicken Tikka
+38|{n} chicken tikka piece
+39|Sweet Potato
+40|Plan your meals & get reminders
+41|Create {n}–{n} meal slots with timings and food alerts.
+42|Set up schedule
+43|💧 Water
+44|⏰ Reminders
+45|/ {n} ml
+46|{n}% of today's goal
+47|↩ Undo
+48|🍴 Meals
+49|Diary ›
+50|Breakfast
+51|Nothing logged yet
+52|Lunch
+53|Snacks
+54|Dinner
+55|day streak
+56|hydrated
+57|days logged
+58|items today
+59|🌟 FOOD OF THE DAY
+60|Per {n} g · typical serving: ½ fruit ≈ {n} g
+61|KCAL
+62|PROTEIN
+63|CARBS
+64|FAT
+65|Why it's great:
+66|＋ Add to today's log
+67|Skip
+68|Welcome! What should we call you?
+69|We'll personalise your plan, reminders and greetings.
+70|Your first name
+71|Continue
+72|What is your main goal?
+73|We'll set calories and macros to match.
+74|🔥 Lose weight
+75|Gentle {n} kcal deficit
+76|⚖️ Stay healthy
+77|Maintain current weight
+78|💪 Build muscle
+79|Lean gain with extra protein
+80|Your gender
+81|Used only for the calorie formula (Mifflin-St Jeor).
+82|👨 Male
+83|👩 Female
+84|How old are you?
+85|Age changes how many calories you burn at rest.
+86|years
+87|Your height
+88|In centimetres.
+89|cm
+90|Your current weight
+91|In kilograms — you can log changes any time.
+92|kg
+93|How active are you?
+94|Be honest — it makes your goal accurate.
+95|🪑 Sedentary
+96|Desk job, little exercise
+97|🚶 Lightly active
+98|Exercise {n}–{n} days/week
+99|🏋️ Moderately active
+100|🏃 Very active
+101|Hard exercise {n}–{n} days/week
+102|Your food preference
+103|Used for smart meal suggestions.
+104|🥦 Vegetarian
+105|🍗 Non-vegetarian
+106|Your plan is ready!
+107|Here are your personalised daily targets
+108|calories per day
+109|WATER
+110|Start tracking 🚀
+111|Hand-picked dinner ideas · {n} kcal left today
+112|Welcome aboard! 🎉
+113|Good night,
+114|Asha 👋
+115|kcal
+116|Pomegranate
+117|Grapes
+118|Pineapple
+119|🗓 Plan your meals?
+120|Create a meal schedule ({n}–{n} slots) and get friendly reminders with one-tap
+121|Ate · Will eat · Skip
+122|and water replies.
+123|Set up schedule & reminders
+124|Maybe later
+125|Removed last entry
+126|Today
+127|eaten
+128|goal
+129|left
+130|Remove
+131|＋ Add food
+132|💧 Water log
+133|{n} ml
+134|💧 {n} ml
+135|{n}:{n} pm
+136|Tuesday, {n} Dec
+137|Your journey
+138|Progress & Insights
+139|Day
+140|Week
+141|Month
+142|{n} Months
+143|🔥 Avg calories
+144|goal {n}
+145|📅 Days logged
+146|{n}% consistency
+147|🥩 Avg protein
+148|goal {n}g
+149|⚖️ Weight
+150|log to track
+151|🔥 Calories
+152|Fr
+153|Sa
+154|Su
+155|Mo
+156|Tu
+157|We
+158|Th
+159|⚖️ Macro split
+160|share of calories
+161|avg kcal
+162|⚖️ Weight trend
+163|＋ Log
+164|Log your weight on at least two days to see a trend.
+165|💧 Water intake
+166|✅ Plan adherence
+167|followed
+168|Ate
+169|Will eat
+170|Skipped
+171|No reply
+172|💧 Water reminders:
+173|replied with a drink ·
+174|skipped
+175|🔥 Consistency heatmap
+176|None
+177|Under
+178|On target
+179|Over
+180|-{n} kg
+181|{n} kg
+182|{n} Dec
+183|weekly average
+184|Asha
+185|Data saved on this device
+186|🔐 Sign in with Google to back up & sync
+187|Meals, water, weight and reminder replies are saved to your Google account.
+188|English · हिन्दी · ਪੰਜਾਬੀ
+189|My goal & profile
+190|{n} kcal · {n} ml water
+191|Reminders
+192|Meals & water alerts
+193|Log weight
+194|Share with friends
+195|Help others eat better
+196|Ask a nutrition expert
+197|Email homenet{n}@gmail.com
+198|Food photos from Wikimedia Commons
+199|Send feedback
+200|OrthoChronicles.info
+201|Free ortho & health tools
+202|Privacy policy
+203|Reset all data
+204|Deletes logs on this device
+205|Calorie Tracker v{n} · Made with ❤️ in India
+206|Asha Kaur
+207|asha@example.com
+208|☁ Synced to your Google account
+209|Sign out
+210|Your data stays safe in the cloud
+211|🎯 Your daily goal
+212|CALORIES
+213|WATER ML
+214|Fat {n}g · Weight-loss deficit
+215|✏️ Recalculate my goal
+216|🌟 TODAY'S HEALTHY PICK
+217|Per {n} g · ½ fruit ≈ {n} g
+218|Got it
+219|⚖️ Log weight
+220|kilograms
+221|Save weight
+222|⭐ Custom food
+223|Values per {n} g (or per {n} ml).
+224|Name
+225|e.g. Mom's paneer paratha
+226|Calories
+227|Protein g
+228|Carbs g
+229|Fat g
+230|Save food
+231|Add to Breakfast
+232|Search {n}+ foods — dal, roti, banana…
+233|🟢 Veg
+234|🥚 Egg
+235|🔴 Non-veg
+236|🌱 Plant-based
+237|🕘 Recent
+238|Vegetarian
+239|P {n} · C {n} · F {n} per {n} g
+240|kcal/{n}g
+241|Non-vegetarian
+242|Contains egg
+243|Showing {n} of {n} — refine your search
+244|＋ Can't find it? Add custom food
+245|No match.
+246|＋ Create custom food
+247|P {n} · C {n} · F {n} per {n} ml
+248|kcal/{n}ml
+249|≈ {n} g total
+250|Add {n} kcal
+251|Quantity (ml)
+252|Plan your day
+253|Meals & Reminders
+254|🗓 Schedule
+255|🥗 Curated
+256|Create your meal schedule
+257|Choose how many meals you eat per day. You'll set the timing, add curated foods to each slot and get reminders with one-tap Ate / Later / Skip replies.
+258|{n} meals
+259|or pick any number {n}–{n}
+260|Create schedule
+261|⏳ Plan duration
+262|{n} Day
+263|{n} Week
+264|{n} Month
+265|Runs
+266|{n} Dec → {n} Dec
+267|· {n} days left
+268|🍽️ Meals per day
+269|✨ Smart fill
+270|Reminder
+271|✏️ Edit meal
+272|No foods yet · 🔔 reminder on
+273|📆 Your week
+274|{n} / {n} kcal planned
+275|December {n}
+276|All done
+277|Partly
+278|Planned
+279|🕒 Today
+280|✏️ Customize day
+281|🍳 Breakfast · {n}:{n} AM
+282|Pending
+283|No foods added
+284|🍎 Mid-morning · {n}:{n} AM
+285|🍱 Lunch · {n}:{n} PM
+286|🥜 Evening snack · {n}:{n} PM
+287|🌙 Dinner · {n}:{n} PM
+288|🗑 Delete schedule & reminders
+289|Schedule created — add foods to each slot
+290|🎯 Goal
+291|Weight loss
+292|Maintain
+293|Muscle gain
+294|🥘 Diet
+295|🥦 Veg
+296|🍗 Non-veg
+297|🌱 Vegan
+298|~{n} kcal / day
+299|Vegetable oats / moong chilla · {n} bowl low-fat dahi · {n} small orange · Green tea
+300|{n} wheat roti · Sabzi (bhindi / lauki / gobi) · Toor / masoor dal · Cucumber-tomato salad · Buttermilk {n} ml
+301|Roasted chana {n} g · Sprouts chaat · Green tea (no sugar)
+302|{n} bajra roti · Palak / karela sabzi · {n} bowl dal · Salad
+303|✅ Use this plan as my schedule
+304|🔔 Notifications
+305|Allow notifications so reminders can reach you with Ate / Later / Skip and water reply buttons.
+306|Enable notifications
+307|💧 Water reminders
+308|Water reminders
+309|Remind me every
+310|{n} minutes
+311|{n} hour
+312|{n} hours
+313|From
+314|Until
+315|Each reminder offers quick replies:
+316|or
+317|. Everything is saved to your diary (sign in with Google to sync).
+318|🍽️ Meal reminders
+319|Meal reminders
+320|{n} reminders scheduled from your plan: {n}:{n} AM · {n}:{n} AM · {n}:{n} PM · {n}:{n} PM · {n}:{n} PM
+321|{n} Dec → {n} Jan
+322|📆 Your {n} months
+323|January {n}
+324|Fills every slot with balanced Indian foods for your goal (weight loss). You can edit anything afterwards.

@@ -64,6 +64,7 @@ function moreSheet(){
   h+='<div class="card flat" style="display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#ECFDF5,#D1FAE5)"><div class="avatar" style="width:54px;height:54px;background:#10B981;border-color:#fff;color:#fff">'+avatarHTML()+'</div><div style="flex:1;min-width:0"><b>'+esc(u?u.displayName||'Signed in':(state.name||'Guest'))+'</b><div class="sub" style="overflow:hidden;text-overflow:ellipsis">'+(u?esc(u.email||''):'Data saved on this device')+'</div><div class="sub" id="syncTxt" style="color:#047857;font-weight:600">'+(u?(window.ctSyncMsg||'☁ Synced to your Google account'):'')+'</div></div></div>';
   if(u)h+=row('signOut','🚪','#FEE2E2','Sign out','Your data stays safe in the cloud');
   else h+='<button class="btn" style="margin-bottom:6px" data-act="signIn">🔐 Sign in with Google to back up & sync</button><div class="sub" style="margin-bottom:8px;text-align:center">Meals, water, weight and reminder replies are saved to your Google account.</div>';
+  h+=row('lang','🌐','#E0F2FE','Language','English · हिन्दी · ਪੰਜਾਬੀ');
   h+=row('goal','🎯','#DCFCE7','My goal & profile',g.cal+' kcal · '+g.water+' ml water');
   h+=row('remindSet','⏰','#FEF3C7','Reminders','Meals & water alerts');
   h+=row('weight','⚖️','#F3E8FF','Log weight','');
@@ -97,6 +98,7 @@ const ACT={
   tab(el){if(el.dataset.close)closeAllSheets();go(el.dataset.tab);},
   selDate(el){selDate=el.dataset.d;renderAll();},
   more(){moreSheet();},
+  lang(){if(window.CT_I18N)CT_I18N.openPicker(true);},
   goal(){goalSheet();},
   wizard(){closeAllSheets();openWizard();},
   scan(){openScanner('barcode');},
@@ -173,8 +175,8 @@ const ACT={
   signOut(){if(window.signOutApp)window.signOutApp();closeAllSheets();},
   shareApp(){shareApp();},
   getApp(){openExternal(PLAY_URL);},
-  consult(){openExternal('mailto:homenet5523@gmail.com?subject='+encodeURIComponent('Nutrition query — Calorie Tracker'));},
-  feedback(){openExternal('mailto:gaganrai5523@gmail.com?subject='+encodeURIComponent('Calorie Tracker feedback'));},
+  consult(){openExternal('mailto:homenet5523@gmail.com?subject='+encodeURIComponent(CT_I18N.t('Nutrition query — Calorie Tracker')));},
+  feedback(){openExternal('mailto:gaganrai5523@gmail.com?subject='+encodeURIComponent(CT_I18N.t('Calorie Tracker feedback')));},
   site(){openExternal('https://www.orthochronicles.info');},
   privacy(){openExternal('https://www.orthochronicles.info/privacy-policy.html');},
   resetData(){if(confirm('Delete ALL logs, plans and settings on this device? Cloud backup (if signed in) is kept.')){const keep=state.profile;localStorage.removeItem('ct_state');loadState();closeAllSheets();syncReminders();try{if(window.AndroidApp&&AndroidApp.cancelAll)AndroidApp.cancelAll();}catch(e){}go('home');openWizard();}},
@@ -203,10 +205,10 @@ document.addEventListener('change',e=>{
 /* ── share ── */
 async function shareApp(){
   const s=streak();
-  const text='🥗 I track my meals & water with this free Indian Calorie Tracker'+(s>1?' — '+s+'-day streak!':'!')+' Barcode scan, meal reminders & diet plans 👇';
+  const text=CT_I18N.t('🥗 I track my meals & water with this free Indian Calorie Tracker'+(s>1?' — '+s+'-day streak!':'!')+' Barcode scan, meal reminders & diet plans 👇');
   const url=IN_APP?PLAY_URL:SITE_URL;
   try{if(IN_APP&&AndroidApp.share){AndroidApp.share(text+' '+url);return;}}catch(e){}
-  try{if(navigator.share){await navigator.share({title:'Calorie Tracker',text:text,url:url});return;}}catch(e){if(e&&e.name==='AbortError')return;}
+  try{if(navigator.share){await navigator.share({title:CT_I18N.t('Calorie Tracker'),text:text,url:url});return;}}catch(e){if(e&&e.name==='AbortError')return;}
   try{await navigator.clipboard.writeText(text+' '+url);toast('Link copied — paste it to friends 📋');return;}catch(e){}
   openExternal('https://wa.me/?text='+encodeURIComponent(text+' '+url));
 }

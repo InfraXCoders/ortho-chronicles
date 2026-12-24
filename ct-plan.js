@@ -133,10 +133,11 @@ function drainNative(){
 /* ── reminders schedule → native or web ── */
 function buildSchedule(){
   const p=state.plan,rem=state.rem;
-  const meals=(p&&rem.meals?p.slots.filter(s=>s.on):[]).map(s=>({id:s.id,name:s.name,time:s.time,body:(s.foods||[]).map(f=>f.name).slice(0,4).join(', ')||'Time for your meal',kcal:slotKcal(s)}));
-  return{water:{on:!!rem.water.on,every:rem.water.every,from:rem.water.from,to:rem.water.to,amts:rem.water.amts},meals:meals,
+  const meals=(p&&rem.meals?p.slots.filter(s=>s.on):[]).map(s=>({id:s.id,name:CT_I18N.t(s.name),time:s.time,body:(s.foods||[]).map(f=>CT_I18N.t(f.name)).slice(0,4).join(', ')||CT_I18N.t('Time for your meal'),kcal:slotKcal(s)}));
+  return{lang:(window.CT_I18N&&CT_I18N.lang)||'en',water:{on:!!rem.water.on,every:rem.water.every,from:rem.water.from,to:rem.water.to,amts:rem.water.amts},meals:meals,
     start:p?p.start:today(),end:p?planEnd():addDays(today(),90)};
 }
+document.addEventListener('ct-lang',()=>{try{syncReminders();}catch(e){}});
 function syncReminders(){
   try{
     if(window.AndroidApp&&AndroidApp.setSchedule){AndroidApp.setSchedule(JSON.stringify(buildSchedule()));}
@@ -169,8 +170,8 @@ function showReminder(kind,slot,date){
   }
   buzz([60,60,60]);
   if(typeof Notification!=='undefined'&&Notification.permission==='granted'&&document.hidden){
-    const title=kind==='water'?'💧 Time to drink water':'🍽 '+slot.name+' time';
-    const body=kind==='water'?'Tap to log how much you drank':(slot.foods||[]).map(f=>f.name).join(', ');
+    const title=kind==='water'?CT_I18N.t('💧 Time to drink water'):CT_I18N.t('🍽 '+slot.name+' time');
+    const body=kind==='water'?CT_I18N.t('Tap to log how much you drank'):(slot.foods||[]).map(f=>CT_I18N.t(f.name)).join(', ');
     navigator.serviceWorker&&navigator.serviceWorker.ready.then(reg=>reg.showNotification(title,{body:body,icon:'/assets/ct-icon-192.png',badge:'/assets/ct-icon-192.png',tag:kind+(slot?slot.id:''),
       actions:kind==='water'?[{action:'w100',title:'100 ml'},{action:'w200',title:'200 ml'},{action:'wskip',title:'Skip'}]:[{action:'ate:'+slot.id,title:'✅ Ate'},{action:'later:'+slot.id,title:'⏳ Later'},{action:'skip:'+slot.id,title:'⏭ Skip'}],
       data:{date:date,slot:slot?slot.id:null}})).catch(()=>{});

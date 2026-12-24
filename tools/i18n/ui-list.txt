@@ -1,0 +1,764 @@
+763
+0|Welcome! What should we call you?
+1|We'll personalise your plan, reminders and greetings.
+2|Your first name
+3|What is your main goal?
+4|We'll set calories and macros to match.
+5|🔥 Lose weight
+6|Gentle 500 kcal deficit
+7|⚖️ Stay healthy
+8|Maintain current weight
+9|💪 Build muscle
+10|Lean gain with extra protein
+11|Your gender
+12|Used only for the calorie formula (Mifflin-St Jeor).
+13|👨 Male
+14|👩 Female
+15|How old are you?
+16|Age changes how many calories you burn at rest.
+17|Your height
+18|In centimetres.
+19|Your current weight
+20|In kilograms — you can log changes any time.
+21|How active are you?
+22|Be honest — it makes your goal accurate.
+23|🪑 Sedentary
+24|Desk job, little exercise
+25|🚶 Lightly active
+26|Exercise 1–3 days/week
+27|🏋️ Moderately active
+28|Exercise 3–5 days/week
+29|🏃 Very active
+30|Hard exercise 6–7 days/week
+31|Your food preference
+32|Used for smart meal suggestions.
+33|🥦 Vegetarian
+34|🍗 Non-vegetarian
+35|, your
+36|Your
+37|plan is ready!
+38|Here are your personalised daily targets
+39|calories per day
+40|PROTEIN
+41|CARBS
+42|FAT
+43|WATER
+44|Cancel
+45|Skip
+46|Start tracking 🚀
+47|Continue
+48|Enter a value between
+49|Welcome aboard! 🎉
+50|🗓 Plan your meals?
+51|Create a meal schedule (1–10 slots) and get friendly reminders with one-tap
+52|Ate · Will eat · Skip
+53|and water replies.
+54|Set up schedule & reminders
+55|Maybe later
+56|🎯 Your daily goal
+57|CALORIES
+58|WATER ML
+59|Fat
+60|Weight-loss deficit
+61|Muscle-gain surplus
+62|Maintenance
+63|✏️ Recalculate my goal
+64|Menu
+65|Signed in
+66|Guest
+67|Data saved on this device
+68|☁ Synced to your Google account
+69|Sign out
+70|Your data stays safe in the cloud
+71|🔐 Sign in with Google to back up & sync
+72|Meals, water, weight and reminder replies are saved to your Google account.
+73|My goal & profile
+74|kcal ·
+75|ml water
+76|Reminders
+77|Meals & water alerts
+78|Log weight
+79|Share with friends
+80|Help others eat better
+81|Get the Android app
+82|Best experience + background reminders
+83|Ask a nutrition expert
+84|Email homenet5523@gmail.com
+85|Photo credits
+86|Food photos from Wikimedia Commons
+87|Send feedback
+88|OrthoChronicles.info
+89|Free ortho & health tools
+90|Privacy policy
+91|Reset all data
+92|Deletes logs on this device
+93|Calorie Tracker v3.0 · Made with ❤️ in India
+94|🌟 TODAY'S HEALTHY PICK
+95|Per 100 g ·
+96|KCAL
+97|Why it's great:
+98|＋ Add to today's log
+99|Got it
+100|⬇ Downloading the update…
+101|ct_upd_laterAt
+102|Removed
+103|Enter a quantity
+104|Plan set for
+105|✨ Smart fill
+106|Fills every slot with balanced Indian foods for your goal (
+107|weight loss
+108|muscle gain
+109|). You can edit anything afterwards.
+110|Add to
+111|Added to
+112|(this day)
+113|Day reset to default
+114|Delete your meal schedule and all reminders?
+115|Schedule deleted
+116|Skipped
+117|Type the barcode digits
+118|Sign-in unavailable offline
+119|Nutrition query — Calorie Tracker
+120|Calorie Tracker feedback
+121|Delete ALL logs, plans and settings on this device? Cloud backup (if signed in) is kept.
+122|🥗 I track my meals & water with this free Indian Calorie Tracker
+123|-day streak!
+124|Barcode scan, meal reminders & diet plans 👇
+125|Calorie Tracker
+126|AbortError
+127|Link copied — paste it to friends 📋
+128|ct_asked_notif
+129|DOMContentLoaded
+130|Breakfast
+131|Lunch
+132|Snacks
+133|Dinner
+134|AM
+135|PM
+136|(prefers-reduced-motion: reduce)
+137|ov on
+138|.view
+139|Late night
+140|Good morning
+141|Good afternoon
+142|Good evening
+143|Good night
+144|Mon
+145|Tue
+146|Wed
+147|Thu
+148|Fri
+149|Sat
+150|Sun
+151|Today
+152|Welcome 👋
+153|Eaten
+154|Daily goal
+155|Fibre
+156|Protein
+157|Carbs
+158|🎯 Set my daily goal
+159|Scan
+160|Add food
+161|+200 ml
+162|Weight
+163|You planned to eat:
+164|Time for
+165|Up next:
+166|No foods added yet
+167|Plan your meals & get reminders
+168|Create 1–10 meal slots with timings and food alerts.
+169|Set up schedule
+170|💧 Water
+171|⏰ Reminders
+172|↩ Undo
+173|🍴 Meals
+174|Diary ›
+175|Nothing logged yet
+176|day streak
+177|days logged
+178|items today
+179|Background meal & water reminders with one-tap replies.
+180|Install
+181|🌟 FOOD OF THE DAY
+182|Per 100 g · typical serving:
+183|Nothing logged yet.
+184|· from plan
+185|💧 Water log
+186|No water logged for this day.
+187|⏭ Skipped reminder
+188|2-digit
+189|ml ·
+190|🎉 Daily water goal reached!
+191|Nothing to undo
+192|Removed last entry
+193|🕘 Recent
+194|⭐ My foods
+195|No match.
+196|＋ Create custom food
+197|per 100
+198|kcal/100
+199|Showing 80 of
+200|— refine your search
+201|＋ Can't find it? Add custom food
+202|.sheet
+203|18px
+204|How many
+205|Quantity (
+206|Add
+207|Logged ✓
+208|🎯 Daily calorie goal reached!
+209|-day streak! Keep going
+210|Meal
+211|⭐ Custom food
+212|Values per 100 g (or per 100 ml).
+213|Name
+214|Calories
+215|Protein g
+216|Carbs g
+217|Fat g
+218|Save food
+219|Enter a name and calories
+220|Saved to My foods ⭐
+221|⚖️ Log weight
+222|Save weight
+223|Enter a valid weight (20–300 kg)
+224|Weight saved ⚖️
+225|1 Day
+226|1 Week
+227|1 Month
+228|3 Months
+229|Early morning
+230|Mid-morning
+231|Evening snack
+232|Late snack
+233|Main meal
+234|Bedtime
+235|Meal 1
+236|Schedule created — add foods to each slot
+237|✨ Smart plan ·
+238|Vegetarian
+239|Non-veg
+240|Vegan
+241|Fat loss
+242|Muscle gain
+243|Maintain
+244|✨ Smart plan filled — tweak anything you like
+245|" is now on your Home page
+246|⏳ Noted — we'll remind you again
+247|✓ Synced
+248|reminder repl
+249|Time for your meal
+250|Notifications are not supported in this browser
+251|🔔 Notifications enabled
+252|Notifications blocked — enable in browser settings
+253|Test reminder sent — check your notification shade
+254|Time to hydrate!
+255|ml today
+256|💧 Time to drink water
+257|Tap to log how much you drank
+258|100 ml
+259|200 ml
+260|✅ Ate
+261|⏳ Later
+262|⏭ Skip
+263|🗓 Schedule
+264|🥗 Curated
+265|Plan your day
+266|Meals & Reminders
+267|Create your meal schedule
+268|Choose how many meals you eat per day. You'll set the timing, add curated foods to each slot and get reminders with one-tap Ate / Later / Skip replies.
+269|3 meals
+270|5 meals
+271|6 meals
+272|or pick any number 1–10
+273|Create schedule
+274|⏳ Plan duration
+275|Runs
+276|expired — pick a duration to restart
+277|🍽️ Meals per day
+278|No foods yet
+279|reminder on
+280|reminder off
+281|📆 Your
+282|3 months
+283|kcal planned
+284|All done
+285|Partly
+286|Planned
+287|✏️ Customize day
+288|🗑 Delete schedule & reminders
+289|No meals planned for this day.
+290|⏳ Will eat
+291|⏭ Skipped
+292|Pending
+293|Upcoming
+294|No foods added
+295|cd in
+296|🎯 Goal
+297|Weight loss
+298|🥘 Diet
+299|🥦 Veg
+300|🍗 Non-veg
+301|🌱 Vegan
+302|Plan coming soon for this combination.
+303|kcal / day
+304|🔔 Notifications
+305|✅ Enabled
+306|— reminders arrive even when the app is closed, with one-tap reply buttons.
+307|— keep this page open or install the app for background reminders.
+308|Notifications aren't supported on this browser.
+309|Allow notifications so reminders can reach you with Ate / Later / Skip and water reply buttons.
+310|📨 Send test reminder
+311|Enable notifications
+312|⏱ Allow exact alarms (recommended)
+313|Remind me every
+314|From
+315|Until
+316|Each reminder offers quick replies:
+317|50 · 100 · 200 · 300 ml
+318|. Everything is saved to your diary
+319|and synced to
+320|your Google account
+321|(sign in with Google to sync)
+322|reminders scheduled from your plan:
+323|Create a schedule first (Schedule tab). Each reminder shows your planned foods with
+324|buttons.
+325|No meals planned for this day
+326|Changes apply only to this date. Other days keep your default slot foods.
+327|↺ Reset this day to default
+328|Day
+329|Week
+330|Month
+331|Su
+332|Mo
+333|Tu
+334|We
+335|Th
+336|Fr
+337|Sa
+338|url(#bg2)
+339|url(#bg1)
+340|Log your weight on at least two days to see a trend.
+341|None
+342|Under
+343|On target
+344|Over
+345|Your journey
+346|Progress & Insights
+347|🔥 Calories
+348|🥩 Protein
+349|🌿 Fibre
+350|goal 25–30g
+351|🍽️ Calories by meal
+352|Nothing logged for this day yet.
+353|⚖️ Macro balance
+354|💧 Water through the day
+355|🔥 Avg calories
+356|📅 Days logged
+357|🥩 Avg protein
+358|⚖️ Weight
+359|var(--mut)
+360|log to track
+361|weekly average
+362|⚖️ Macro split
+363|share of calories
+364|avg kcal
+365|Log meals to see your macro split.
+366|⚖️ Weight trend
+367|＋ Log
+368|💧 Water intake
+369|🔥 Consistency heatmap
+370|✅ Plan adherence
+371|Set up a meal schedule with reminders to track how well you follow it.
+372|Open planner
+373|Ate
+374|Will eat
+375|No reply
+376|💧 Water reminders:
+377|replied with a drink ·
+378|Starting camera…
+379|NotAllowedError
+380|SecurityError
+381|Point at your food and tap the shutter
+382|Camera permission needed
+383|Allow camera access in your phone settings (Settings → Apps → Calorie Tracker → Permissions), then tap Retry.
+384|No camera found
+385|This device has no usable camera. You can still scan from a photo or type the barcode.
+386|Camera is busy
+387|Close other apps using the camera and tap Retry.
+388|Camera not supported
+389|Use "Scan from photo" below or type the barcode number.
+390|Camera unavailable
+391|Tap Retry, or use "Scan from photo" / type the barcode below.
+392|🔄 Retry camera
+393|Fit the barcode inside the frame · hold steady
+394|Frame your plate or food item, then tap the shutter
+395|BarcodeDetector
+396|Preparing scanner…
+397|Scanner engine unavailable — use "Scan from photo" or type the number
+398|Scanning… align the barcode in the frame
+399|Looking up
+400|energy-kcal_100g
+401|Scanned product
+402|Network problem — check your connection
+403|Couldn't reach the food database.
+404|Check your internet connection and try again.
+405|🔄 Scan again
+406|✅ Product found
+407|Barcode
+408|kcal/100g
+409|FIBRE
+410|⚠️ This product has no calorie data — you can edit it before saving.
+411|Add to diary
+412|Scan again
+413|Product not found
+414|🤔 We don't have this product yet
+415|isn't in the public database. Add it once and it will be saved in
+416|My foods
+417|🔍 Search foods
+418|Again
+419|Reading barcode from photo…
+420|No barcode found in that photo
+421|Couldn't read a barcode — try a closer, sharper photo
+422|Couldn't read the photo
+423|Camera not ready yet
+424|Analysing colours…
+425|🔬 Running colour + AI analysis…
+426|Running AI model (first use downloads ~8 MB)…
+427|Pick the best match
+428|Not sure what this is
+429|🍽️ Looks like…
+430|🤔 Couldn't identify this food
+431|⚡ Quick add common foods
+432|🔍 Search all foods
+433|📷 Retake
+434|AI estimates from appearance — always confirm the portion.
+435|Torch not available
+436|Zoom
+437|Dal / Lentil Soup
+438|Chole / Chickpea Curry
+439|Pav Bhaji
+440|Tomato
+441|Rajma
+442|Dal Tadka
+443|Chana Dal
+444|Turmeric Rice
+445|Steamed Rice
+446|Roti / Chapati
+447|Curd / Dahi
+448|Paneer
+449|Paratha
+450|Bread
+451|Mutton Curry
+452|Chicken Curry
+453|Chocolate
+454|Spinach (Palak)
+455|Broccoli / Cauliflower
+456|Peas (Matar)
+457|Moong Dal
+458|Salad
+459|Beetroot
+460|Brinjal (Baingan)
+461|Samosa
+462|Aloo (Potato)
+463|Loading AI model (first use ~8 MB)…
+464|All
+465|🟢 Veg
+466|🥚 Egg
+467|🔴 Non-veg
+468|🌱 Plant-based
+469|Non-vegetarian
+470|Contains egg
+471|foodimg/
+472|2 wheat roti
+473|1 small orange
+474|cats ftypes
+475|🥗 MY MEAL PLAN
+476|My daily schedule
+477|Your plan finished on
+478|🔁 Run it again
+479|Choose another plan
+480|Your plan starts on
+481|meals done
+482|kcal eaten
+483|⏰ Now
+484|Up next
+485|No foods yet — tap to add
+486|✏️ Edit plan
+487|🔄 Change plan
+488|✏️ Edit meal
+489|Fixed item — swap it to set the amount
+490|kcal · P
+491|Meal type
+492|Food type shown when adding
+493|Foods in this meal
+494|No foods yet — add some below.
+495|＋ Add food
+496|Changes apply to this meal on every day of your plan.
+497|Done
+498|🗑 Remove this meal
+499|Swap
+500|Swapped to
+501|Added
+502|Remove this meal from your plan?
+503|Meal removed
+504|Plan restarted from today
+505|.serow
+506|.sei span
+507|.setot b
+508|Wikimedia Commons
+509|📷 Photo credits
+510|Food photos are from Wikimedia Commons and used under their open licences (CC BY, CC BY-SA, CC0 or public domain). Thank you to the photographers.
+511|Almonds (Badam)
+512|Handful ≈ 28 g
+513|Rich in vitamin E, magnesium and healthy fats — supports heart health, skin glow and steady energy. Soak overnight for easier digestion.
+514|Walnuts (Akhrot)
+515|4–5 halves ≈ 28 g
+516|Best nut source of plant omega-3 (ALA). Linked with better brain function, lower LDL cholesterol and reduced inflammation.
+517|1 cup cooked ≈ 180 g
+518|Loaded with iron, folate, vitamin K and lutein. Great for blood health, bones and eyes — pair with lemon to absorb more iron.
+519|Broccoli
+520|1 cup ≈ 90 g
+521|Packed with vitamin C, fibre and sulforaphane, a compound studied for cell protection. Lightly steam to keep nutrients.
+522|Sweet Potato (Shakarkand)
+523|1 medium ≈ 130 g
+524|Slow-release carbs plus beta-carotene (vitamin A). Keeps you full, supports vision and immunity. Great pre-workout food.
+525|Rolled Oats
+526|½ cup dry ≈ 40 g
+527|High in beta-glucan fibre that helps lower cholesterol and keeps blood sugar steady. A filling, heart-friendly breakfast.
+528|Quinoa (cooked)
+529|1 cup ≈ 185 g
+530|A complete plant protein with all essential amino acids, plus magnesium and fibre. Gluten-free grain alternative.
+531|Curd (Dahi)
+532|1 bowl ≈ 150 g
+533|Probiotic-rich for gut health, with calcium and protein. Supports digestion and cools the body — best eaten fresh.
+534|50 g cube
+535|Great vegetarian protein and calcium source for muscles and bones. Low in carbs — pair with veggies for a balanced meal.
+536|Boiled Egg
+537|1 large ≈ 50 g
+538|High-quality protein with choline for brain health, vitamin D and B12. One of the most nutrient-dense everyday foods.
+539|Moong Sprouts
+540|1 cup ≈ 100 g
+541|Sprouting boosts vitamin C and enzyme availability. Low calorie, high fibre — ideal for weight loss and digestion.
+542|Chickpeas (Boiled Chana)
+543|½ cup ≈ 80 g
+544|Plant protein plus fibre and folate. Keeps hunger away for hours and supports healthy blood-sugar control.
+545|Banana
+546|1 medium ≈ 118 g
+547|Papaya
+548|1 cup cubes ≈ 145 g
+549|Contains papain enzyme that aids digestion, plus vitamin C and A. Gentle on the stomach and great for skin.
+550|Guava (Amrood)
+551|1 medium ≈ 100 g
+552|Has about 4× the vitamin C of an orange, plus high fibre. Boosts immunity and helps regulate digestion.
+553|Orange (Santra)
+554|Vitamin C for immunity and collagen, plus hydrating water and fibre. Eat the whole fruit rather than juice.
+555|Amla (Indian Gooseberry)
+556|1–2 fruits ≈ 50 g
+557|One of the richest natural sources of vitamin C and antioxidants. Traditionally used for immunity, hair and digestion.
+558|Pomegranate (Anar)
+559|½ cup seeds ≈ 87 g
+560|Polyphenol antioxidants support heart health and blood flow. Sweet, hydrating and rich in vitamin K and fibre.
+561|Blueberries
+562|1 cup ≈ 148 g
+563|Anthocyanin antioxidants linked with better memory and brain ageing. Low calorie, high in vitamin C.
+564|Apple (Seb)
+565|1 medium ≈ 180 g
+566|Pectin fibre feeds good gut bacteria and keeps you full. Eat with the skin for most of the antioxidants.
+567|1 medium ≈ 80 g
+568|Natural nitrates can help lower blood pressure and improve stamina. Rich in folate and iron.
+569|Carrot (Gajar)
+570|1 medium ≈ 60 g
+571|Beta-carotene converts to vitamin A for sharp vision and healthy skin. Crunchy, low-calorie snack.
+572|1 medium ≈ 120 g
+573|Lycopene antioxidant (better absorbed when cooked with a little oil) supports heart and skin health.
+574|Cucumber (Kheera)
+575|1 cup sliced ≈ 120 g
+576|96% water — superb for hydration and very low calorie. Keeps you cool and curbs mindless snacking.
+577|Avocado
+578|½ fruit ≈ 100 g
+579|Monounsaturated fats, potassium and fibre. Supports heart health and helps absorb fat-soluble vitamins.
+580|Flaxseeds (Alsi)
+581|1 tbsp ≈ 10 g
+582|Top plant source of omega-3 plus lignans and fibre. Grind before eating to unlock the benefits.
+583|Chia Seeds
+584|1 tbsp ≈ 12 g
+585|Packed with fibre, omega-3 and calcium. Absorbs water to form a gel that keeps you full — great in drinks and puddings.
+586|Peanuts (Moongphali)
+587|Handful ≈ 30 g
+588|An affordable protein and healthy-fat snack with niacin and vitamin E. Keep portions to a handful.
+589|Masoor Dal (cooked)
+590|1 katori ≈ 150 g
+591|Easy-to-digest protein with iron and folate. A staple for muscle building and healthy blood.
+592|Rajma (boiled)
+593|½ cup ≈ 90 g
+594|Fibre and protein with slow carbs that keep blood sugar steady. Rich in iron, potassium and folate.
+595|Rohu Fish (cooked)
+596|1 piece ≈ 100 g
+597|Lean protein with omega-3 and vitamin B12. Supports heart and brain health.
+598|Chicken Breast (grilled)
+599|1 piece ≈ 120 g
+600|The leanest high-protein meat — ideal for muscle repair and fat loss. Grill or bake rather than deep-fry.
+601|Coconut Water
+602|1 glass ≈ 250 ml
+603|Natural electrolytes (potassium, magnesium) for rehydration after heat or exercise, with far less sugar than soft drinks.
+604|Ragi (Finger Millet)
+605|2 rotis flour ≈ 60 g
+606|One of the richest plant sources of calcium and iron. High fibre — great for bones, diabetics and weight control.
+607|Jowar (Sorghum)
+608|Gluten-free millet with fibre, iron and antioxidants. Slow digestion keeps you full for longer.
+609|Bajra (Pearl Millet)
+610|Warming winter grain rich in magnesium, iron and fibre. Supports heart health and steady energy.
+611|Makhana (Fox Nuts)
+612|1 cup ≈ 30 g
+613|Light, crunchy, low-fat snack with magnesium and potassium. A far healthier alternative to chips.
+614|Dates (Khajoor)
+615|2–3 dates ≈ 25 g
+616|Natural sugars with fibre, potassium and iron. A quick energy booster before workouts — keep to 2–3 a day.
+617|Pumpkin Seeds
+618|Rich in zinc, magnesium and plant protein. Supports immunity, sleep quality and prostate health.
+619|Idli (1 pc ~40g)
+620|Light & fermented
+621|Upma (1 bowl 200g)
+622|Quick fibre-rich start
+623|Masala Dosa (1 large)
+624|South Indian classic
+625|Aloo Paratha
+626|Hearty & filling
+627|Egg (whole, 1 large ~50g)
+628|High protein
+629|Omelette (plain)
+630|Protein-packed
+631|Avocado Toast
+632|Healthy fats
+633|Spinach Green Smoothie (300ml)
+634|Green & fresh
+635|Quick natural energy
+636|Vitamin C boost
+637|Mango (Aam)
+638|Seasonal sweet
+639|Antioxidant rich
+640|Brain-friendly omega-3
+641|Coconut Water (200ml)
+642|Natural electrolytes
+643|Dhokla (2 pcs ~120g)
+644|Steamed & light
+645|Moong Sprouts (raw)
+646|Fibre + plant protein
+647|Sweet Potato (Shakarkandi)
+648|Slow-release carbs
+649|Hummus
+650|Chickpea dip
+651|Chicken Tikka (6 pcs ~150g)
+652|Lean protein
+653|Paneer (cottage cheese)
+654|Veg protein
+655|Palak Paneer
+656|Iron + protein
+657|Rajma Masala
+658|Plant protein
+659|Chole (chana masala)
+660|Fibre-rich
+661|Khichdi (1 bowl 200g)
+662|Balanced comfort food
+663|Chapati / Roti (plain)
+664|Whole-wheat staple
+665|Aloo Gobi
+666|Home-style sabzi
+667|Baingan Bharta
+668|Smoky & low-cal
+669|Tandoori Chicken (half, ~200g)
+670|Grilled, not fried
+671|Biryani (veg, 1 bowl 300g)
+672|Treat — enjoy mindfully
+673|Idli
+674|CC BY-SA 3.0
+675|Upma
+676|CC BY-SA 4.0
+677|Masala dosa
+678|Yakshitha
+679|Nithyasrm
+680|Boiled egg
+681|Amin
+682|TimothyPilgrim
+683|Pomegranate
+684|Almond
+685|Walnut
+686|CC BY 2.0 de
+687|Palak paneer
+688|Lopanayak
+689|Chana masala
+690|CC BY-SA 2.0
+691|Khichdi
+692|Rpande
+693|Roti
+694|Famartin
+695|Sprouting
+696|Chicken tikka
+697|Dhokla
+698|Samirluhar99
+699|Lassi
+700|Raksanand
+701|Coconut water
+702|Shameelnurani313
+703|Sweet potato
+704|Llez
+705|Smoothie
+706|rawpixel.com
+707|CC0
+708|Orange (fruit)
+709|Mango
+710|Aloo gobhi
+711|Sapanabehl
+712|Baingan bharta
+713|Dheerajk88
+714|Tandoori chicken
+715|Biryani
+716|Omelette
+717|CC BY 2.0
+718|Avocado toast
+719|CC BY 3.0
+720|🍽️ Curated for you
+721|Hand-picked
+722|kcal left today
+723|＋ Add
+724|Food photos from Wikimedia Commons, used under their open licences (CC BY / CC BY-SA / public domain).
+725|What's new in this version
+726|Your meal plan on the Home page
+727|Pick a plan and it shows right on your dashboard — tap ✓ when you eat a meal.
+728|Edit any meal
+729|Change amounts, swap or remove foods, rename meals and choose the meal type.
+730|Real food photos
+731|340+ photos in the food list and plans, with veg / non-veg marks and a food-type filter.
+732|Smoother, cleaner design
+733|Faster animations and a tidier look across the app.
+734|Version
+735|Got it — let's go
+736|Update ready to install
+737|Restart the app to finish updating.
+738|Downloaded
+739|The new version is ready. It takes a few seconds to restart.
+740|Restart now
+741|Later
+742|A new update is available
+743|Get the latest features and fixes.
+744|⬇ Update now
+745|Calorie & Nutrition Tracker — Indian Diet | OrthoChronicles
+746|TRACK · PLAN · THRIVE
+747|Developed by
+748|OrthoChronicles
+749|· Free health tools by Dr. Maninder Singh
+750|Home
+751|Diary
+752|Plan
+753|Progress
+754|🍽️ Scan your food
+755|Starting…
+756|Main
+757|Scan food
+758|Set up your profile
+759|Scanner
+760|Close
+761|Torch
+762|Take photo

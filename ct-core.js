@@ -147,7 +147,7 @@ function headerHTML(sub){
   const n=userName();
   const dt=selDate===today()?'Today':parseD(selDate).toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short'});
   return '<div class="hdr"><div class="hdr-top"><div class="hello"><small>'+greet()+(n?',':'')+'</small><b>'+(n?esc(n)+' 👋':'Welcome 👋')+'</b></div>'+
-    '<div style="display:flex;gap:10px;align-items:center"><button class="hbtn" data-act="goal" aria-label="Goal">🎯</button><button class="avatar" data-act="more" aria-label="Menu">'+avatarHTML()+'</button></div></div>'+
+    '<div style="display:flex;gap:10px;align-items:center"><button class="hbtn" data-act="lang" aria-label="Language">🌐</button><button class="hbtn" data-act="goal" aria-label="Goal">🎯</button><button class="avatar" data-act="more" aria-label="Menu">'+avatarHTML()+'</button></div></div>'+
     weekStrip()+(sub?'<div style="margin-top:12px;font-weight:600;font-size:.82rem;opacity:.9">'+dt+(sub===true?'':' · '+sub)+'</div>':'')+'</div>';
 }
 

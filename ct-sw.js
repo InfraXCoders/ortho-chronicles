@@ -2,11 +2,11 @@
    • HTML: network-first (always the latest app when online, cached copy offline)
    • JS/CSS/images: stale-while-revalidate
    • Notification buttons (web reminders): Ate / Later / Skip, water 100 / 200 ml / Skip */
-const CACHE = 'ct-v9';
+const CACHE = 'ct-v10';
 const PRECACHE = [
   '/calorie-tracker.html',
-  '/ct-app.css?v=9','/ct-data.js?v=9','/ct-curated.js?v=9','/ct-fotd.js?v=9','/ct-core.js?v=9','/ct-plan.js?v=9',
-  '/ct-charts.js?v=9','/ct-scan-ai.js?v=9','/ct-scan.js?v=9','/ct-app.js?v=9','/ct-foodimg.js?v=9','/ct-meals.js?v=9',
+  '/ct-app.css?v=10','/ct-i18n.js?v=10','/ct-lang-ui.js?v=10','/ct-lang-data.js?v=10','/ct-data.js?v=10','/ct-curated.js?v=10','/ct-fotd.js?v=10','/ct-core.js?v=10','/ct-plan.js?v=10',
+  '/ct-charts.js?v=10','/ct-scan-ai.js?v=10','/ct-scan.js?v=10','/ct-app.js?v=10','/ct-foodimg.js?v=10','/ct-meals.js?v=10',
   '/assets/ct-icon-192.png','/assets/ct-icon-512.png'
 ];
 
