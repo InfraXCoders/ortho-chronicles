@@ -6,7 +6,7 @@ Real, de-identified radiology images from Wikimedia Commons, used under the open
 
 - **Axial Brain CT** — © Mikael Häggström, M.D. · CC0 · [File:CT of a normal brain, axial 3.png](https://commons.wikimedia.org/wiki/File:CT%20of%20a%20normal%20brain%2C%20axial%203.png)
 - **Chest CT** — © Article authors: Annemie Snoeckx, Pieter Reyntiens, Damien Desbuquoit, Maarten J · CC BY 4.0 · [File:CT of ground glass lung nodule.png](https://commons.wikimedia.org/wiki/File:CT%20of%20ground%20glass%20lung%20nodule.png)
-- **Abdomen & Pelvis CT** — © Mikael Häggström, M.D. · CC0 · [File:CT of a normal abdomen and pelvis, axial plane 2.png](https://commons.wikimedia.org/wiki/File:CT%20of%20a%20normal%20abdomen%20and%20pelvis%2C%20axial%20plane%202.png)
+- **Pelvis CT (Axial)** — © Mikael Häggström, M.D. · CC0 · [File:CT of a normal abdomen and pelvis, axial plane 2.png](https://commons.wikimedia.org/wiki/File:CT%20of%20a%20normal%20abdomen%20and%20pelvis%2C%20axial%20plane%202.png)
 
 ## MRI
 

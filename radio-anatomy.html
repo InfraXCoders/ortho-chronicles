@@ -233,8 +233,8 @@ table.meas td.val{color:var(--teal);font-weight:700;white-space:nowrap;}
    a leader line. Anchors stay in image-fraction coordinates. */
 .slabels{position:absolute;inset:0;pointer-events:none;}
 .slabels svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;}
-.lead-line{fill:none;stroke:rgba(45,212,191,.75);stroke-width:1.1;}
-.lead-dot{fill:var(--teal);stroke:rgba(0,0,0,.6);stroke-width:1.4;}
+.lead-line{fill:none;stroke:#5eead4;stroke-width:1.5;stroke-linecap:round;filter:drop-shadow(0 0 1.5px rgba(0,0,0,.9));}
+.lead-dot{fill:#fff;stroke:#0d9488;stroke-width:2.4;filter:drop-shadow(0 0 2px rgba(0,0,0,.9));}
 /* caption chips in the gutters */
 /* Wraps rather than overflowing the gutter; the layout measures the
    resulting height so stacked captions still clear each other. */
@@ -318,6 +318,19 @@ table.meas td.val{color:var(--teal);font-weight:700;white-space:nowrap;}
   .sec-drop::before{content:'';position:absolute;left:0;right:0;top:-10px;height:10px}
 }
 </style>
+<style>
+/* "About this atlas" used to sit underneath the full-screen atlas and show through it; on desktop it is now a panel opened from the top bar */
+#btnAbout{display:none}
+@media(min-width:901px){
+  #btnAbout{display:inline-flex}
+  .oc-toolinfo{display:none;position:fixed!important;left:50%;top:70px;transform:translateX(-50%);width:min(860px,94vw)!important;max-width:none!important;max-height:calc(100vh - 92px);overflow:auto;z-index:80;border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.65);padding:30px 30px 40px!important}
+  .oc-toolinfo.show{display:block}
+  .oc-toolinfo .oc-x{position:sticky;float:right;top:0;border:0;background:#0D4D47;color:#fff;border-radius:10px;padding:7px 12px;font:600 .85rem Inter,sans-serif;cursor:pointer}
+}
+@media(max-width:900px){.oc-toolinfo .oc-x{display:none}}
+@media(max-width:600px){.stackctl{flex-wrap:wrap;row-gap:6px;justify-content:center}.stackctl #sRange{flex:1 1 55%;min-width:120px}}
+</style>
+<link rel="icon" href="assets/logo.png">
 </head>
 <body>
 
@@ -344,6 +357,7 @@ table.meas td.val{color:var(--teal);font-weight:700;white-space:nowrap;}
       </div>
     </div>
   </div>
+  <button class="tb-btn" id="btnAbout" aria-haspopup="dialog"><i class="fas fa-circle-info"></i> About</button>
   <button class="tb-btn on" id="btnLines"><i class="fas fa-ruler-combined"></i> Lines &amp; Angles</button>
   <a class="tb-btn home" href="index.html"><i class="fas fa-house"></i> Site Home</a>
 </div>
@@ -2260,8 +2274,8 @@ const REGIONS = [
   ],
   meas:[
     {n:'Centre-edge angle of Wiberg', v:'> 25° normal', how:'Vertical line through femoral head centre vs a line to the lateral acetabular edge', why:'< 20° = dysplasia; > 40° = over-coverage / pincer impingement'},
-    {n:'Acetabular index (child)', v:'< 30° at 6 months', how:'Hilgenreiner line vs the acetabular roof slope', why:'Elevated index indicates acetabular dysplasia'},
-    {n:'Neck-shaft angle', v:'125–135°', how:'Femoral neck axis vs shaft axis', why:'< 120° coxa vara; > 140° coxa valga'},
+    {n:'Acetabular index (child)', v:'≤ 30° at birth, ≈ 20–25° by 1 year', how:'Hilgenreiner line vs the acetabular roof slope', why:'Elevated index indicates acetabular dysplasia'},
+    {n:'Neck-shaft angle', v:'125–135°', how:'Femoral neck axis vs shaft axis', why:'< 120° coxa vara; > 135° coxa valga'},
     {n:'Shenton\'s line', v:'Smooth and unbroken', how:'Trace neck inferior border onto obturator foramen superior border', why:'Break = fracture, dislocation or dysplasia'},
     {n:'Pubic symphysis width', v:'< 5 mm', how:'Between the two pubic bodies', why:'> 25 mm indicates an unstable open-book injury'},
     {n:'Tönnis angle', v:'0–10°', how:'Horizontal vs the sclerotic weight-bearing acetabular roof', why:'> 10° suggests instability and dysplasia'}
@@ -2495,7 +2509,7 @@ const REGIONS = [
     {n:'CRITOE — elbow ossification', v:'1, 3, 5, 7, 9, 11 years', how:'Capitellum, Radial head, Internal epicondyle, Trochlea, Olecranon, External epicondyle', why:'Seeing trochlea without medial epicondyle = entrapped epicondyle in the joint'},
     {n:'Physeal widening', v:'Symmetrical with the other side', how:'Compare with a contralateral film when in doubt', why:'Asymmetric widening indicates a Salter-Harris I or chronic stress (gymnast wrist, Little League shoulder)'},
     {n:'Bone age (Greulich &amp; Pyle)', v:'Within 2 SD of chronological', how:'Left hand and wrist PA against the atlas', why:'Guides timing of limb-length and deformity surgery'},
-    {n:'Acetabular index', v:'< 30° at 6 months', how:'Hilgenreiner line vs acetabular roof', why:'Screening for developmental dysplasia before the head ossifies'},
+    {n:'Acetabular index', v:'≤ 30° at birth, ≈ 20–25° by 1 year', how:'Hilgenreiner line vs acetabular roof', why:'Screening for developmental dysplasia before the head ossifies'},
     {n:'Southwick slip angle (SCFE)', v:'Mild < 30°, Severe > 50°', how:'Epiphyseal-shaft angle on frog-lateral, compared with the normal side', why:'Grades slip severity and guides treatment'}
   ],
   pitfalls:[
@@ -3293,7 +3307,7 @@ const REGIONS = [
     g+=S.tag(20,26,'HOUNSFIELD SCALE');
     // vertical HU scale
     const scale=[['Cortical bone','+1000 and above',60,'#EFEAD9','#0b1424'],
-                 ['Cancellous bone','+300 to +400',104,'#cfc9b9','#0b1424'],
+                 ['Cancellous bone','+100 to +300',104,'#cfc9b9','#0b1424'],
                  ['Acute blood','+60 to +90',148,'#9aa3b4','#0b1424'],
                  ['Muscle','+10 to +40',192,'#6f7a8d','#0b1424'],
                  ['Water','0',236,'#404a5c','#D3DCEC'],
@@ -3316,7 +3330,7 @@ const REGIONS = [
     {n:'Muscle — +10 to +40 HU', d:'The reference soft tissue. On a soft-tissue window, muscle, haematoma and abscess separate from one another; on a bone window they all look identically grey.'},
     {n:'Water — 0 HU by definition', d:'The Hounsfield scale is anchored on water at 0 and air at −1000. A simple cyst measures close to 0; anything much above that is not simple fluid.'},
     {n:'Air — −1000 HU', d:'Black on every window. Gas within soft tissue is never normal outside the bowel — it means an open injury, a gas-forming infection, or a recent procedure.'},
-    {n:'Cancellous bone — +300 to +400 HU', d:'Trabecular bone. A subtle change in trabecular density is often the only clue to an impacted fracture, which is why bone windows and thin slices matter.'}
+    {n:'Cancellous bone — +100 to +300 HU', d:'Trabecular bone. A subtle change in trabecular density is often the only clue to an impacted fracture, which is why bone windows and thin slices matter.'}
   ],
   meas:[
     {n:'Bone window', v:'WW ≈ 2000, WL ≈ 500', how:'Wide width, high level', why:'Fracture lines, cortical breach, trabecular detail, implant position'},
@@ -3634,7 +3648,7 @@ function drawSliceLabels(){
     ['L','R'].forEach(s=>stackColumn(vis.filter(o=>o.side===s), 6, H2-6));
     const paths=vis.map(o=>
       `<path class="lead-line" d="M${o.ax.toFixed(1)},${o.ay.toFixed(1)} L${o.tx.toFixed(1)},${o.cy.toFixed(1)}"/>`
-      + `<circle class="lead-dot" cx="${o.ax.toFixed(1)}" cy="${o.ay.toFixed(1)}" r="2.4"/>`).join('');
+      + `<circle class="lead-dot" cx="${o.ax.toFixed(1)}" cy="${o.ay.toFixed(1)}" r="3.8"/>`).join('');
     const caps=vis.map(o=>
       `<div class="cap ${o.side}" style="left:${o.tx.toFixed(1)}px;top:${o.cy.toFixed(1)}px;max-width:${o.max.toFixed(0)}px"><i>${o.n}</i>${esc(o.t)}</div>`).join('');
     host.innerHTML=`<svg viewBox="0 0 ${W.toFixed(1)} ${H2.toFixed(1)}" preserveAspectRatio="none">${paths}</svg>${caps}`;
@@ -3690,7 +3704,7 @@ function drawSliceLabels(){
     // Leader runs from the caption edge, turns once at the image edge, and
     // ends on the anchor dot — no arrowhead.
     return `<path class="lead-line" d="M${cx.toFixed(1)},${o.cy.toFixed(1)} L${bx.toFixed(1)},${o.cy.toFixed(1)} L${o.ax.toFixed(1)},${o.ay.toFixed(1)}"/>`
-      + `<circle class="lead-dot" cx="${o.ax.toFixed(1)}" cy="${o.ay.toFixed(1)}" r="2.4"/>`;
+      + `<circle class="lead-dot" cx="${o.ax.toFixed(1)}" cy="${o.ay.toFixed(1)}" r="3.8"/>`;
   }).join('');
 
   const caps=items.map(o=>
@@ -4061,12 +4075,21 @@ addEventListener('hashchange',()=>{ const s=sectionForHash(location.hash); if(s)
 })();
 </script>
 
-<section class="oc-toolinfo" style="max-width:860px;margin:0 auto;padding:34px 22px 60px;font-family:Inter,system-ui,sans-serif;color:#1E293B;line-height:1.75;background:#fff;">
+<section class="oc-toolinfo" id="aboutAtlas" role="dialog" aria-label="About the Radiographic Anatomy Atlas" style="max-width:860px;margin:0 auto;padding:34px 22px 60px;font-family:Inter,system-ui,sans-serif;color:#1E293B;line-height:1.75;background:#fff;">
+<button class="oc-x" id="aboutClose" type="button">Close ✕</button>
 <h2 style="font-family:'Playfair Display',Georgia,serif;color:#0D4D47;">About the Radiographic Anatomy Atlas</h2>
 <p>Reading an X-ray starts with knowing what normal looks like. This atlas helps students, residents and curious patients learn the radiographic appearance of normal bones and joints, so abnormalities — fractures, dislocations, degenerative change or implant problems — stand out.</p>
 <p>A good systematic approach is to check alignment, bone density, joint spaces and soft tissues in every film. Practising on normal anatomy first builds the pattern recognition that makes interpreting trauma and arthritis films faster and safer.</p>
 <ul><li>Learn standard views and what each one is designed to show.</li><li>Compare normal anatomy with examples in our <a href="trauma-cases.html">trauma</a> and <a href="joint-replacement-cases.html">joint replacement</a> case studies.</li><li>Practise further in the <a href="radiology-practice.html">radiology practice studio</a> and the <a href="scan-reader.html">DICOM scan reader</a>.</li></ul>
 <p style="font-size:.85rem;color:#64748B;">Educational tool created under the supervision of Dr. Maninder Singh, MS Orthopaedics, GMCH Amritsar. Not a substitute for professional medical advice — see the <a href="terms.html">medical disclaimer</a> and our <a href="editorial-policy.html">editorial policy</a>.</p>
 </section>
+<script>
+(function(){var p=document.getElementById('aboutAtlas'),b=document.getElementById('btnAbout'),x=document.getElementById('aboutClose');if(!p||!b)return;
+function set(o){p.classList.toggle('show',o);b.classList.toggle('on',o);}
+b.addEventListener('click',function(e){e.stopPropagation();set(!p.classList.contains('show'));});
+x&&x.addEventListener('click',function(){set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+document.addEventListener('click',function(e){if(p.classList.contains('show')&&!p.contains(e.target)&&e.target!==b)set(false);});})();
+</script>
 </body>
 </html>

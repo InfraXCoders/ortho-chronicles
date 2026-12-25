@@ -17,7 +17,7 @@ window.RAD_SAMPLES=[
     "src": "images/radiology/ct-axial-brain-ct.jpg",
     "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None",
     "license": "CC0",
-    "source": "CT of a normal brain, axial 3.png"
+    "source": "CT of a normal brain, axial (atlas slice 11)"
    },
    {
     "name": "Chest CT",
@@ -27,11 +27,11 @@ window.RAD_SAMPLES=[
     "source": "CT of ground glass lung nodule.png"
    },
    {
-    "name": "Abdomen & Pelvis CT",
+    "name": "Pelvis CT (Axial)",
     "src": "images/radiology/ct-abdomen-ct.jpg",
     "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None",
     "license": "CC0",
-    "source": "CT of a normal abdomen and pelvis, axial plane 2.png"
+    "source": "CT of a normal abdomen and pelvis, axial (atlas slice 9)"
    }
   ]
  },
