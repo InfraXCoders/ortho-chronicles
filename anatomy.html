@@ -93,7 +93,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const canvas=$('#c');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?1.5:2));
+renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?2:2.5));
 renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,1,1,2000);
 scene.add(new THREE.HemisphereLight(0xeef4ff,0x33241c,.75));
@@ -116,23 +116,27 @@ float n3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
  return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),
             mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
 function muscleMaterial(){
-  const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.52,metalness:0,side:THREE.DoubleSide});
+  const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.46,metalness:0,side:THREE.DoubleSide});
   m.onBeforeCompile=s=>{
     s.vertexShader='attribute vec3 aF;attribute float aT;varying vec3 vF;varying float vT;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvF=aF;vT=aT;');
     s.fragmentShader='varying vec3 vF;varying float vT;\n'+NOISE+'\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
       float fib=n3(vec3(vF.x*7.,vF.y*7.,vF.z*.35))*.6+n3(vec3(vF.x*17.,vF.y*17.,vF.z*.8))*.4;
       float bundle=n3(vec3(vF.x*2.2,vF.y*2.2,vF.z*.12));
-      vec3 red=mix(vec3(.15,.012,.010),vec3(.43,.052,.038),smoothstep(.22,.78,fib));
-      red*=.82+.36*bundle;
-      vec3 ten=mix(vec3(.55,.47,.36),vec3(.86,.80,.68),smoothstep(.25,.75,fib));
-      float t=clamp(vT+(fib-.5)*.55,0.,1.);
-      diffuseColor.rgb=mix(red,ten,smoothstep(.35,.75,t));`)
+      // fresh-muscle red: deep crimson in the belly, warmer salmon-pink as it nears the tendon, fine pale fibre striations
+      float t=clamp(vT+(fib-.5)*.35,0.,1.);
+      vec3 deep=vec3(.26,.018,.020), mid=vec3(.46,.050,.042), warm=vec3(.60,.12,.085);
+      vec3 red=mix(deep,mid,smoothstep(.15,.7,fib));
+      red=mix(red,warm,smoothstep(.0,.55,t)*.5);
+      red*=.9+.22*bundle;
+      red=mix(red,red*vec3(1.10,1.04,1.0)+vec3(.03,.008,.006),smoothstep(.55,.85,fib)*.3);
+      vec3 ten=mix(vec3(.74,.64,.50),vec3(.93,.88,.78),smoothstep(.25,.75,fib));
+      diffuseColor.rgb=mix(red,ten,smoothstep(.45,.82,t));`)
     .replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(.5,.34,smoothstep(.35,.75,vT));');
   };
   return m;
 }
 function boneMaterial(){
-  const m=new THREE.MeshStandardMaterial({color:0x42301a,roughness:.84,side:THREE.DoubleSide});
+  const m=new THREE.MeshStandardMaterial({color:0x5a4529,roughness:.62,side:THREE.DoubleSide});
   m.extensions={derivatives:true};
   m.onBeforeCompile=s=>{
     s.vertexShader='varying vec3 vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;');
@@ -146,11 +150,12 @@ function boneMaterial(){
       float a=n3(vP*.7),b=n3(vP*3.),g=grain(vP);
       // coarse speckle that stays visible with the whole skeleton on screen
       float far=clamp(1.7-length(fwidth(vP))*2.2,0.,1.), sp=n3(vP.zxy*2.6+11.), pit=smoothstep(.66,.86,n3(vP.yzx*3.4+5.));
-      diffuseColor.rgb*=1.+far*((sp-.5)*.3-pit*.26);
-      diffuseColor.rgb*=.8+.24*a+.14*b;
-      diffuseColor.rgb*=clamp(1.+.34*g,.55,1.2);`)
+      diffuseColor.rgb*=1.+far*((sp-.5)*.07-pit*.04);
+      diffuseColor.rgb*=.9+.16*a+.05*b;
+      diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(1.16,1.07,.9),smoothstep(.3,.7,a));   // soft warm-ivory to cool-grey tonal gradient
+      diffuseColor.rgb*=clamp(1.+.09*g,.88,1.08);`)
     .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
-      {float h=grain(vP)*.075+(n3(vP*2.2)-.5)*.16*clamp(1.6-length(fwidth(vP))*3.,0.,1.); vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition); vec3 r1=cross(sy,normal),r2=cross(normal,sx);
+      {float h=grain(vP)*.012+(n3(vP*2.2)-.5)*.05*clamp(1.6-length(fwidth(vP))*3.,0.,1.); vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition); vec3 r1=cross(sy,normal),r2=cross(normal,sx);
        float det=dot(sx,r1); vec3 grad=sign(det)*(dFdx(h)*r1+dFdy(h)*r2); normal=normalize(abs(det)*normal-grad);}`);
   };
   return m;
