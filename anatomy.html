@@ -100,6 +100,7 @@ h4:first-child{margin-top:0}
 <div class="box" id="top">
   <b>HD Atlas Anatomy</b>
   <input id="q" type="search" placeholder="Search muscle, bone marking, nerve, artery…" autocomplete="off" aria-label="Search">
+  <button id="bAct" title="When on, tapping any muscle isolates it and plays its action">Muscle actions</button>
   <button id="bLearn">Learn</button>
   <button id="bQuiz">Quiz</button>
   <button id="bPanel" title="Show or hide the layer panel">Layers</button>
@@ -160,8 +161,13 @@ float n3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
             mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
 function muscleMaterial(){
   const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.46,metalness:0,side:THREE.DoubleSide});
+  const U={uOn:{value:0},uMat:{value:new THREE.Matrix4()},uO:{value:new THREE.Vector3()},uDir:{value:new THREE.Vector3(0,1,0)},uLen:{value:1},uBulge:{value:0}};
+  m.userData.act=U;
   m.onBeforeCompile=s=>{
-    s.vertexShader='attribute vec3 aF;attribute float aT;varying vec3 vF;varying float vT;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvF=aF;vT=aT;');
+    Object.assign(s.uniforms,U);
+    s.vertexShader='attribute vec3 aF;attribute float aT;varying vec3 vF;varying float vT;uniform float uOn,uLen,uBulge;uniform mat4 uMat;uniform vec3 uO,uDir;\n'+s.vertexShader
+      .replace('#include <beginnormal_vertex>','#include <beginnormal_vertex>\nfloat actW=uOn*smoothstep(.3,.95,clamp(dot(position-uO,uDir)/uLen,0.,1.));\nobjectNormal=normalize(mix(objectNormal,mat3(uMat)*objectNormal,actW));')
+      .replace('#include <begin_vertex>','#include <begin_vertex>\nvF=aF;vT=aT;\ntransformed=mix(transformed,(uMat*vec4(transformed,1.)).xyz,actW);\ntransformed+=objectNormal*uBulge*(1.-aT)*.9;');
     s.fragmentShader='varying vec3 vF;varying float vT;\n'+NOISE+'\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
       float fib=n3(vec3(vF.x*7.,vF.y*7.,vF.z*.35))*.6+n3(vec3(vF.x*17.,vF.y*17.,vF.z*.8))*.4;
       float bundle=n3(vec3(vF.x*2.2,vF.y*2.2,vF.z*.12));
@@ -294,6 +300,7 @@ function select(r){
    <div id="mnote" style="display:none"></div><div class="pills"><button data-a="focus">Zoom to</button><button data-a="iso">Isolate</button><button data-a="hide">Hide</button><button data-a="close">Close</button></div>
    ${list.length?`<h4>Bone markings (${list.length})</h4><div class="pills"><button data-a="marks" class="${showMarks?'on':''}">Labels on bone</button><button data-a="att">Muscle attachments</button></div><ul>${list.map((m,i)=>`<li><button data-m="${i}">${esc(m[0])}</button></li>`).join('')}</ul>`:''}${api.notes?api.notes(r):''}`;
   info.style.display='block';redraw();
+  if(api.onSelect)api.onSelect(r);
 }
 function focusPart(r){const b=r.mesh.geometry.boundingBox,c=b.getCenter(new THREE.Vector3()),len=b.getSize(new THREE.Vector3()).length();view([c.x,c.y,c.z],Math.max(18,len*2));}
 $('#info').addEventListener('click',e=>{
@@ -381,7 +388,7 @@ if(innerWidth<760)document.body.classList.add('min');
 const marksReady=fetch(BASE+'landmarks.json').then(r=>r.json()).then(j=>{marks=j;}).catch(e=>console.error(e));
 if(window.top!==window){$('#home').style.display='none';}
 setSystem('skeleton',true);setSystem('muscles',true);
-const api=window.__atlas={parts,resize,select,setSystem,loadSystem,highlight,frame,esc,marksReady,marks:()=>marks,
+const api=window.__atlas={redraw,controls,camera,parts,resize,select,setSystem,loadSystem,highlight,frame,esc,marksReady,marks:()=>marks,
   view:(t,d,dir)=>view(t,d,Array.isArray(dir)?new THREE.Vector3(...dir):dir),
   isolate:list=>{isolated=new Set(list);applyVisibility();},
   ghost:(id,a)=>{ghosted[id]=a;applyOpacity(id);},
@@ -392,5 +399,6 @@ const api=window.__atlas={parts,resize,select,setSystem,loadSystem,highlight,fra
 tick();
 </script>
 <script src="atlas-learn.js"></script>
+<script src="muscle-actions.js"></script>
 </body>
 </html>
