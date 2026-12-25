@@ -11,8 +11,8 @@
 <meta name="description" content="Detailed 3D human anatomy atlas: muscles with origins and insertions, bone tuberosities and fossae, arteries, veins, nerves, ligaments and lymph nodes.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8eef7;background:#0b0f17}
-canvas{display:block;position:fixed;inset:0;touch-action:none;background:radial-gradient(ellipse at 50% 35%,#24304a 0,#0b0f17 70%)}
+html,body{height:100%;overflow:hidden;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8eef7;background:#d3d7dc}
+canvas{display:block;position:fixed;inset:0;touch-action:none;background:radial-gradient(ellipse at 50% 38%,#e9ecef 0,#d3d7dc 55%,#bfc4cb 100%)}
 .box{position:fixed;background:rgba(14,22,40,.93);border:1px solid rgba(148,170,210,.2);border-radius:12px;z-index:5}
 #top{left:10px;right:10px;top:10px;display:flex;gap:8px;align-items:center;padding:8px 10px;flex-wrap:wrap}
 #top b{margin-right:auto}
@@ -345,7 +345,7 @@ function drawLabels(){
     const lx=right?Math.min(innerWidth-(narrow?120:500),edge+50):Math.max(narrow?120:420,edge-50);
     for(const a of col){
       const el=document.createElement('div');el.className='lm';el.textContent=a.name;el.style.top=a.ly+'px';el.style[right?'left':'right']=(right?lx:innerWidth-lx)+'px';if(a.i===focusMark)el.style.background='#0f766e';host.appendChild(el);
-      svg.insertAdjacentHTML('beforeend',`<path d="M${a.x} ${a.y}L${lx} ${a.ly}" stroke="rgba(214,178,94,.75)" fill="none"/><circle cx="${a.x}" cy="${a.y}" r="${a.i===focusMark?5:2.6}" fill="#f6d77e"/>`);
+      svg.insertAdjacentHTML('beforeend',`<path d="M${a.x} ${a.y}L${lx} ${a.ly}" stroke="rgba(150,104,10,.95)" stroke-width="1.4" fill="none"/><circle cx="${a.x}" cy="${a.y}" r="${a.i===focusMark?5:2.6}" fill="#f6d77e"/>`);
     }
   }
 }
