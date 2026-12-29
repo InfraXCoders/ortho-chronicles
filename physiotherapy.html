@@ -300,6 +300,7 @@
   </div>
 </footer>
 
+<script src="physio-i18n.js"></script>
 <script>
 const hbg=document.getElementById('hamburger'),nl=document.getElementById('navLinks'),nb=document.getElementById('navBackdrop'),nc=document.getElementById('navCloseBtn');
 function oN(){nl.classList.add('open');nb.classList.add('open');hbg.setAttribute('aria-expanded','true');}
@@ -575,6 +576,9 @@ const exercises=[
  tips:["Glides mobilise the sciatic nerve rather than stretching it — helpful in sciatica","Combine the ankle and neck movements in opposite phases to 'floss' the nerve","Keep it gentle — mild tension is fine, sharp shooting pain is not"],
  err:["Holding an aggressive end-range stretch — nerves prefer gliding","Continuing through sharp, radiating leg pain — stop and reassess","Moving too fast to stay smooth and controlled"]},
 ];
+
+/* Hindi / Punjabi text for How to Perform, Clinical Tips and Common Errors (physio-i18n.js) */
+if(window.PHYSIO_I18N)exercises.forEach(e=>Object.assign(e,window.PHYSIO_I18N[e.n]||{}));
 
 /* ── Language state ──
    buildCard references currentLang + getLangData; these were referenced but
