@@ -160,11 +160,11 @@ float n3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
  return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),
             mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
 /* darkens each surface toward its silhouette so every muscle, bone and ligament has a crisp outline */
-function rimWrap(m,k,lo,tag){
+function rimWrap(m,k,lo,tag,crease){
   m.customProgramCacheKey=()=>tag;   // each material kind needs its own compiled shader
   const prev=m.onBeforeCompile;
   m.onBeforeCompile=s=>{if(prev)prev(s);
-    s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\n      {float rimV=1.-abs(dot(normalize(normal),normalize(vViewPosition)));diffuseColor.rgb*=1.-'+k.toFixed(2)+'*smoothstep('+lo.toFixed(2)+',.93,rimV);}');};
+    s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\n      {float rimV=1.-abs(dot(normalize(normal),normalize(vViewPosition)));diffuseColor.rgb*=1.-'+k.toFixed(2)+'*smoothstep('+lo.toFixed(2)+',.93,rimV);'+(crease?'float cr=length(fwidth(normal));diffuseColor.rgb*=1.-clamp(cr*'+crease.toFixed(1)+',0.,.5);':'')+'}');};
   return m;
 }
 function muscleMaterial(name){
@@ -200,7 +200,7 @@ function muscleMaterial(name){
   return rimWrap(m,.62,.40,"muscle-v3");
 }
 function boneMaterial(){
-  const m=new THREE.MeshStandardMaterial({color:0x5a4529,roughness:.62,side:THREE.DoubleSide});
+  const m=new THREE.MeshStandardMaterial({color:0x5a4529,roughness:.5,side:THREE.DoubleSide});
   m.extensions={derivatives:true};
   m.onBeforeCompile=s=>{
     s.vertexShader='varying vec3 vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;');
@@ -222,12 +222,12 @@ function boneMaterial(){
       {float h=grain(vP)*.012+(n3(vP*2.2)-.5)*.05*clamp(1.6-length(fwidth(vP))*3.,0.,1.); vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition); vec3 r1=cross(sy,normal),r2=cross(normal,sx);
        float det=dot(sx,r1); vec3 grad=sign(det)*(dFdx(h)*r1+dFdy(h)*r2); normal=normalize(abs(det)*normal-grad);}`);
   };
-  return rimWrap(m,.42,.45,"bone-v3");
+  return rimWrap(m,.6,.4,"bone-v4",3.2);
 }
 function ligamentMaterial(cartilage){
   const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.36,metalness:0,side:THREE.DoubleSide});
   m.extensions={derivatives:true};
-  const base=cartilage?'vec3(.30,.40,.44)':'vec3(.30,.18,.07)', hi=cartilage?'vec3(.46,.58,.62)':'vec3(.60,.40,.18)';
+  const base=cartilage?'vec3(.28,.42,.50)':'vec3(.34,.40,.50)', hi=cartilage?'vec3(.50,.64,.74)':'vec3(.56,.63,.75)';
   m.onBeforeCompile=s=>{
     s.vertexShader='attribute vec3 aF;varying vec3 vF;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvF=aF;');
     s.fragmentShader='varying vec3 vF;\n'+NOISE+'\n'+s.fragmentShader
