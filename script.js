@@ -37,7 +37,7 @@ function openYtModal(id) {
     window.open('https://www.youtube.com/@Orthochronicles/videos', '_blank');
     return;
   }
-  ytIframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+  ytIframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&hl=hi&cc_lang_pref=hi`;
   ytModal.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
